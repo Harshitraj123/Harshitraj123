@@ -57,6 +57,14 @@
 
 ---
 
+## 🧩 **Coding Profiles**
+
+<p align="center">
+  <img src="./assets/gold-coding-profile.svg" width="100%" alt="Animated coding profile — Solving DSA Problems, Building Better Algorithms, Optimizing Time &amp; Space, Learning Every Day, One Problem At A Time"/>
+</p>
+
+---
+
 ## 🧠 **AI / ML Expertise**
 
 <p align="center">
@@ -178,29 +186,6 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 <p align="center">
   <img src="./assets/gold-experience.svg" width="100%" alt="Data Science Intern at Thiranex, 30 August to 29 September 2026: data preprocessing, EDA, feature engineering and model evaluation. AI &amp; ML Intern at EWB Courses: one-month internship and assigned real-world project completed; certificate issued 31 October 2026."/>
 </p>
-
----
-
-## 🧩 Coding Profiles
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3200&pause=900&color=FFA116&center=true&vCenter=true&width=720&height=110&lines=Solving+DSA+Problems;Building+Better+Algorithms;Optimizing+Time+%26+Space;Learning+Every+Day;One+Problem+At+A+Time" alt="DSA solving animation"/>
-</p>
-
----
-
-## 📈 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Harshitraj123&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=7C3AED&text_color=DDD6FE" width="49%" alt="GitHub statistics"/>
-  <img src="https://streak-stats.demolab.com?user=Harshitraj123&hide_border=true&background=0D1117&ring=7C3AED&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=C4B5FD&currStreakNum=F5F3FF&sideNums=EDE9FE&dates=94A3B8" width="49%" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshitraj123&layout=compact&langs_count=10&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=DDD6FE&icon_color=7C3AED" width="55%" alt="Top languages"/>
-</p>
-
----
 
 ---
 
