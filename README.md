@@ -41,7 +41,7 @@
 ---
 
 <p align="center">
-  <img src="./assets/gold-coding-language-profile.svg" width="100%" alt="Animated coding profile — Solving DSA Problems, Building Better Algorithms, Optimizing Time &amp; Space, Learning Every Day, One Problem At A Time; most used languages with logos and source-byte percentages for original public repositories"/>
+  <img src="./assets/gold-coding-language-focus.svg" width="100%" alt="Animated coding profile — Solving DSA Problems, Building Better Algorithms, Optimizing Time &amp; Space, Learning Every Day, One Problem At A Time; custom language focus distribution matching the 3D contribution graph; not measured repository usage"/>
 </p>
 
 ---
