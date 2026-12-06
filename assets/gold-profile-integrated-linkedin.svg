@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="108" viewBox="270 566 270 108" role="img" aria-labelledby="title desc">
+  <title id="title">LinkedIn — open contact link</title>
+  <desc id="desc">Open LinkedIn from Harshit Raj's profile.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#382707"/><stop offset=".5" stop-color="#191305"/><stop offset="1" stop-color="#4a3209"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2d230f"/><stop offset="1" stop-color="#151109"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1b4"/><stop offset=".4" stop-color="#ffc107"/><stop offset="1" stop-color="#ae7716"/></linearGradient>
+    <linearGradient id="edge"><stop stop-color="#d4af37"/><stop offset=".5" stop-color="#8a611b"/><stop offset="1" stop-color="#e8b84e"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#ffc107" stop-opacity=".22"/><stop offset="1" stop-color="#ffc107" stop-opacity="0"/></radialGradient>
+    <radialGradient id="spark"><stop stop-color="#ffefae"/><stop offset=".24" stop-color="#ffc107"/><stop offset="1" stop-color="#ffc107" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d4af37" stroke-opacity=".07"/></pattern>
+    <clipPath id="outer"><rect x="1" y="1" width="1078" height="672" rx="22"/></clipPath>
+    <clipPath id="typing"><rect x="582" y="283" width="270" height="23"><animate attributeName="width" values="0;0;270;270;0" keyTimes="0;.08;.45;.91;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="track"><rect x="582" y="324" width="433" height="4" rx="2"/></clipPath>
+    <style>
+      .mono{font-family:ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace}
+      .small{font-size:11px;letter-spacing:2px;fill:#d8c59b}
+      .label{font-size:12px;letter-spacing:1.2px;fill:#d8c59b}
+      .value{font-size:16px;fill:#f6f0df}
+      .accent{fill:#f5c653}
+      @media(prefers-reduced-motion:reduce){.motion{display:none}}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1078" height="672" rx="22" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.4"/>
+  <g clip-path="url(#outer)">
+    <rect width="1080" height="674" fill="url(#grid)"/>
+    <circle cx="270" cy="200" r="230" fill="url(#halo)"/>
+    <path d="M0 166H1080" stroke="#d4af37" stroke-opacity=".12"/>
+    
+  </g>
+<g class="mono"><rect x="280" y="576" width="250" height="76" rx="9" fill="#39290e" stroke="#a77e30"/><text x="294" y="599" font-size="12" fill="#d8c59b" letter-spacing="1">02 / NETWORK</text><text x="294" y="630" font-size="23" font-weight="700" fill="#fff4d5">LinkedIn<animate attributeName="fill" values="#fff4d5;#fff8e5;#fff4d5" dur="6s" begin="1.75s" repeatCount="indefinite"/></text><g transform="translate(506 615)"><path d="M-8 -7H7V8M7 -7L-8 8" stroke="#ffd570" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g></svg>
