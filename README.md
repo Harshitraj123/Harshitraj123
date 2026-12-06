@@ -54,7 +54,7 @@
 ---
 
 <p align="center">
-  <img src="./assets/gold-coding-profile.svg" width="100%" alt="Animated coding profile — Solving DSA Problems, Building Better Algorithms, Optimizing Time &amp; Space, Learning Every Day, One Problem At A Time"/>
+  <img src="./assets/gold-coding-language-profile.svg" width="100%" alt="Animated coding profile — Solving DSA Problems, Building Better Algorithms, Optimizing Time &amp; Space, Learning Every Day, One Problem At A Time; most used languages with logos and source-byte percentages for original public repositories"/>
 </p>
 
 ---
