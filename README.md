@@ -178,7 +178,7 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 ---
 
 <p align="center">
-  <img src="./assets/gold-3d-contribution-title.svg" width="100%" alt="3D Contribution Graph — GitHub Activity"/>
+  <img src="./assets/3d-contribution-title-gold.svg" width="100%" alt="3D Contribution Graph — GitHub Activity"/>
 </p>
 
 <p align="center">
@@ -188,25 +188,25 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 ---
 
 <p align="center">
-  <img src="./assets/gold-pacman-title.svg" width="100%" alt="Pac-Man Contribution Graph — animated golden title"/>
+  <img src="./assets/pacman-title-gold.svg" width="100%" alt="Pac-Man Contribution Graph — animated golden title"/>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/pacman-contribution-graph.svg">
-    <img src="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/pacman-contribution-graph.svg" width="98%" alt="Pac-Man contribution graph animation"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/pacman-contribution-graph-dark.svg?v=gold-restored-2">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/pacman-contribution-graph.svg?v=gold-restored-2">
+    <img src="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/pacman-contribution-graph.svg?v=gold-restored-2" width="98%" alt="Pac-Man contribution graph animation"/>
   </picture>
 </p>
 
 ---
 
 <p align="center">
-  <img src="./assets/gold-snake-title.svg" width="100%" alt="Contribution Snake — animated golden title"/>
+  <img src="./assets/snake-title-gold.svg" width="100%" alt="Contribution Snake — animated golden title"/>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated purple snake consuming green GitHub contribution blocks"/>
+  <img src="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/github-contribution-grid-snake-dark.svg?v=gold-restored-2" width="100%" alt="Animated purple snake consuming green GitHub contribution blocks"/>
 </p>
 
 ---
