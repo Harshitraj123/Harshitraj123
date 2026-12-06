@@ -1,9 +1,24 @@
 <p align="center">
-<img src="./assets/gold-profile-joined.svg" width="100%" alt="Harshit Raj — animated gold terminal profile, Data Science, AI/ML, GenAI and Full-Stack Engineering; BMSIT, 2024–2028, CGPA 9.06, Bengaluru, India"/><br/>
-<a href="https://github.com/Harshitraj123/Portfolio-"><img src="./assets/gold-header-portfolio.svg" width="25%" alt="Portfolio"/></a><a href="https://www.linkedin.com/in/harshitraj010204"><img src="./assets/gold-header-linkedin.svg" width="25%" alt="LinkedIn"/></a><a href="mailto:harshitraj13579@gmail.com"><img src="./assets/gold-header-email.svg" width="25%" alt="Email"/></a><a href="https://github.com/Harshitraj123"><img src="./assets/gold-header-github.svg" width="25%" alt="GitHub"/></a><br/>
-<img src="./assets/gold-header-stat-left.svg" width="25.3%" alt=""/><img src="https://komarev.com/ghpvc/?username=Harshitraj123&style=for-the-badge&color=926510&label=PROFILE+VIEWS" width="18.7%" alt="Profile views"/><img src="https://img.shields.io/github/followers/Harshitraj123?style=for-the-badge&labelColor=4A3209&color=78531B&label=FOLLOWERS&logo=github" width="17.3%" alt="GitHub followers"/><img src="https://img.shields.io/github/stars/Harshitraj123?style=for-the-badge&labelColor=4A3209&color=A66F12&label=STARS&logo=github" width="13.4%" alt="GitHub stars"/><img src="./assets/gold-header-stat-right.svg" width="25.3%" alt=""/><br/>
-<img src="./assets/gold-header-footer.svg" width="100%" alt=""/>
+  <img src="./assets/gold-profile-unified.svg" width="100%" alt="Harshit Raj — animated personal profile, education, contact channels and daily profile counter snapshot"/>
 </p>
+
+<details>
+<summary><strong>Open profile links and live counters</strong></summary>
+
+<p align="center">
+  <a href="https://github.com/Harshitraj123/Portfolio-">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/harshitraj010204">LinkedIn</a> ·
+  <a href="mailto:harshitraj13579@gmail.com">Email</a> ·
+  <a href="https://github.com/Harshitraj123">GitHub</a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Harshitraj123&style=for-the-badge&color=926510&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/Harshitraj123?style=for-the-badge&labelColor=44300B&color=78531B&label=FOLLOWERS&logo=github" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/stars/Harshitraj123?style=for-the-badge&labelColor=44300B&color=A66F12&label=STARS&logo=github" alt="GitHub stars"/>
+</p>
+
+</details>
 
 ---
 
