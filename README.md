@@ -1,33 +1,33 @@
 <p align="center">
-  <img src="./assets/gold-profile.svg" width="100%" alt="Harshit Raj — animated crimson terminal profile, Data Science, AI/ML, GenAI and Full-Stack Engineering"/>
+  <img src="./assets/gold-profile.svg" width="100%" alt="Harshit Raj — animated gold terminal profile, Data Science, AI/ML, GenAI and Full-Stack Engineering"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BMSIT-B.E.%20Computer%20Science%20%26%20Engineering-B91C35?style=for-the-badge&logo=graduation-cap&logoColor=white" alt="BMSIT CSE"/>
-  <img src="https://img.shields.io/badge/2024--2028-Batch-991B30?style=for-the-badge&logo=bookstack&logoColor=white" alt="2024-2028"/>
-  <img src="https://img.shields.io/badge/CGPA-9.06-BE123C?style=for-the-badge&logo=academia&logoColor=white" alt="CGPA 9.06"/>
-  <img src="https://img.shields.io/badge/Bangalore-India-9F1239?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bangalore India"/>
+  <img src="https://img.shields.io/badge/BMSIT-B.E.%20Computer%20Science%20%26%20Engineering-926510?style=for-the-badge&logo=graduation-cap&logoColor=white" alt="BMSIT CSE"/>
+  <img src="https://img.shields.io/badge/2024--2028-Batch-78531B?style=for-the-badge&logo=bookstack&logoColor=white" alt="2024-2028"/>
+  <img src="https://img.shields.io/badge/CGPA-9.06-A66F12?style=for-the-badge&logo=academia&logoColor=white" alt="CGPA 9.06"/>
+  <img src="https://img.shields.io/badge/Bangalore-India-8A6217?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bangalore India"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/Harshitraj123/Portfolio-">
-    <img src="https://img.shields.io/badge/Portfolio-B91C35?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-926510?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://www.linkedin.com/in/harshitraj010204">
-    <img src="https://img.shields.io/badge/LinkedIn-991B30?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-78531B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:harshitraj13579@gmail.com">
-    <img src="https://img.shields.io/badge/Email-9B2038?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-805A18?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://github.com/Harshitraj123">
-    <img src="https://img.shields.io/badge/GitHub-29191D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-252219?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Harshitraj123&style=for-the-badge&color=B91C35&label=PROFILE+VIEWS" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/Harshitraj123?style=for-the-badge&color=991B30&label=FOLLOWERS&logo=github" alt="GitHub followers"/>
-  <img src="https://img.shields.io/github/stars/Harshitraj123?style=for-the-badge&color=BE123C&label=STARS&logo=github" alt="GitHub stars"/>
+  <img src="https://komarev.com/ghpvc/?username=Harshitraj123&style=for-the-badge&color=926510&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/Harshitraj123?style=for-the-badge&color=78531B&label=FOLLOWERS&logo=github" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/stars/Harshitraj123?style=for-the-badge&color=A66F12&label=STARS&logo=github" alt="GitHub stars"/>
 </p>
 
 ---
@@ -76,11 +76,11 @@ I am particularly interested in the complete product lifecycle: understanding th
   <img src="https://cdn.simpleicons.org/ollama/FFFFFF" width="48" height="48" alt="Ollama"/>
   <img src="https://cdn.simpleicons.org/langchain/1C3C3C" width="48" height="48" alt="LangChain"/>
   <img src="https://cdn.simpleicons.org/langgraph/FFFFFF" width="48" height="48" alt="LangGraph"/>
-  <img src="https://img.shields.io/badge/Google%20ADK-B91C35?style=flat-square&logo=google&logoColor=white" alt="Google ADK"/>
-  <img src="https://img.shields.io/badge/MCP-9B2038?style=flat-square&logoColor=white" alt="MCP"/>
-  <img src="https://img.shields.io/badge/RAG-B91C35?style=flat-square&logoColor=white" alt="RAG"/>
-  <img src="https://img.shields.io/badge/FAISS-600E24?style=flat-square&logoColor=white" alt="FAISS"/>
-  <img src="https://img.shields.io/badge/Chroma-991B30?style=flat-square&logoColor=white" alt="Chroma"/>
+  <img src="https://img.shields.io/badge/Google%20ADK-4338CA?style=flat-square&logo=google&logoColor=white" alt="Google ADK"/>
+  <img src="https://img.shields.io/badge/MCP-5B21B6?style=flat-square&logoColor=white" alt="MCP"/>
+  <img src="https://img.shields.io/badge/RAG-6D28D9?style=flat-square&logoColor=white" alt="RAG"/>
+  <img src="https://img.shields.io/badge/FAISS-312E81?style=flat-square&logoColor=white" alt="FAISS"/>
+  <img src="https://img.shields.io/badge/Chroma-4C1D95?style=flat-square&logoColor=white" alt="Chroma"/>
 </p>
 
 ### 🧠 Data Science & ML
@@ -286,18 +286,18 @@ Worked in a practical data science environment focused on applying analytical an
 
 ## 📜 Certifications
 
-### 🔴 Google / Coursera
+### 🟣 Google / Coursera
 
 <p>
-  <img src="https://img.shields.io/badge/Google%20AI%20Essentials-Coursera-B91C35?style=for-the-badge&logo=google&logoColor=white" alt="Google AI Essentials"/>
-  <img src="https://img.shields.io/badge/Google%20Prompting%20Essentials-Coursera-991B30?style=for-the-badge&logo=google&logoColor=white" alt="Google Prompting Essentials"/>
+  <img src="https://img.shields.io/badge/Google%20AI%20Essentials-Coursera-6D28D9?style=for-the-badge&logo=google&logoColor=white" alt="Google AI Essentials"/>
+  <img src="https://img.shields.io/badge/Google%20Prompting%20Essentials-Coursera-4C1D95?style=for-the-badge&logo=google&logoColor=white" alt="Google Prompting Essentials"/>
 </p>
 
-### 🔴 Additional Learning
+### 🟪 Additional Learning
 
 <p>
-  <img src="https://img.shields.io/badge/Coursera-AI%20%26%20Generative%20AI-9B2038?style=for-the-badge&logo=coursera&logoColor=white" alt="Coursera"/>
-  <img src="https://img.shields.io/badge/Udemy-Data%20Science%20%26%20AI-600E24?style=for-the-badge&logo=udemy&logoColor=white" alt="Udemy"/>
+  <img src="https://img.shields.io/badge/Coursera-AI%20%26%20Generative%20AI-5B21B6?style=for-the-badge&logo=coursera&logoColor=white" alt="Coursera"/>
+  <img src="https://img.shields.io/badge/Udemy-Data%20Science%20%26%20AI-312E81?style=for-the-badge&logo=udemy&logoColor=white" alt="Udemy"/>
 </p>
 
 ---
@@ -305,7 +305,7 @@ Worked in a practical data science environment focused on applying analytical an
 ## 🧩 Coding Profiles
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3200&pause=900&color=FF536D&center=true&vCenter=true&width=720&height=110&lines=Solving+DSA+Problems;Building+Better+Algorithms;Optimizing+Time+%26+Space;Learning+Every+Day;One+Problem+At+A+Time" alt="DSA solving animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3200&pause=900&color=FFA116&center=true&vCenter=true&width=720&height=110&lines=Solving+DSA+Problems;Building+Better+Algorithms;Optimizing+Time+%26+Space;Learning+Every+Day;One+Problem+At+A+Time" alt="DSA solving animation"/>
 </p>
 
 ---
@@ -313,12 +313,12 @@ Worked in a practical data science environment focused on applying analytical an
 ## 📈 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Harshitraj123&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=140D10&title_color=FF7185&icon_color=EF405A&text_color=FCE7EC" width="49%" alt="GitHub statistics"/>
-  <img src="https://streak-stats.demolab.com?user=Harshitraj123&hide_border=true&background=140D10&ring=EF405A&fire=FF334B&currStreakLabel=FF7185&sideLabels=FDA4B4&currStreakNum=FFF5F7&sideNums=FFE0E7&dates=C5A1AA" width="49%" alt="GitHub streak"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Harshitraj123&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=7C3AED&text_color=DDD6FE" width="49%" alt="GitHub statistics"/>
+  <img src="https://streak-stats.demolab.com?user=Harshitraj123&hide_border=true&background=0D1117&ring=7C3AED&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=C4B5FD&currStreakNum=F5F3FF&sideNums=EDE9FE&dates=94A3B8" width="49%" alt="GitHub streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshitraj123&layout=compact&langs_count=10&hide_border=true&bg_color=140D10&title_color=FF7185&text_color=FCE7EC&icon_color=EF405A" width="55%" alt="Top languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshitraj123&layout=compact&langs_count=10&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=DDD6FE&icon_color=7C3AED" width="55%" alt="Top languages"/>
 </p>
 
 ---
@@ -328,7 +328,7 @@ Worked in a practical data science environment focused on applying analytical an
 ## 🌌 Contribution Activity
 
 <p align="center">
-  <img src="https://readme-stats-theta-sepia.vercel.app/api/activity-graph?username=Harshitraj123&theme=dark&days=365&hide_border=true&bg_color=140D10&color=FF7185&line=EF405A&point=FFD5DC&area=true&area_color=9F1239" width="98%" alt="GitHub contribution activity"/>
+  <img src="https://readme-stats-theta-sepia.vercel.app/api/activity-graph?username=Harshitraj123&theme=dark&days=365&hide_border=true" width="98%" alt="GitHub contribution activity"/>
 </p>
 
 ---
@@ -395,16 +395,16 @@ Open To:
 
 <p align="center">
   <a href="mailto:harshitraj13579@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-9B2038?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+    <img src="https://img.shields.io/badge/Gmail-5B21B6?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
   <a href="https://www.linkedin.com/in/harshitraj010204">
-    <img src="https://img.shields.io/badge/LinkedIn-991B30?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-4C1D95?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/Harshitraj123">
-    <img src="https://img.shields.io/badge/GitHub-29191D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="https://github.com/Harshitraj123/Portfolio-">
-    <img src="https://img.shields.io/badge/Portfolio-B91C35?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
 
@@ -415,5 +415,5 @@ Open To:
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E11D48,50:B91C35,100:600E24&height=120&section=footer" width="100%" alt="Footer banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:6D28D9,100:312E81&height=120&section=footer" width="100%" alt="Footer banner"/>
 </p>
