@@ -30,7 +30,7 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           outputs: |
             dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%23800080
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23800080&color_dots=%23143C2A,%23216B40,%232A9953,%2349CF75,%2395F6AA
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23800080&color_dots=%23161B22,%230E4429,%23006D32,%2326A641,%2339D353
 
       - name: Generate Pac-Man contribution graph SVGs
         uses: abozanona/pacman-contribution-graph@70945878b1118303b37b88060fc7145e1a57d7b1
@@ -39,38 +39,6 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           games: "pacman"
           hide_month_labels: "false"
-
-      - name: Apply green arcade backgrounds
-        run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          import xml.etree.ElementTree as ET
-          for name in ('github-contribution-grid-snake.svg', 'github-contribution-grid-snake-dark.svg'):
-              path = Path('dist') / name
-              svg = path.read_text(encoding='utf-8')
-              root = ET.fromstring(svg)
-              x, y, width, height = root.attrib['viewBox'].split()
-              color = '#09291C' if '-dark' in name else '#DBF5E2'
-              background = f'<rect x="{x}" y="{y}" width="{width}" height="{height}" rx="10" fill="{color}"/>'
-              assert '</style>' in svg
-              svg = svg.replace('</style>', '</style>' + background, 1)
-              path.write_text(svg, encoding='utf-8')
-          for name in ('pacman-contribution-graph.svg', 'pacman-contribution-graph-dark.svg'):
-              path = Path('dist') / name
-              svg = path.read_text(encoding='utf-8')
-              dark = '-dark' in name
-              old = '#0d1117' if dark else '#ffffff'
-              new = '#09291C' if dark else '#DBF5E2'
-              background = f'<rect width="100%" height="100%" fill="{old}"/>'
-              assert background in svg, name
-              svg = svg.replace(background, f'<rect width="100%" height="100%" rx="10" fill="{new}"/>', 1)
-              if dark:
-                  svg = svg.replace('fill="#161b22"', 'fill="#143c2a"')
-                  svg = svg.replace('fill="#8b949e"', 'fill="#b5dbc0"')
-              else:
-                  svg = svg.replace('fill="#ebedf0"', 'fill="#c4e5cd"')
-              path.write_text(svg, encoding='utf-8')
-          PY
 
       - name: Validate all four animated SVGs
         run: |
@@ -88,7 +56,6 @@ jobs:
               assert ET.fromstring(svg).tag.endswith('}svg'), name
               assert '@keyframes' in svg or '<animate' in svg, name
               assert path.stat().st_size > 1000, name
-              assert ('#09291C' if '-dark' in name else '#DBF5E2') in svg, name
               if name == 'github-contribution-grid-snake-dark.svg':
                   assert '#800080' in svg.upper(), 'Expected purple snake'
               print(f'{name}: valid animated SVG ({path.stat().st_size} bytes)')
