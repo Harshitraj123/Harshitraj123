@@ -192,11 +192,7 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/pacman-contribution-graph-dark.svg?v=gold-restored-2">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/pacman-contribution-graph.svg?v=gold-restored-2">
-    <img src="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/pacman-contribution-graph.svg?v=gold-restored-2" width="98%" alt="Pac-Man contribution graph animation"/>
-  </picture>
+  <img src="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/pacman-contribution-graph-dark.svg?v=gold-restored-2" width="100%" alt="Animated Pac-Man contribution graph on black background"/>
 </p>
 
 ---
@@ -211,63 +207,19 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 
 ---
 
-## 🧭 Current Focus
-
-```yaml
-Learning:
-  - Generative AI
-  - LLM Engineering
-  - RAG
-  - Agentic AI
-  - MCP
-  - LangGraph
-  - FastAPI
-
-Building:
-  - AI-powered applications
-  - Full-stack AI products
-  - ML projects
-  - Multi-agent workflows
-
-Exploring:
-  - AI Engineering
-  - Retrieval Systems
-  - Agent Architecture
-  - AI + Full-Stack Product Development
-  - Scalable Backend Systems
-
-Open To:
-  - Data Science Internships
-  - AI/ML Internships
-  - GenAI / AI Engineering Internships
-  - Full-Stack Internships
-```
-
----
-
-## 🤝 Connect
-
 <p align="center">
-  <a href="mailto:harshitraj13579@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-5B21B6?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://www.linkedin.com/in/harshitraj010204">
-    <img src="https://img.shields.io/badge/LinkedIn-4C1D95?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/Harshitraj123">
-    <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://github.com/Harshitraj123/Portfolio-">
-    <img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
+  <img src="./assets/gold-current-focus.svg" width="100%" alt="Current Focus — Learning: GenAI, LLM engineering, RAG, agentic AI, MCP, LangGraph and FastAPI. Building: AI applications, full-stack AI products, ML projects and multi-agent workflows. Exploring: retrieval systems, agent architecture and scalable backends. Open to AI/ML, data science, GenAI and full-stack internships."/>
 </p>
 
 ---
 
 <p align="center">
-  <strong>“Build with purpose. Engineer with depth. Ship what matters.”</strong>
+  <img src="./assets/gold-connect.svg" width="100%" alt="Let's Connect — Build with purpose. Engineer with depth. Ship what matters."/>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:6D28D9,100:312E81&height=120&section=footer" width="100%" alt="Footer banner"/>
+  <a href="mailto:harshitraj13579@gmail.com"><img src="./assets/gold-link-email.svg" width="24%" alt="Gmail"/></a>
+  <a href="https://www.linkedin.com/in/harshitraj010204"><img src="./assets/gold-link-linkedin.svg" width="24%" alt="LinkedIn"/></a>
+  <a href="https://github.com/Harshitraj123"><img src="./assets/gold-link-github.svg" width="24%" alt="GitHub"/></a>
+  <a href="https://github.com/Harshitraj123/Portfolio-"><img src="./assets/gold-link-portfolio.svg" width="24%" alt="Portfolio"/></a>
 </p>
