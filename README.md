@@ -83,23 +83,13 @@
 ---
 
 <p align="center">
-  <img src="./assets/gold-projects-heading.svg" width="100%" alt="Featured Projects — selected AI, ML and software engineering work"/>
+  <img src="./assets/gold-featured-projects-unified.svg" width="100%" alt="Four featured projects in one continuous gold panel"/>
 </p>
-
 <p align="center">
-  <a href="https://github.com/Harshitraj123/End-to-End-Network-Security-MLOps-Pipeline"><img src="./assets/gold-project-01.svg" width="100%" alt="End-to-End Network Security MLOps Pipeline — view repository"/></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Harshitraj123/multimodal-rag-knowledge-assistant"><img src="./assets/gold-project-02.svg" width="100%" alt="Multimodal RAG Knowledge Assistant — view repository"/></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Harshitraj123/ai-interview-preparation-platform"><img src="./assets/gold-project-03.svg" width="100%" alt="PrepPilot — AI Interview Preparation Platform — view repository"/></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Harshitraj123/elderly-care-assistant"><img src="./assets/gold-project-04.svg" width="100%" alt="Elderly Care Assistant — view repository"/></a>
+  <a href="https://github.com/Harshitraj123/End-to-End-Network-Security-MLOps-Pipeline"><img src="./assets/gold-repo-network-security.svg" width="24%" alt="View Network Security MLOps repository"/></a>
+  <a href="https://github.com/Harshitraj123/multimodal-rag-knowledge-assistant"><img src="./assets/gold-repo-multimodal-rag.svg" width="24%" alt="View Multimodal RAG repository"/></a>
+  <a href="https://github.com/Harshitraj123/ai-interview-preparation-platform"><img src="./assets/gold-repo-preppilot.svg" width="24%" alt="View PrepPilot repository"/></a>
+  <a href="https://github.com/Harshitraj123/elderly-care-assistant"><img src="./assets/gold-repo-elderly-care.svg" width="24%" alt="View Elderly Care repository"/></a>
 </p>
 
 <details>
