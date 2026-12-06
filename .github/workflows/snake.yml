@@ -1,4 +1,4 @@
-name: Generate Contribution Animations
+name: Generate Contribution Snake
 
 on:
   schedule:
@@ -68,15 +68,7 @@ jobs:
           print(f'Verified all {len(expected_active)} active cells, positions and intensity levels against the GitHub API')
           PY
 
-      - name: Generate Pac-Man contribution graph SVGs
-        uses: abozanona/pacman-contribution-graph@70945878b1118303b37b88060fc7145e1a57d7b1
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          games: "pacman"
-          hide_month_labels: "false"
-
-      - name: Create pure-black arcade variants
+      - name: Create pure-black Snake variant
         run: |
           python3 - <<'PY'
           from pathlib import Path
@@ -90,14 +82,9 @@ jobs:
               f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#000000"/>', 1)
           snake = snake.replace('--ce:#161B22;--c0:#161B22', '--ce:#111111;--c0:#111111')
           (base / 'github-contribution-grid-snake-black.svg').write_text(snake, encoding='utf-8')
-          pacman = (base / 'pacman-contribution-graph-dark.svg').read_text(encoding='utf-8')
-          old = '<rect width="100%" height="100%" fill="#0d1117"/>'
-          assert old in pacman
-          pacman = pacman.replace(old, '<rect width="100%" height="100%" fill="#000000"/>', 1)
-          (base / 'pacman-contribution-graph-black.svg').write_text(pacman, encoding='utf-8')
           PY
 
-      - name: Validate all six animated SVGs
+      - name: Validate all three Snake SVGs
         run: |
           python3 - <<'PY'
           from pathlib import Path
@@ -105,10 +92,7 @@ jobs:
           for name in (
               'github-contribution-grid-snake.svg',
               'github-contribution-grid-snake-dark.svg',
-              'pacman-contribution-graph.svg',
-              'pacman-contribution-graph-dark.svg',
               'github-contribution-grid-snake-black.svg',
-              'pacman-contribution-graph-black.svg',
           ):
               path = Path('dist') / name
               svg = path.read_text(encoding='utf-8')
