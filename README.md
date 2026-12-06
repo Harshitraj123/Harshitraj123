@@ -3,18 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Harshitraj123/Portfolio-">
-    <img src="https://img.shields.io/badge/Portfolio-926510?style=for-the-badge&labelColor=44300B&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/harshitraj010204">
-    <img src="https://img.shields.io/badge/LinkedIn-78531B?style=for-the-badge&labelColor=44300B&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:harshitraj13579@gmail.com">
-    <img src="https://img.shields.io/badge/Email-805A18?style=for-the-badge&labelColor=44300B&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://github.com/Harshitraj123">
-    <img src="https://img.shields.io/badge/GitHub-926510?style=for-the-badge&labelColor=44300B&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
+  <a href="https://github.com/Harshitraj123/Portfolio-"><img src="./assets/gold-link-portfolio.svg" width="24%" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/harshitraj010204"><img src="./assets/gold-link-linkedin.svg" width="24%" alt="LinkedIn"/></a>
+  <a href="mailto:harshitraj13579@gmail.com"><img src="./assets/gold-link-email.svg" width="24%" alt="Email"/></a>
+  <a href="https://github.com/Harshitraj123"><img src="./assets/gold-link-github.svg" width="24%" alt="GitHub"/></a>
 </p>
 
 <p align="center">
