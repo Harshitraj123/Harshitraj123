@@ -1,5 +1,5 @@
 <p align="center">
-<img src="./assets/gold-profile-integrated-top.svg" width="100%" alt="Harshit Raj — animated personal profile and education"/><br/><a href="https://github.com/Harshitraj123/Portfolio-"><img src="./assets/gold-profile-integrated-portfolio.svg" width="25%" alt="Portfolio"/></a><a href="https://www.linkedin.com/in/harshitraj010204"><img src="./assets/gold-profile-integrated-linkedin.svg" width="25%" alt="LinkedIn"/></a><a href="mailto:harshitraj13579@gmail.com"><img src="./assets/gold-profile-integrated-email.svg" width="25%" alt="Email"/></a><a href="https://github.com/Harshitraj123"><img src="./assets/gold-profile-integrated-github.svg" width="25%" alt="GitHub"/></a>
+<a href="https://github.com/Harshitraj123/Portfolio-"><img src="./assets/gold-profile-seamless-portfolio.svg" width="25%" alt="Open Portfolio — Harshit Raj profile"/></a><a href="https://www.linkedin.com/in/harshitraj010204"><img src="./assets/gold-profile-seamless-linkedin.svg" width="25%" alt="Open LinkedIn — Harshit Raj profile"/></a><a href="mailto:harshitraj13579@gmail.com"><img src="./assets/gold-profile-seamless-email.svg" width="25%" alt="Open Email — Harshit Raj profile"/></a><a href="https://github.com/Harshitraj123"><img src="./assets/gold-profile-seamless-github.svg" width="25%" alt="Open GitHub — Harshit Raj profile"/></a>
 </p>
 
 ---
