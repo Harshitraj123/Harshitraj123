@@ -73,6 +73,46 @@ def loop_animation(match):
     return tag[:-1] + ' keyTimes="' + ";".join(f"{t:.4f}" for t in times) + '">'
 
 svg = re.sub(r'<animate(?:Transform)?\b[^>]*>', loop_animation, svg)
+
+# Pure black canvas, including the separators between the language slices.
+svg = svg.replace("#00000f", "#000000")
+
+# The upstream language chart is a distinct group. Keep its real proportions
+# and colors; animate the ring independently of its readable legend.
+pie_start = svg.index('<g transform="translate(40, 520)">')
+pie_end = svg.index('<g><text style="font-size: 32px; font-weight: bold;"', pie_start)
+pie = svg[pie_start:pie_end]
+ring_start = '<g transform="translate(130, 130)">'
+assert ring_start in pie
+pie = pie.replace(
+    ring_start,
+    ring_start + '<animateTransform attributeName="transform" type="rotate" '
+    'values="0;360" dur="24s" repeatCount="indefinite" additive="sum"/>',
+    1,
+)
+
+# Animate each legend label with a staggered highlight and gentle movement.
+# Remove its old fade so the text never vanishes.
+label_count = 0
+def animate_label(match):
+    global label_count
+    tag, label = match.group(1), match.group(2)
+    phase = label_count * 0.65
+    label_count += 1
+    tag = tag.replace('class="fill-fg"', 'fill="#f4f4f4" font-weight="700"')
+    return (tag + label
+        + f'<animate attributeName="fill" values="#f4f4f4;#ffd35a;#f4f4f4;#f4f4f4" '
+          f'keyTimes="0;.18;.38;1" dur="5s" begin="{phase}s" repeatCount="indefinite"/>'
+        + f'<animateTransform attributeName="transform" type="translate" '
+          f'values="0 0;4 0;0 0;0 0" keyTimes="0;.18;.38;1" dur="5s" '
+          f'begin="{phase}s" repeatCount="indefinite"/></text>')
+pie = re.sub(
+    r'(<text dominant-baseline="middle" x="26"[^>]*>)([^<]+)<animate[^>]*></animate></text>',
+    animate_label, pie,
+)
+assert label_count > 0, "Language legend not found"
+svg = svg[:pie_start] + pie + svg[pie_end:]
+
 svg = svg.replace('height="850" viewBox="0 0 1280 850"', 'height="1010" viewBox="0 0 1280 1010"', 1)
 svg = svg.replace('width="1280" height="850" class="fill-bg"', 'width="1280" height="1010" class="fill-bg"', 1)
 cards = []
@@ -83,21 +123,30 @@ for index, (label, value, detail) in enumerate([
 ]):
     x = 24 + index * 414
     cards.append(f'''<g>
-      <rect x="{x}" y="865" width="404" height="115" rx="13" fill="#0d1120" stroke="#263e66"/>
-      <rect x="{x}" y="865" width="404" height="115" rx="13" fill="none" stroke="#f5c85e" stroke-opacity=".18">
-        <animate attributeName="stroke-opacity" values=".18;.85;.18" dur="5s" begin="{index * .5}s" repeatCount="indefinite"/>
+      <defs><clipPath id="metric-clip-{index}"><rect x="{x}" y="865" width="404" height="115" rx="14"/></clipPath></defs>
+      <rect x="{x}" y="865" width="404" height="115" rx="14" fill="url(#metric-gold)" stroke="#e0aa2c" stroke-width="1.5"/>
+      <g clip-path="url(#metric-clip-{index})">
+        <path d="M{x-125} 865H{x-65}L{x-125} 980H{x-185}Z" fill="#ffffff" opacity=".18">
+          <animateTransform attributeName="transform" type="translate" values="0 0;620 0;620 0" keyTimes="0;.60;1" dur="6s" begin="{index * .6}s" repeatCount="indefinite"/>
+        </path>
+      </g>
+      <rect x="{x+1}" y="866" width="402" height="113" rx="13" fill="none" stroke="#fff5bd" stroke-width="2" stroke-opacity=".25">
+        <animate attributeName="stroke-opacity" values=".25;1;.25" dur="4s" begin="{index * .5}s" repeatCount="indefinite"/>
       </rect>
-      <text x="{x+202}" y="891" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="1" fill="#d3d9eb">{label}</text>
-      <text x="{x+202}" y="934" text-anchor="middle" font-size="38" font-weight="800" fill="#ffc837">{value}
-        <animate attributeName="opacity" values=".8;1;1;.8" dur="5s" begin="{index * .5}s" repeatCount="indefinite"/>
+      <text x="{x+202}" y="890" text-anchor="middle" font-size="15" font-weight="800" letter-spacing="1" fill="#382600">{label}</text>
+      <text x="{x+202}" y="937" text-anchor="middle" font-size="43" font-weight="800" fill="#211600">{value}
+        <animate attributeName="opacity" values=".88;1;1;.88" dur="4s" begin="{index * .5}s" repeatCount="indefinite"/>
       </text>
-      <text x="{x+202}" y="961" text-anchor="middle" font-size="13" fill="#aab5ca">{detail}</text>
+      <text x="{x+202}" y="962" text-anchor="middle" font-size="14" font-weight="600" fill="#503500">{detail}</text>
     </g>''')
-footer = '<g font-family="Arial,sans-serif">' + "".join(cards) + '</g>'
+footer = '<defs><linearGradient id="metric-gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3be35"/><stop offset=".5" stop-color="#ffe58a"/><stop offset="1" stop-color="#dba229"/></linearGradient></defs>'
+footer += '<g font-family="Arial,sans-serif">' + "".join(cards) + '</g>'
 footer += '<text x="640" y="1000" text-anchor="middle" font-size="12" fill="#aab5ca">Contribution calendar: ' + str(days[0][0]) + ' / ' + str(days[-1][0]) + ' · Visible GitHub activity</text>'
 svg = svg.replace("</svg>", footer + "</svg>", 1)
 root = ET.fromstring(svg)
 assert root.get("viewBox") == "0 0 1280 1010"
 assert svg.count('repeatCount="indefinite"') > 6
+assert "fill: #000000" in svg and "metric-gold" in svg
+assert 'type="rotate"' in svg and label_count > 0
 GRAPH.write_text(svg, encoding="utf-8")
 print(f"Calendar verified: total={calendar['totalContributions']}, current={current}, longest={longest}")
