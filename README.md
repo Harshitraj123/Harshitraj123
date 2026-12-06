@@ -161,25 +161,11 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 
 ---
 
-## 💼 Experience
+## 💼 **Experience**
 
-### Data Science Intern — Thiranex
-
-**August 30, 2026 – September 29, 2026**
-
-Worked in a practical data science environment focused on applying analytical and machine-learning workflows to real-world problem solving.
-
-**Scope of Work**
-
-- Worked with structured datasets and Python-based data workflows
-- Applied data preprocessing and exploratory analysis techniques
-- Practiced feature-oriented analysis for machine-learning tasks
-- Worked through model experimentation and evaluation workflows
-- Translated analytical findings into practical engineering outputs
-
-**Skills**
-
-`Python` `Pandas` `NumPy` `EDA` `Feature Engineering` `Machine Learning`
+<p align="center">
+  <img src="./assets/gold-experience.svg" width="100%" alt="Data Science Intern at Thiranex, 30 August to 29 September 2026: data preprocessing, EDA, feature engineering and model evaluation. AI &amp; ML Intern at EWB Courses: one-month internship and assigned real-world project completed; certificate issued 31 October 2026."/>
+</p>
 
 ---
 
