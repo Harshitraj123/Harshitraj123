@@ -42,7 +42,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git restore --worktree -- profile-3d-contrib/profile-night-animated.svg
-          git add profile-3d-contrib/profile-night-complete.svg
+          cp profile-3d-contrib/profile-night-complete.svg profile-3d-contrib/profile-language-focus-v3.svg
+          git add profile-3d-contrib/profile-night-complete.svg profile-3d-contrib/profile-language-focus-v3.svg
           git diff --cached --quiet && exit 0
           git commit -m "Refresh animated 3D contribution graph and streaks"
           git pull --rebase origin main
