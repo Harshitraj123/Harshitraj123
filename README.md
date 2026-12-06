@@ -181,51 +181,6 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 
 ---
 
-## 🏆 Achievements
-
-<table align="center" width="100%">
-<tr>
-<th>Recognition</th>
-<th>Details</th>
-</tr>
-<tr>
-<td align="center"><strong>🎓 Academic Performance</strong></td>
-<td>Maintaining a <strong>9.06 CGPA</strong> in B.E. Computer Science & Engineering</td>
-</tr>
-<tr>
-<td align="center"><strong>🔬 CNI Summer School 2026</strong></td>
-<td>Selected for the summer school on <strong>Model Approximation in MDPs and POMDPs</strong></td>
-</tr>
-<tr>
-<td align="center"><strong>🤖 AI Engineering</strong></td>
-<td>Built a secure multi-agent elderly-care system using Google ADK, MCP and FastAPI</td>
-</tr>
-<tr>
-<td align="center"><strong>🧠 Agentic AI</strong></td>
-<td>Built a research-oriented Deep Agent application using LangChain, LangGraph, Groq and Tavily</td>
-</tr>
-</table>
-
----
-
-## 📜 Certifications
-
-### 🟣 Google / Coursera
-
-<p>
-  <img src="https://img.shields.io/badge/Google%20AI%20Essentials-Coursera-6D28D9?style=for-the-badge&logo=google&logoColor=white" alt="Google AI Essentials"/>
-  <img src="https://img.shields.io/badge/Google%20Prompting%20Essentials-Coursera-4C1D95?style=for-the-badge&logo=google&logoColor=white" alt="Google Prompting Essentials"/>
-</p>
-
-### 🟪 Additional Learning
-
-<p>
-  <img src="https://img.shields.io/badge/Coursera-AI%20%26%20Generative%20AI-5B21B6?style=for-the-badge&logo=coursera&logoColor=white" alt="Coursera"/>
-  <img src="https://img.shields.io/badge/Udemy-Data%20Science%20%26%20AI-312E81?style=for-the-badge&logo=udemy&logoColor=white" alt="Udemy"/>
-</p>
-
----
-
 ## 🧩 Coding Profiles
 
 <p align="center">
