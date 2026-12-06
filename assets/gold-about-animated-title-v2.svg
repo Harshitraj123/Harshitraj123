@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="785" viewBox="0 0 540 785" role="img" aria-labelledby="title desc"><title id="title">About Harshit Raj</title><desc id="desc">I'm a third-year Computer Science &amp; Engineering student at BMS Institute of Technology &amp; Management, building at the intersection of Data Science, AI Engineering and Full-Stack Development.
+
+I enjoy turning complex problems into practical software — from preparing data and training machine learning models to designing intelligent applications backed by reliable APIs.
+
+What I work on
+
+Data Science &amp; ML — data analysis, feature engineering, predictive modeling and model evaluation.
+Generative &amp; Agentic AI — LLM applications, RAG pipelines, multi-agent workflows and MCP integrations.
+Software Engineering — backend APIs, full-stack applications and problem solving with Python, Java and C++.
+
+My goal is to build AI systems that go beyond prototypes: grounded in data, thoughtfully designed and maintainable.
+
+Open To
+
+Data Science · AI/ML · GenAI &amp; AI Engineering · Full-Stack AI Internships</desc><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#49300a"/><stop offset=".5" stop-color="#251b09"/><stop offset="1" stop-color="#392709"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#d4af37" stroke-opacity=".055"/></pattern></defs><rect x="1" y="1" width="538" height="783" rx="17" fill="url(#bg)" stroke="#c6983e" stroke-width="1.5"/><rect x="2" y="2" width="536" height="781" rx="16" fill="url(#grid)"/><g font-family="Arial, sans-serif"><text x="28" y="40" fill="#ffe6a1" font-size="27" font-weight="800" letter-spacing=".6">ABOUT ME<animate attributeName="fill" values="#ffe6a1;#ffc63e;#fff6d5;#ffe6a1" keyTimes="0;.35;.65;1" dur="4s" repeatCount="indefinite"/><animate attributeName="letter-spacing" values=".6;1.8;.6" dur="4s" repeatCount="indefinite"/></text><path d="M28 54H512" stroke="#9e762b"/><text x="28" y="77" font-size="18" font-weight="600" fill="#f7edda">I'm a third-year Computer Science &amp; Engineering</text>
+<text x="28" y="101" font-size="18" font-weight="600" fill="#f7edda">student at BMS Institute of Technology &amp;</text>
+<text x="28" y="125" font-size="18" font-weight="600" fill="#f7edda">Management, building at the intersection of Data</text>
+<text x="28" y="149" font-size="18" font-weight="600" fill="#f7edda">Science, AI Engineering and Full-Stack</text>
+<text x="28" y="173" font-size="18" font-weight="600" fill="#f7edda">Development.</text>
+<text x="28" y="209" font-size="18" font-weight="400" fill="#f7edda">I enjoy turning complex problems into practical</text>
+<text x="28" y="233" font-size="18" font-weight="400" fill="#f7edda">software — from preparing data and training machine</text>
+<text x="28" y="257" font-size="18" font-weight="400" fill="#f7edda">learning models to designing intelligent</text>
+<text x="28" y="281" font-size="18" font-weight="400" fill="#f7edda">applications backed by reliable APIs.</text>
+<path d="M28 308H512" stroke="#98702c" stroke-opacity=".75"/>
+<text x="28" y="331" font-size="20" font-weight="700" fill="#ffdb7b">WHAT I WORK ON</text>
+<rect x="29" y="353" width="5" height="15" rx="2" fill="#ffc107"/>
+<text x="43" y="364" font-size="18" font-weight="700" fill="#ffdc8a">Data Science &amp; ML</text>
+<text x="43" y="388" font-size="18" font-weight="400" fill="#f7edda">data analysis, feature engineering, predictive</text>
+<text x="43" y="412" font-size="18" font-weight="400" fill="#f7edda">modeling and model evaluation.</text>
+<rect x="29" y="433" width="5" height="15" rx="2" fill="#ffc107"/>
+<text x="43" y="444" font-size="18" font-weight="700" fill="#ffdc8a">Generative &amp; Agentic AI</text>
+<text x="43" y="468" font-size="18" font-weight="400" fill="#f7edda">LLM applications, RAG pipelines, multi-agent</text>
+<text x="43" y="492" font-size="18" font-weight="400" fill="#f7edda">workflows and MCP integrations.</text>
+<rect x="29" y="513" width="5" height="15" rx="2" fill="#ffc107"/>
+<text x="43" y="524" font-size="18" font-weight="700" fill="#ffdc8a">Software Engineering</text>
+<text x="43" y="548" font-size="18" font-weight="400" fill="#f7edda">backend APIs, full-stack applications and problem</text>
+<text x="43" y="572" font-size="18" font-weight="400" fill="#f7edda">solving with Python, Java and C++.</text>
+<text x="28" y="604" font-size="18" font-weight="400" fill="#f7edda">My goal is to build AI systems that go beyond</text>
+<text x="28" y="628" font-size="18" font-weight="400" fill="#f7edda">prototypes: grounded in data, thoughtfully designed</text>
+<text x="28" y="652" font-size="18" font-weight="400" fill="#f7edda">and maintainable.</text>
+<rect x="22" y="670" width="496" height="91" rx="11" fill="#503610" stroke="#b98d3e"/>
+<text x="39" y="694" font-size="15" font-weight="700" fill="#ffdb7b">OPEN TO</text>
+<text x="39" y="718" font-size="17" font-weight="600" fill="#fff2cd">Data Science · AI/ML · GenAI &amp; AI Engineering ·</text>
+<text x="39" y="742" font-size="17" font-weight="600" fill="#fff2cd">Full-Stack AI Internships</text></g></svg>
