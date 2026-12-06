@@ -172,7 +172,7 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 </p>
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-animated.svg" width="100%" alt="Animated 3D GitHub contribution calendar, language breakdown, activity radar, contributions, stars and forks"/>
+  <img src="./profile-3d-contrib/profile-night-complete.svg" width="100%" alt="Animated 3D GitHub contribution calendar, language breakdown, activity radar, contributions, stars and forks"/>
 </p>
 
 ---
