@@ -192,7 +192,7 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/pacman-contribution-graph-dark.svg?v=gold-restored-2" width="100%" alt="Animated Pac-Man contribution graph on black background"/>
+  <img src="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/pacman-contribution-graph-black.svg" width="100%" alt="Animated Pac-Man contribution graph on black background"/>
 </p>
 
 ---
@@ -202,7 +202,7 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/github-contribution-grid-snake-dark.svg?v=gold-restored-2" width="100%" alt="Animated purple snake consuming green GitHub contribution blocks"/>
+  <img src="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/github-contribution-grid-snake-black.svg" width="100%" alt="Animated purple snake consuming green GitHub contribution blocks"/>
 </p>
 
 ---
