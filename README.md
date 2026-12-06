@@ -50,60 +50,24 @@ My goal is to build AI systems that go beyond prototypes: grounded in data, thou
 </table>
 ---
 
-## ⚡ Tech Stack
+## 🛠️ **Tech Stack**
 
-### 💻 Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,javascript,html,css&perline=6" alt="Languages"/>
+<p align="center">
+  <img src="./assets/gold-tech-stack.svg" width="100%" alt="Animated gold technology stack: Programming Languages, Generative AI and Agentic Systems, Data Science and Machine Learning, Frontend Development, Backend and API Engineering, Databases and Vector Search, DevOps and MLOps"/>
 </p>
 
-### 🤖 AI / ML
+<details>
+<summary><strong>View technology list</strong></summary>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python&perline=1" alt="Python"/>
-  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="48" height="48" alt="Hugging Face"/>
-  <img src="https://avatars.githubusercontent.com/u/14957082?s=200&v=4" width="48" height="48" alt="OpenAI"/>
-  <img src="https://cdn.simpleicons.org/ollama/FFFFFF" width="48" height="48" alt="Ollama"/>
-  <img src="https://cdn.simpleicons.org/langchain/1C3C3C" width="48" height="48" alt="LangChain"/>
-  <img src="https://cdn.simpleicons.org/langgraph/FFFFFF" width="48" height="48" alt="LangGraph"/>
-  <img src="https://img.shields.io/badge/Google%20ADK-4338CA?style=flat-square&logo=google&logoColor=white" alt="Google ADK"/>
-  <img src="https://img.shields.io/badge/MCP-5B21B6?style=flat-square&logoColor=white" alt="MCP"/>
-  <img src="https://img.shields.io/badge/RAG-6D28D9?style=flat-square&logoColor=white" alt="RAG"/>
-  <img src="https://img.shields.io/badge/FAISS-312E81?style=flat-square&logoColor=white" alt="FAISS"/>
-  <img src="https://img.shields.io/badge/Chroma-4C1D95?style=flat-square&logoColor=white" alt="Chroma"/>
-</p>
+- **Programming Languages:** Python, Java, C++, JavaScript, HTML5, CSS3, SQL
+- **Generative AI & Agentic Systems:** OpenAI, Gemini, Hugging Face, Ollama, LangChain, LangGraph, Google ADK, MCP, RAG, Deep Agents, Groq, Tavily, Sentence Transformers, BM25
+- **Data Science & Machine Learning:** NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, SciPy, TensorFlow, PyTorch, CatBoost, Plotly, Jupyter, Streamlit
+- **Frontend Development:** React, Tailwind CSS, Vite, Sass, React Router, Axios
+- **Backend & API Engineering:** Node.js, Express.js, FastAPI, Pydantic, Uvicorn, JWT, SQLAlchemy, Mongoose
+- **Databases & Vector Search:** MongoDB, PostgreSQL, MySQL, SQLite, Redis, FAISS, ChromaDB
+- **DevOps, MLOps & Development Tools:** Git, GitHub, GitHub Actions, Docker, Linux, VS Code, Postman, npm, MLflow, pytest
 
-### 🧠 Data Science & ML
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,sklearn,pytorch,tensorflow&perline=4" alt="Python Scikit-learn PyTorch TensorFlow"/>
-  <img src="https://cdn.simpleicons.org/numpy/4DABCF" width="48" height="48" alt="NumPy"/>
-  <img src="https://cdn.simpleicons.org/pandas/150458" width="48" height="48" alt="Pandas"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="48" height="48" alt="Matplotlib"/>
-  <img src="https://raw.githubusercontent.com/mwaskom/seaborn/master/doc/_static/logo-mark-lightbg.svg" width="48" height="48" alt="Seaborn"/>
-  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="48" height="48" alt="Streamlit"/>
-  <img src="https://cdn.simpleicons.org/jupyter/F37626" width="48" height="48" alt="Jupyter"/>
-</p>
-
-### 🎨 Frontend — MERN
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,react,tailwindcss,vite&perline=6" alt="MERN frontend"/>
-</p>
-
-### ⚙️ Backend & Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,postgres,mysql,redis&perline=7" alt="MERN backend and databases"/>
-</p>
-
-### ☁️ Cloud, DevOps & Tooling
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,npm&perline=7" alt="Cloud DevOps tooling"/>
-</p>
-
+</details>
 
 ---
 
