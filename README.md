@@ -1,18 +1,8 @@
 <p align="center">
-  <img src="./assets/gold-profile.svg" width="100%" alt="Harshit Raj — animated gold terminal profile, Data Science, AI/ML, GenAI and Full-Stack Engineering; BMSIT, 2024–2028, CGPA 9.06, Bengaluru, India"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Harshitraj123/Portfolio-"><img src="./assets/gold-link-portfolio.svg" width="24%" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/harshitraj010204"><img src="./assets/gold-link-linkedin.svg" width="24%" alt="LinkedIn"/></a>
-  <a href="mailto:harshitraj13579@gmail.com"><img src="./assets/gold-link-email.svg" width="24%" alt="Email"/></a>
-  <a href="https://github.com/Harshitraj123"><img src="./assets/gold-link-github.svg" width="24%" alt="GitHub"/></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Harshitraj123&style=for-the-badge&color=926510&label=PROFILE+VIEWS" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/Harshitraj123?style=for-the-badge&labelColor=44300B&color=78531B&label=FOLLOWERS&logo=github" alt="GitHub followers"/>
-  <img src="https://img.shields.io/github/stars/Harshitraj123?style=for-the-badge&labelColor=44300B&color=A66F12&label=STARS&logo=github" alt="GitHub stars"/>
+<img src="./assets/gold-profile-joined.svg" width="100%" alt="Harshit Raj — animated gold terminal profile, Data Science, AI/ML, GenAI and Full-Stack Engineering; BMSIT, 2024–2028, CGPA 9.06, Bengaluru, India"/><br/>
+<a href="https://github.com/Harshitraj123/Portfolio-"><img src="./assets/gold-header-portfolio.svg" width="25%" alt="Portfolio"/></a><a href="https://www.linkedin.com/in/harshitraj010204"><img src="./assets/gold-header-linkedin.svg" width="25%" alt="LinkedIn"/></a><a href="mailto:harshitraj13579@gmail.com"><img src="./assets/gold-header-email.svg" width="25%" alt="Email"/></a><a href="https://github.com/Harshitraj123"><img src="./assets/gold-header-github.svg" width="25%" alt="GitHub"/></a><br/>
+<img src="./assets/gold-header-stat-left.svg" width="25.3%" alt=""/><img src="https://komarev.com/ghpvc/?username=Harshitraj123&style=for-the-badge&color=926510&label=PROFILE+VIEWS" width="18.7%" alt="Profile views"/><img src="https://img.shields.io/github/followers/Harshitraj123?style=for-the-badge&labelColor=4A3209&color=78531B&label=FOLLOWERS&logo=github" width="17.3%" alt="GitHub followers"/><img src="https://img.shields.io/github/stars/Harshitraj123?style=for-the-badge&labelColor=4A3209&color=A66F12&label=STARS&logo=github" width="13.4%" alt="GitHub stars"/><img src="./assets/gold-header-stat-right.svg" width="25.3%" alt=""/><br/>
+<img src="./assets/gold-header-footer.svg" width="100%" alt=""/>
 </p>
 
 ---
