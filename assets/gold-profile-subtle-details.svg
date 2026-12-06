@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="674" viewBox="0 0 1080 674" role="img" aria-labelledby="title desc">
+  <title id="title">Harshit Raj — animated gold terminal profile</title>
+  <desc id="desc">Harshit Raj, computer science engineering student focused on data science, AI, machine learning, generative AI and full-stack development. Golden orbital monogram and animated terminal.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#382707"/><stop offset=".5" stop-color="#191305"/><stop offset="1" stop-color="#4a3209"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2d230f"/><stop offset="1" stop-color="#151109"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1b4"/><stop offset=".4" stop-color="#ffc107"/><stop offset="1" stop-color="#ae7716"/></linearGradient>
+    <linearGradient id="edge"><stop stop-color="#d4af37"/><stop offset=".5" stop-color="#8a611b"/><stop offset="1" stop-color="#e8b84e"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#ffc107" stop-opacity=".22"/><stop offset="1" stop-color="#ffc107" stop-opacity="0"/></radialGradient>
+    <radialGradient id="spark"><stop stop-color="#ffefae"/><stop offset=".24" stop-color="#ffc107"/><stop offset="1" stop-color="#ffc107" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d4af37" stroke-opacity=".07"/></pattern>
+    <clipPath id="outer"><rect x="1" y="1" width="1078" height="672" rx="22"/></clipPath>
+    <clipPath id="typing"><rect x="582" y="283" width="270" height="23"><animate attributeName="width" values="0;0;270;270;0" keyTimes="0;.08;.45;.91;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="track"><rect x="582" y="324" width="433" height="4" rx="2"/></clipPath>
+    <style>
+      .mono{font-family:ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace}
+      .small{font-size:11px;letter-spacing:2px;fill:#d8c59b}
+      .label{font-size:12px;letter-spacing:1.2px;fill:#d8c59b}
+      .value{font-size:15px;fill:#f6f0df}
+      .accent{fill:#f5c653}
+      @media(prefers-reduced-motion:reduce){.motion{display:none}}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1078" height="672" rx="22" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.4"/>
+  <g clip-path="url(#outer)">
+    <rect width="1080" height="674" fill="url(#grid)"/>
+    <circle cx="270" cy="200" r="230" fill="url(#halo)"/>
+    <path d="M0 166H1080" stroke="#d4af37" stroke-opacity=".12"/>
+    <rect class="motion" x="0" y="0" width="1080" height="1" fill="#ffc107" opacity=".16"><animate attributeName="y" from="0" to="674" dur="12s" repeatCount="indefinite"/></rect>
+  </g>
+  <g class="mono">
+    <text x="34" y="32" class="small">01 / PERSONAL PROFILE</text>
+    <text x="1046" y="32" class="small" text-anchor="end">HARSHITRAJ123 / GITHUB</text>
+    <rect x="34" y="49" width="461" height="318" rx="15" fill="url(#panel)" stroke="#806026"/>
+    <rect x="519" y="49" width="527" height="318" rx="15" fill="url(#panel)" stroke="#806026"/>
+    <rect class="motion" x="34" y="49" width="461" height="318" rx="15" fill="none" stroke="#ffc107" opacity=".15"><animate attributeName="opacity" values=".12;.4;.12" dur="5s" repeatCount="indefinite"/></rect>
+    <rect class="motion" x="519" y="49" width="527" height="318" rx="15" fill="none" stroke="#ffc107" opacity=".15"><animate attributeName="opacity" values=".12;.35;.12" dur="6s" repeatCount="indefinite"/></rect>
+    <text x="54" y="79" class="small accent">// IDENTITY</text>
+    <text x="475" y="79" class="small" text-anchor="end">HR / 01</text>
+    <path d="M54 91H475" stroke="#38301d"/>
+    <g transform="translate(264 207)">
+      <circle r="102" fill="url(#halo)"/>
+      <circle r="89" fill="none" stroke="#b38a35" stroke-opacity=".2"/>
+      <ellipse rx="121" ry="57" transform="rotate(-26)" fill="none" stroke="#d4af37" stroke-opacity=".44"/>
+      <ellipse rx="112" ry="72" transform="rotate(36)" fill="none" stroke="#d4af37" stroke-opacity=".27"/>
+      <g class="motion">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="16s" repeatCount="indefinite"/>
+        <circle cx="89" cy="0" r="13" fill="url(#spark)"/><circle cx="89" cy="0" r="3" fill="#ffe3a0"/>
+      </g>
+      <g transform="rotate(-26)"><g class="motion">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="23s" repeatCount="indefinite"/>
+        <circle cx="116" cy="0" r="10" fill="url(#spark)"/><circle cx="116" cy="0" r="2.5" fill="#ffc107"/>
+      </g></g>
+      <circle cx="-99" cy="-40" r="3" fill="#d4af37" opacity=".8"/>
+      <circle cx="70" cy="75" r="3" fill="#d4af37" opacity=".75"/>
+      <text x="0" y="36" text-anchor="middle" font-family="Georgia,Times New Roman,serif" font-size="113" font-weight="700" letter-spacing="-8" fill="url(#gold)">HR</text>
+    </g>
+    <text x="264" y="321" font-size="19" font-weight="700" letter-spacing="5" fill="#f5eedb" text-anchor="middle">HARSHIT RAJ</text>
+    <text x="264" y="342" class="small" text-anchor="middle">CSE STUDENT / AI &amp; SOFTWARE</text>
+    <path d="M507 60V354" stroke="#8c6b2c" stroke-opacity=".5"/>
+    <circle cx="507" cy="166" r="11" fill="url(#spark)" opacity=".8"/>
+    <circle cx="507" cy="166" r="2.5" fill="#ffcf50"/>
+    <circle cx="541" cy="74" r="4" fill="#ffc107"/>
+    <circle cx="555" cy="74" r="4" fill="#65512b"/>
+    <circle cx="569" cy="74" r="4" fill="#3d3522"/>
+    <text x="589" y="78" class="small">HARSHIT / SYSTEM</text>
+    <text x="1025" y="78" class="small" text-anchor="end">LEARNING / BUILDING</text>
+    <path d="M539 91H1025" stroke="#38301d"/>
+    <text x="541" y="116" font-size="14" class="accent">$ whoami</text>
+    <text x="541" y="147" font-size="28" font-weight="700" fill="#fff8e8">Harshit Raj</text>
+    <text x="541" y="175" class="label">ROLE</text>
+    <text x="628" y="175" class="value">CSE Student / AI &amp; Full-Stack</text>
+    <text x="541" y="201" class="label">FOCUS</text>
+    <text x="628" y="201" class="value accent">Data Science / AI-ML / GenAI / RAG</text>
+    <text x="541" y="227" class="label">STACK</text>
+    <text x="628" y="227" class="value">Python / Java / C++ / React / FastAPI</text>
+    <text x="541" y="253" class="label">BUILDING</text>
+    <text x="628" y="253" class="value accent">AI applications &amp; agentic systems</text>
+    <path d="M541 269H1025" stroke="#46371a"/>
+    <text x="541" y="300" font-size="16" class="accent">$</text>
+    <text x="582" y="300" font-size="15" fill="#fff0c2" clip-path="url(#typing)">building the next system...</text>
+    <rect class="motion" x="582" y="286" width="8" height="17" rx="1" fill="#ffc107">
+      <animate attributeName="x" values="582;582;817;817;582" keyTimes="0;.08;.45;.91;1" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.44;.45;.89;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="582" y="324" width="433" height="4" rx="2" fill="#342b16"/>
+    <g clip-path="url(#track)"><rect class="motion" x="500" y="324" width="106" height="4" rx="2" fill="url(#gold)"><animate attributeName="x" from="476" to="1015" dur="4s" repeatCount="indefinite"/></rect></g>
+    <text x="541" y="343" font-size="10" fill="#d8c59b" letter-spacing="1.4">CONTINUOUS LEARNING</text>
+    <rect x="34" y="379" width="1012" height="65" rx="12" fill="#3a290e" stroke="#936d27"/>
+    <path d="M452 390V433 M641 390V433 M817 390V433" stroke="#9d762c" stroke-opacity=".65"/>
+    <text x="54" y="401" class="small accent">EDUCATION / BMSIT&amp;M</text>
+    <text x="54" y="424" font-size="14" font-weight="700" fill="#fff4d5">B.E. Computer Science &amp; Engineering<animate attributeName="fill" values="#fff4d5;#fff8e5;#fff4d5" dur="6s" begin="0.00s" repeatCount="indefinite"/></text>
+    <text x="472" y="401" class="small accent">BATCH</text>
+    <text x="472" y="424" font-size="19" font-weight="700" fill="#fff4d5">2024 – 2028<animate attributeName="fill" values="#fff4d5;#fff8e5;#fff4d5" dur="6s" begin="0.35s" repeatCount="indefinite"/></text>
+    <text x="661" y="401" class="small accent">CGPA</text>
+    <text x="661" y="424" font-size="19" font-weight="700" fill="#fff4d5">9.06<animate attributeName="fill" values="#fff4d5;#fff8e5;#fff4d5" dur="6s" begin="0.70s" repeatCount="indefinite"/></text>
+    <text x="837" y="401" class="small accent">LOCATION</text>
+    <text x="837" y="424" font-size="15" font-weight="700" fill="#fff4d5">Bengaluru, India<animate attributeName="fill" values="#fff4d5;#fff8e5;#fff4d5" dur="6s" begin="1.05s" repeatCount="indefinite"/></text>
+    <path d="M34 462H1046" stroke="#8a611b"/>
+    <text x="34" y="478" class="small">LEARN / BUILD / SHIP / IMPROVE</text>
+    
+    <text x="1046" y="478" class="small" text-anchor="end">BMSIT&amp;M / BENGALURU, INDIA</text>
+  </g>
+<g class="mono"><text x="34" y="504" class="small accent">CONTACT CHANNELS / LINKS BELOW</text><rect x="34" y="516" width="244" height="54" rx="9" fill="#39290e" stroke="#a77e30"/><text x="48" y="534" font-size="10" fill="#d8c59b" letter-spacing="1">01 / PROJECTS</text><text x="48" y="556" font-size="18" font-weight="700" fill="#fff4d5">Portfolio<animate attributeName="fill" values="#fff4d5;#fff8e5;#fff4d5" dur="6s" begin="1.40s" repeatCount="indefinite"/></text><g transform="translate(251 543)"><path d="M-8 -7H7V8M7 -7L-8 8" stroke="#ffd570" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></g><rect x="290" y="516" width="244" height="54" rx="9" fill="#39290e" stroke="#a77e30"/><text x="304" y="534" font-size="10" fill="#d8c59b" letter-spacing="1">02 / NETWORK</text><text x="304" y="556" font-size="18" font-weight="700" fill="#fff4d5">LinkedIn<animate attributeName="fill" values="#fff4d5;#fff8e5;#fff4d5" dur="6s" begin="1.75s" repeatCount="indefinite"/></text><g transform="translate(507 543)"><path d="M-8 -7H7V8M7 -7L-8 8" stroke="#ffd570" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></g><rect x="546" y="516" width="244" height="54" rx="9" fill="#39290e" stroke="#a77e30"/><text x="560" y="534" font-size="10" fill="#d8c59b" letter-spacing="1">03 / CONTACT</text><text x="560" y="556" font-size="18" font-weight="700" fill="#fff4d5">Email<animate attributeName="fill" values="#fff4d5;#fff8e5;#fff4d5" dur="6s" begin="2.10s" repeatCount="indefinite"/></text><g transform="translate(763 543)"><path d="M-8 -7H7V8M7 -7L-8 8" stroke="#ffd570" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></g><rect x="802" y="516" width="244" height="54" rx="9" fill="#39290e" stroke="#a77e30"/><text x="816" y="534" font-size="10" fill="#d8c59b" letter-spacing="1">04 / SOURCE</text><text x="816" y="556" font-size="18" font-weight="700" fill="#fff4d5">GitHub<animate attributeName="fill" values="#fff4d5;#fff8e5;#fff4d5" dur="6s" begin="2.45s" repeatCount="indefinite"/></text><g transform="translate(1019 543)"><path d="M-8 -7H7V8M7 -7L-8 8" stroke="#ffd570" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></g><path d="M34 585H1046" stroke="#8a611b"/><rect x="34" y="596" width="330" height="49" rx="9" fill="#2b200c" stroke="#986f28"/><text x="48" y="616" font-size="11" letter-spacing="1" fill="#d8c59b">PROFILE VIEWS</text><text x="350" y="628" font-size="23" font-weight="700" fill="#ffdb70" text-anchor="end">233<animate attributeName="fill" values="#ffdb70;#fff8e5;#ffdb70" dur="6s" begin="2.80s" repeatCount="indefinite"/></text><rect x="375" y="596" width="330" height="49" rx="9" fill="#2b200c" stroke="#986f28"/><text x="389" y="616" font-size="11" letter-spacing="1" fill="#d8c59b">FOLLOWERS</text><text x="691" y="628" font-size="23" font-weight="700" fill="#ffdb70" text-anchor="end">7<animate attributeName="fill" values="#ffdb70;#fff8e5;#ffdb70" dur="6s" begin="3.15s" repeatCount="indefinite"/></text><rect x="716" y="596" width="330" height="49" rx="9" fill="#2b200c" stroke="#986f28"/><text x="730" y="616" font-size="11" letter-spacing="1" fill="#d8c59b">STARS</text><text x="1032" y="628" font-size="23" font-weight="700" fill="#ffdb70" text-anchor="end">0<animate attributeName="fill" values="#ffdb70;#fff8e5;#ffdb70" dur="6s" begin="3.50s" repeatCount="indefinite"/></text><text x="34" y="659" font-size="10" fill="#d8c59b">COUNTER SNAPSHOT / 2026-12-06 UTC</text><text x="1046" y="659" text-anchor="end" font-size="10" fill="#d8c59b">VIEWS: KOMAREV · FOLLOWERS &amp; STARS: GITHUB</text></g></svg>
