@@ -188,7 +188,7 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 ---
 
 <p align="center">
-  <img src="./assets/gold-pacman-title.svg" width="100%" alt="Pac-Man Contribution Graph — animated green title"/>
+  <img src="./assets/gold-pacman-title.svg" width="100%" alt="Pac-Man Contribution Graph — animated golden title"/>
 </p>
 
 <p align="center">
@@ -202,7 +202,7 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 ---
 
 <p align="center">
-  <img src="./assets/gold-snake-title.svg" width="100%" alt="Contribution Snake — animated green title"/>
+  <img src="./assets/gold-snake-title.svg" width="100%" alt="Contribution Snake — animated golden title"/>
 </p>
 
 <p align="center">
