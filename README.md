@@ -1,21 +1,15 @@
 <p align="center">
-  <img src="./assets/gold-profile-subtle-details.svg" width="100%" alt="Harshit Raj — animated personal profile, education, contact channels and daily profile counter snapshot"/>
+  <img src="./assets/gold-profile-expanded.svg" width="100%" alt="Harshit Raj — animated personal profile, education and contact channels"/>
 </p>
 
 <details>
-<summary><strong>Open profile links and live counters</strong></summary>
+<summary><strong>Open profile links</strong></summary>
 
 <p align="center">
   <a href="https://github.com/Harshitraj123/Portfolio-">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/harshitraj010204">LinkedIn</a> ·
   <a href="mailto:harshitraj13579@gmail.com">Email</a> ·
   <a href="https://github.com/Harshitraj123">GitHub</a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Harshitraj123&style=for-the-badge&color=926510&label=PROFILE+VIEWS" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/Harshitraj123?style=for-the-badge&labelColor=44300B&color=78531B&label=FOLLOWERS&logo=github" alt="GitHub followers"/>
-  <img src="https://img.shields.io/github/stars/Harshitraj123?style=for-the-badge&labelColor=44300B&color=A66F12&label=STARS&logo=github" alt="GitHub stars"/>
 </p>
 
 </details>
@@ -26,7 +20,7 @@
 <tr>
 <td width="52%" valign="middle">
 
-<img src="./assets/gold-about-simple-heading.svg" width="100%" alt="I'm a third-year Computer Science &amp; Engineering student at BMS Institute of Technology &amp; Management, building at the intersection of Data Science, AI Engineering and Full-Stack Development. I enjoy turning complex problems into practical software — from preparing data and training machine learning models to designing intelligent applications backed by reliable APIs. What I work on Data Science &amp; ML — data analysis, feature engineering, predictive modeling and model evaluation. Generative &amp; Agentic AI — LLM applications, RAG pipelines, multi-agent workflows and MCP integrations. Software Engineering — backend APIs, full-stack applications and problem solving with Python, Java and C++. My goal is to build AI systems that go beyond prototypes: grounded in data, thoughtfully designed and maintainable. Open To Data Science · AI/ML · GenAI &amp; AI Engineering · Full-Stack AI Internships"/>
+<img src="./assets/gold-about-animated-title-v2.svg" width="100%" alt="I'm a third-year Computer Science &amp; Engineering student at BMS Institute of Technology &amp; Management, building at the intersection of Data Science, AI Engineering and Full-Stack Development. I enjoy turning complex problems into practical software — from preparing data and training machine learning models to designing intelligent applications backed by reliable APIs. What I work on Data Science &amp; ML — data analysis, feature engineering, predictive modeling and model evaluation. Generative &amp; Agentic AI — LLM applications, RAG pipelines, multi-agent workflows and MCP integrations. Software Engineering — backend APIs, full-stack applications and problem solving with Python, Java and C++. My goal is to build AI systems that go beyond prototypes: grounded in data, thoughtfully designed and maintainable. Open To Data Science · AI/ML · GenAI &amp; AI Engineering · Full-Stack AI Internships"/>
 
 </td>
 <td width="48%" align="center" valign="middle">
