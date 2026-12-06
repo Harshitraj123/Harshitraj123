@@ -83,14 +83,14 @@ svg = svg.replace("#00000f", "#000000")
 pie_start = svg.index('<g transform="translate(40, 520)">')
 pie_end = svg.index('<g><text style="font-size: 32px; font-weight: bold;"', pie_start)
 segments = [
-    ("Jupyter Notebook", 50, "#DA5B0B"),
-    ("Python", 25, "#3572A5"),
-    ("JavaScript", 10, "#f1e05a"),
-    ("TypeScript", 5, "#3178c6"),
-    ("HTML", 2, "#e34c26"),
-    ("Other", 8, "#737373"),
+    ("Jupyter Notebook", 52.31, "#DA5B0B"),
+    ("Python", 27.18, "#3572A5"),
+    ("JavaScript", 12.24, "#f1e05a"),
+    ("TypeScript", 3.17, "#3178c6"),
+    ("HTML", 2.08, "#e34c26"),
+    ("Other", 3.02, "#737373"),
 ]
-assert sum(pct for _, pct, _ in segments) == 100
+assert math.isclose(sum(pct for _, pct, _ in segments), 100.0, abs_tol=1e-9)
 label_count = len(segments)
 pie = ['<g transform="translate(40, 520)" aria-label="Custom language focus, not measured GitHub usage">']
 pie.append('<g transform="translate(273, 0)">')
@@ -98,17 +98,17 @@ for index, (label, pct, color) in enumerate(segments):
     y = 48.75 + index * 32.5
     phase = index * 0.65
     pie.append(f'<rect x="0" y="{y-10.5:.2f}" width="21" height="21" fill="{color}"/>'
-               f'<text dominant-baseline="middle" x="26" y="{y:.2f}" fill="#f4f4f4" font-weight="700" font-size="19">{label} · {pct}%'
+               f'<text dominant-baseline="middle" x="26" y="{y:.2f}" fill="#f4f4f4" font-weight="700" font-size="19">{label} · {pct:.2f}%'
                f'<animate attributeName="fill" values="#f4f4f4;#ffd35a;#f4f4f4;#f4f4f4" keyTimes="0;.18;.38;1" dur="5s" begin="{phase:.2f}s" repeatCount="indefinite"/>'
                f'<animateTransform attributeName="transform" type="translate" values="0 0;4 0;0 0;0 0" keyTimes="0;.18;.38;1" dur="5s" begin="{phase:.2f}s" repeatCount="indefinite"/></text>')
 pie.append('</g><g transform="translate(130, 130)" aria-label="Complete static custom language focus donut">')
-pie.append('<circle cx="0" cy="0" r="91" fill="none" stroke="#737373" stroke-width="52"><title>Other 8%</title></circle>')
+pie.append('<circle cx="0" cy="0" r="91" fill="none" stroke="#737373" stroke-width="52"><title>Other 3.02%</title></circle>')
 circumference = 2 * math.pi * 91
 offset = 0.0
 for label, pct, color in segments[:-1]:
     length = circumference * pct / 100
     pie.append(f'<circle cx="0" cy="0" r="91" fill="none" stroke="{color}" stroke-width="52" stroke-linecap="butt" transform="rotate(-90)" '
-               f'stroke-dasharray="{length:.6f} {circumference-length:.6f}" stroke-dashoffset="{-offset:.6f}"><title>{label} {pct}%</title></circle>')
+               f'stroke-dasharray="{length:.6f} {circumference-length:.6f}" stroke-dashoffset="{-offset:.6f}"><title>{label} {pct:.2f}%</title></circle>')
     offset += length
 pie.append('</g><text x="13" y="273" fill="#bcbcbc" font-size="13" font-weight="600">CUSTOM LANGUAGE FOCUS · NOT MEASURED USAGE</text></g>')
 svg = svg[:pie_start] + "".join(pie) + svg[pie_end:]
