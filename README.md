@@ -92,18 +92,6 @@
   <a href="https://github.com/Harshitraj123/elderly-care-assistant"><img src="./assets/gold-project-04.svg" width="100%" alt="Elderly Care Assistant — view repository"/></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Harshitraj123/AI-Research-Deep-Agent"><img src="./assets/gold-project-05.svg" width="100%" alt="AI Research &amp; Deep Agent Assistant — view repository"/></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Harshitraj123/Student-Performance-Predictor"><img src="./assets/gold-project-06.svg" width="100%" alt="Student Performance Predictor — view repository"/></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Harshitraj123/Search-Engine-LLM"><img src="./assets/gold-project-07.svg" width="100%" alt="Search Engine LLM — view repository"/></a>
-</p>
-
 <details>
 <summary><strong>Read project details in text</strong></summary>
 
@@ -166,79 +154,6 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 - Human-in-the-loop caregiver approval workflow
 - Security checkpoint before agent execution
 - FastAPI backend and local developer playground
-
-</details>
-
-<details>
-<summary><strong>🧠 AI Research & Deep Agent Assistant</strong></summary>
-
-<br/>
-
-An AI research application designed to go beyond a basic chatbot by combining **planning, web research, specialized subagents, reusable skills, memory, file handling and structured outputs**.
-
-| Attribute | Details |
-|---|---|
-| **Stack** | Python · LangChain · LangGraph · Deep Agents · Groq · Tavily · Streamlit · Pydantic |
-| **Scale** | Deep-agent orchestration with planning, research subagents, skills and configurable backends |
-| **Performance** | Groq-powered inference and tool-driven research workflows |
-| **Security** | Environment-based API key management and structured validation |
-| **Impact** | Automates multi-step technical research and converts findings into structured outputs |
-| **Repository** | [HarshitRaj123/AI-Research-Deep-Agent](https://github.com/Harshitraj123/AI-Research-Deep-Agent) |
-
-### Engineering Scope
-
-- Agentic planning through task decomposition
-- Tavily-powered web research
-- Specialized research subagents
-- Skills-based context engineering
-- LangGraph checkpointing and thread memory
-- Virtual file management
-- Structured output with Pydantic
-- Streamlit application interface
-
-</details>
-
-<details>
-<summary><strong>🎓 Student Performance Predictor</strong></summary>
-
-<br/>
-
-A machine-learning project that processes student data, applies preprocessing pipelines, trains multiple regression models and selects the strongest model through evaluation and hyperparameter optimization.
-
-| Attribute | Details |
-|---|---|
-| **Stack** | Python · Pandas · NumPy · Scikit-learn · Matplotlib · Seaborn · Jupyter |
-| **Scale** | End-to-end supervised learning workflow with multiple model families |
-| **Performance** | Best reported model: CatBoost Regressor with approximately **0.88 R²** |
-| **Security** | Local ML workflow with no external credential or authentication layer |
-| **Impact** | Demonstrates preprocessing, model comparison and tuning for predictive analytics |
-| **Repository** | [HarshitRaj123/Student-Performance-Predictor](https://github.com/Harshitraj123/Student-Performance-Predictor) |
-
-### Engineering Scope
-
-- Data ingestion and preprocessing
-- Missing-value handling, encoding and scaling
-- Linear Regression, Decision Tree, Random Forest and CatBoost experimentation
-- GridSearchCV / RandomizedSearchCV optimization
-- R²-based model evaluation
-
-</details>
-
-<details>
-<summary><strong>🔎 Search Engine LLM</strong></summary>
-
-<br/>
-
-An early-stage LLM-focused project exploring the integration of language models into search-oriented applications.
-
-| Attribute | Details |
-|---|---|
-| **Stack** | Python · LLM tooling |
-| **Scale** | Experimental AI application |
-| **Performance** | Iterative prototype stage |
-| **Security** | API credentials should remain environment-managed |
-| **Impact** | Exploring practical LLM integration for search experiences |
-| **Repository** | [HarshitRaj123/Search-Engine-LLM](https://github.com/Harshitraj123/Search-Engine-LLM) |
 
 </details>
 
