@@ -204,7 +204,11 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 
 ---
 
-## 🌌 Contribution Activity
+## 🧊 3D Contribution Graph
+
+<p align="center">
+  <img src="./assets/gold-3d-contribution-title.svg" width="100%" alt="3D Contribution Graph — GitHub Activity"/>
+</p>
 
 <p align="center">
   <img src="https://readme-stats-theta-sepia.vercel.app/api/activity-graph?username=Harshitraj123&theme=dark&days=365&hide_border=true" width="98%" alt="GitHub contribution activity"/>
