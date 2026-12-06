@@ -168,16 +168,6 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 ---
 
 <p align="center">
-  <img src="./assets/pacman-title-gold.svg" width="100%" alt="Pac-Man Contribution Graph — animated golden title"/>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/pacman-contribution-graph-black.svg?v=black-20261206" width="100%" alt="Animated Pac-Man contribution graph on black background"/>
-</p>
-
----
-
-<p align="center">
   <img src="./assets/snake-title-gold.svg" width="100%" alt="Contribution Snake — animated golden title"/>
 </p>
 
