@@ -1,5 +1,6 @@
 """Enhance the generated contribution SVG using GitHub calendar data."""
 import json
+import math
 import re
 import subprocess
 import xml.etree.ElementTree as ET
@@ -107,6 +108,36 @@ assert label_count > 0, "Language legend not found"
 # Remove the original opacity animations from the slices and color swatches.
 pie = re.sub(r'<animate\b[^>]*attributeName="fill-opacity"[^>]*></animate>', "", pie)
 assert "<animate" not in pie[pie.index(ring_start):], "Donut must remain static"
+# Draw a solid full ring first, then overlay the other exact data segments.
+# This eliminates gaps even when a large arc is rendered inconsistently.
+start = pie.index(ring_start)
+end = pie.index("</g>", start)
+segments = re.findall(
+    r'<path\b[^>]*style="fill: (#[0-9a-fA-F]+);"[^>]*><title>([^<]+) (\d+)</title></path>',
+    pie[start:end],
+)
+assert segments, "No language distribution segments found"
+total = sum(int(count) for _, _, count in segments)
+assert total > 0
+def ring_color(color, label):
+    return "#737373" if label.lower() == "other" else color
+circumference = 2 * math.pi * 91
+color, label, count = segments[-1]
+ring = [f'<g transform="translate(130, 130)" aria-label="Complete static language distribution donut">'
+        f'<circle cx="0" cy="0" r="91" fill="none" stroke="{ring_color(color, label)}" stroke-width="52">'
+        f'<title>{label} {count}</title></circle>']
+offset = 0.0
+for color, label, count in segments[:-1]:
+    length = circumference * int(count) / total
+    if length:
+        ring.append(
+            f'<circle cx="0" cy="0" r="91" fill="none" stroke="{ring_color(color, label)}" '
+            f'stroke-width="52" stroke-linecap="butt" transform="rotate(-90)" '
+            f'stroke-dasharray="{length:.6f} {circumference-length:.6f}" stroke-dashoffset="{-offset:.6f}">'
+            f'<title>{label} {count}</title></circle>'
+        )
+    offset += length
+pie = pie[:start].replace('fill="#444444" class="stroke-bg"', 'fill="#737373" class="stroke-bg"') + "".join(ring) + pie[end:]
 svg = svg[:pie_start] + pie + svg[pie_end:]
 
 svg = svg.replace('height="850" viewBox="0 0 1280 850"', 'height="1010" viewBox="0 0 1280 1010"', 1)
@@ -144,5 +175,5 @@ assert root.get("viewBox") == "0 0 1280 1010"
 assert svg.count('repeatCount="indefinite"') > 6
 assert "fill: #000000" in svg and "metric-gold" in svg
 assert label_count > 0
-GRAPH.write_text(svg, encoding="utf-8")
+Path("profile-3d-contrib/profile-night-complete.svg").write_text(svg, encoding="utf-8")
 print(f"Calendar verified: total={calendar['totalContributions']}, current={current}, longest={longest}")
