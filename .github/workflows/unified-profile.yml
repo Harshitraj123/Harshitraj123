@@ -1,14 +1,6 @@
 name: Refresh unified profile counters
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '49 20 * * *'
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/unified-profile.yml'
-      - '.github/scripts/build_unified_profile.py'
-      - 'assets/gold-profile-unified.template.svg'
 permissions:
   contents: write
 concurrency:
