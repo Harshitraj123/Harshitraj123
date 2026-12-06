@@ -24,6 +24,9 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
       - name: Generate animated night graph from GitHub contributions
         uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
         env:
@@ -38,6 +41,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git restore --worktree -- profile-3d-contrib/profile-night-animated.svg
           git add profile-3d-contrib/profile-night-complete.svg
           git diff --cached --quiet && exit 0
           git commit -m "Refresh animated 3D contribution graph and streaks"
