@@ -1,4 +1,4 @@
-name: Build combined golden About panel
+name: Build combined grey About panel
 
 on:
   workflow_dispatch:
@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Install rendering libraries
         run: python3 -m pip install Pillow CairoSVG
-      - name: Compose original animation and About text on one gold background
+      - name: Compose original animation and About text on one grey background
         run: |
           python3 - <<'PY'
           from PIL import Image, ImageDraw, ImageSequence
@@ -31,14 +31,14 @@ jobs:
           draw = ImageDraw.Draw(background)
           for y in range(H):
               t=y/(H-1)
-              draw.line((0,y,W,y), fill=(int(76-28*t),int(51-18*t),int(12-4*t)))
+              draw.line((0,y,W,y), fill=(int(52-19*t),int(55-19*t),int(61-20*t)))
           for x in range(12,W,32):
-              draw.line((x,10,x,H-10),fill=(81,58,20))
+              draw.line((x,10,x,H-10),fill=(58,62,70))
           for y in range(12,H,32):
-              draw.line((10,y,W-10,y),fill=(81,58,20))
-          draw.rounded_rectangle((1,1,W-2,H-2),radius=20,outline=(212,175,55),width=3)
+              draw.line((10,y,W-10,y),fill=(58,62,70))
+          draw.rounded_rectangle((1,1,W-2,H-2),radius=20,outline=(112,120,133),width=3)
 
-          left=Image.open(BytesIO(cairosvg.svg2png(url='assets/gold-about.svg'))).convert('RGBA')
+          left=Image.open(BytesIO(cairosvg.svg2png(url='assets/grey-about.svg'))).convert('RGBA')
           background.paste(left,(22,22),left)
           original=Image.open('GITHUB VIDEO.gif')
           iw,ih=original.size
@@ -46,7 +46,7 @@ jobs:
           nw,nh=round(iw*scale),round(ih*scale)
           x=580+(478-nw)//2
           y=(H-nh)//2
-          draw.rounded_rectangle((x-12,y-12,x+nw+12,y+nh+12),radius=17,fill=(33,24,10),outline=(201,151,59),width=2)
+          draw.rounded_rectangle((x-12,y-12,x+nw+12,y+nh+12),radius=17,fill=(32,35,41),outline=(106,114,127),width=2)
           frames,durations=[],[]
           for frame in ImageSequence.Iterator(original):
               duration=frame.info.get('duration',100)
@@ -55,30 +55,32 @@ jobs:
               animation=frame.convert('RGBA').resize((nw,nh),Image.Resampling.LANCZOS)
               copy.paste(animation,(x,y),animation)
               frames.append(copy.quantize(colors=256,method=Image.Quantize.MEDIANCUT))
-          output=Path('assets/gold-about-combined.gif')
+          output=Path('assets/grey-about-combined.gif')
           frames[0].save(output,save_all=True,append_images=frames[1:],duration=durations,loop=original.info.get('loop',0),disposal=1,optimize=True)
           check=Image.open(output)
           assert check.is_animated and check.n_frames>1
           assert check.size==(W,H)
           print('Source frames:', len(frames), 'output frames:', check.n_frames, 'bytes:', output.stat().st_size)
-          # Only update the specific About table; refuse to overwrite later edits.
+          # Switch only the About image after the new GIF passes validation.
           readme=Path('README.md')
           s=readme.read_text(encoding='utf-8')
           start=s.index('## 👨‍💻 About')
-          table=s.index('<table width="100%">',start)
-          end=s.index('</table>',table)+len('</table>')
-          old=s[table:end]
-          assert 'assets/gold-about.svg' in old and 'GITHUB%20VIDEO.gif' in old
-          alt=old.split('alt="',1)[1].split('"',1)[0]
-          replacement='<p align="center">\n  <img src="./assets/gold-about-combined.gif" width="100%" alt="'+alt+'; animated coding assistant"/>\n</p>'
-          readme.write_text(s[:table]+replacement+s[end:],encoding='utf-8')
+          end=s.index('## 🛠️',start)
+          section=s[start:end]
+          old='./assets/gold-about-combined.gif'
+          new='./assets/grey-about-combined.gif'
+          if old in section:
+              assert section.count(old)==1
+              readme.write_text(s[:start]+section.replace(old,new)+s[end:],encoding='utf-8')
+          else:
+              assert new in section, 'About image has changed; refusing to overwrite'
           PY
       - name: Save generated panel and README
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/gold-about-combined.gif README.md
+          git add assets/grey-about-combined.gif README.md
           git diff --cached --quiet && exit 0
-          git commit -m "Add unified golden About panel with original animation"
+          git commit -m "Apply charcoal grey About background with original animation"
           git pull --rebase origin main
           git push origin HEAD:main
