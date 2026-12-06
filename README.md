@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/gold-profile-unified.svg" width="100%" alt="Harshit Raj — animated personal profile, education, contact channels and daily profile counter snapshot"/>
+  <img src="./assets/gold-profile-unified-motion.svg" width="100%" alt="Harshit Raj — animated personal profile, education, contact channels and daily profile counter snapshot"/>
 </p>
 
 <details>
