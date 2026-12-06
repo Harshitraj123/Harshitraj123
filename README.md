@@ -17,8 +17,6 @@
 
 ---
 
-## 👨‍💻 About
-
 <table width="100%">
 <tr>
 <td width="52%" valign="middle">
@@ -35,8 +33,6 @@
 </table>
 
 ---
-
-## 🛠️ **Tech Stack**
 
 <p align="center">
   <img src="./assets/gold-tech-stack.svg" width="100%" alt="Animated gold technology stack: Programming Languages, Generative AI and Agentic Systems, Data Science and Machine Learning, Frontend Development, Backend and API Engineering, Databases and Vector Search, DevOps and MLOps"/>
@@ -57,15 +53,11 @@
 
 ---
 
-## 🧩 **Coding Profiles**
-
 <p align="center">
   <img src="./assets/gold-coding-profile.svg" width="100%" alt="Animated coding profile — Solving DSA Problems, Building Better Algorithms, Optimizing Time &amp; Space, Learning Every Day, One Problem At A Time"/>
 </p>
 
 ---
-
-## 🧠 **AI / ML Expertise**
 
 <p align="center">
   <img src="./assets/gold-ai-expertise.svg" width="100%" alt="AI and ML expertise: nine domains including data science, machine learning, deep learning, NLP, generative AI, RAG, agentic AI, LLM engineering and AI infrastructure"/>
@@ -89,8 +81,6 @@
 </details>
 
 ---
-
-## 💼 **Featured Projects**
 
 <p align="center">
   <img src="./assets/gold-projects-heading.svg" width="100%" alt="Featured Projects — selected AI, ML and software engineering work"/>
@@ -181,15 +171,11 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 
 ---
 
-## 💼 **Experience**
-
 <p align="center">
   <img src="./assets/gold-experience.svg" width="100%" alt="Data Science Intern at Thiranex, 30 August to 29 September 2026: data preprocessing, EDA, feature engineering and model evaluation. AI &amp; ML Intern at EWB Courses: one-month internship and assigned real-world project completed; certificate issued 31 October 2026."/>
 </p>
 
 ---
-
-## 🧊 3D Contribution Graph
 
 <p align="center">
   <img src="./assets/gold-3d-contribution-title.svg" width="100%" alt="3D Contribution Graph — GitHub Activity"/>
@@ -200,8 +186,6 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 </p>
 
 ---
-
-## 🕹️ Pac-Man Contribution Graph
 
 <p align="center">
   <img src="./assets/gold-pacman-title.svg" width="100%" alt="Pac-Man Contribution Graph — animated golden title"/>
@@ -216,8 +200,6 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 </p>
 
 ---
-
-## 🐍 Contribution Snake
 
 <p align="center">
   <img src="./assets/gold-snake-title.svg" width="100%" alt="Contribution Snake — animated golden title"/>
