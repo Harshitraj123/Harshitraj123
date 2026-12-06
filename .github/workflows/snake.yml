@@ -5,11 +5,14 @@ on:
     - cron: "0 */12 * * *"
   workflow_dispatch:
   push:
-    branches:
-      - main
+    branches: [main]
 
 permissions:
   contents: write
+
+concurrency:
+  group: contribution-animations-output
+  cancel-in-progress: false
 
 jobs:
   generate:
@@ -17,21 +20,46 @@ jobs:
     timeout-minutes: 20
 
     steps:
-      - name: Generate animated Snake SVGs and GIF
-        uses: Platane/snk@v3
+      - name: Create writable output directory
+        run: mkdir -p dist
+
+      - name: Generate animated Snake SVGs
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
           github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%2310B981&color_dots=%23E5E7EB,%23D1FAE5,%23A7F3D0,%2334D399,%2310B981
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23A78BFA
-            dist/github-snake.gif?palette=github-dark&color_snake=%23A78BFA&color_background=%230D1117
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%23800080
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23800080&color_dots=%23161B22,%230E4429,%23006D32,%2326A641,%2339D353
 
       - name: Generate Pac-Man contribution graph SVGs
-        uses: abozanona/pacman-contribution-graph@main
+        uses: abozanona/pacman-contribution-graph@70945878b1118303b37b88060fc7145e1a57d7b1
         with:
           github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
           games: "pacman"
           hide_month_labels: "false"
+
+      - name: Validate all four animated SVGs
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          for name in (
+              'github-contribution-grid-snake.svg',
+              'github-contribution-grid-snake-dark.svg',
+              'pacman-contribution-graph.svg',
+              'pacman-contribution-graph-dark.svg',
+          ):
+              path = Path('dist') / name
+              svg = path.read_text(encoding='utf-8')
+              assert ET.fromstring(svg).tag.endswith('}svg'), name
+              assert '@keyframes' in svg or '<animate' in svg, name
+              assert path.stat().st_size > 1000, name
+              if name == 'github-contribution-grid-snake-dark.svg':
+                  assert '#800080' in svg.upper(), 'Expected purple snake'
+              print(f'{name}: valid animated SVG ({path.stat().st_size} bytes)')
+          PY
 
       - name: Publish all contribution animations
         uses: crazy-max/ghaction-github-pages@v3.1.0
