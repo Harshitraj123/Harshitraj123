@@ -77,19 +77,12 @@ svg = re.sub(r'<animate(?:Transform)?\b[^>]*>', loop_animation, svg)
 # Pure black canvas, including the separators between the language slices.
 svg = svg.replace("#00000f", "#000000")
 
-# The upstream language chart is a distinct group. Keep its real proportions
-# and colors; animate the ring independently of its readable legend.
+# Keep the language donut and color swatches static; animate only the labels.
 pie_start = svg.index('<g transform="translate(40, 520)">')
 pie_end = svg.index('<g><text style="font-size: 32px; font-weight: bold;"', pie_start)
 pie = svg[pie_start:pie_end]
 ring_start = '<g transform="translate(130, 130)">'
 assert ring_start in pie
-pie = pie.replace(
-    ring_start,
-    ring_start + '<animateTransform attributeName="transform" type="rotate" '
-    'values="0;360" dur="24s" repeatCount="indefinite" additive="sum"/>',
-    1,
-)
 
 # Animate each legend label with a staggered highlight and gentle movement.
 # Remove its old fade so the text never vanishes.
@@ -111,6 +104,9 @@ pie = re.sub(
     animate_label, pie,
 )
 assert label_count > 0, "Language legend not found"
+# Remove the original opacity animations from the slices and color swatches.
+pie = re.sub(r'<animate\b[^>]*attributeName="fill-opacity"[^>]*></animate>', "", pie)
+assert "<animate" not in pie[pie.index(ring_start):], "Donut must remain static"
 svg = svg[:pie_start] + pie + svg[pie_end:]
 
 svg = svg.replace('height="850" viewBox="0 0 1280 850"', 'height="1010" viewBox="0 0 1280 1010"', 1)
@@ -147,6 +143,6 @@ root = ET.fromstring(svg)
 assert root.get("viewBox") == "0 0 1280 1010"
 assert svg.count('repeatCount="indefinite"') > 6
 assert "fill: #000000" in svg and "metric-gold" in svg
-assert 'type="rotate"' in svg and label_count > 0
+assert label_count > 0
 GRAPH.write_text(svg, encoding="utf-8")
 print(f"Calendar verified: total={calendar['totalContributions']}, current={current}, longest={longest}")
