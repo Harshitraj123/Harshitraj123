@@ -211,7 +211,7 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 </p>
 
 <p align="center">
-  <img src="https://readme-stats-theta-sepia.vercel.app/api/activity-graph?username=Harshitraj123&theme=dark&days=365&hide_border=true" width="98%" alt="GitHub contribution activity"/>
+  <img src="./profile-3d-contrib/profile-night-animated.svg" width="100%" alt="Animated 3D GitHub contribution calendar, language breakdown, activity radar, contributions, stars and forks"/>
 </p>
 
 ---
