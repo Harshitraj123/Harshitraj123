@@ -19,21 +19,9 @@
 
 ## 👨‍💻 About
 
-<table width="100%">
-<tr>
-<td width="54%" valign="top">
-
-<img src="./assets/gold-about.svg" width="100%" alt="I'm a third-year Computer Science &amp; Engineering student at BMS Institute of Technology &amp; Management, building at the intersection of Data Science, AI Engineering and Full-Stack Development. I enjoy turning complex problems into practical software — from preparing data and training machine learning models to designing intelligent applications backed by reliable APIs. What I work on Data Science &amp; ML — data analysis, feature engineering, predictive modeling and model evaluation. Generative &amp; Agentic AI — LLM applications, RAG pipelines, multi-agent workflows and MCP integrations. Software Engineering — backend APIs, full-stack applications and problem solving with Python, Java and C++. My goal is to build AI systems that go beyond prototypes: grounded in data, thoughtfully designed and maintainable. Open To Data Science · AI/ML · GenAI &amp; AI Engineering · Full-Stack AI Internships"/>
-
-</td>
-
-<td width="46%" align="center" valign="middle">
-
-<img src="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/main/GITHUB%20VIDEO.gif" width="100%" alt="Animated coding assistant"/>
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="./assets/gold-about-combined.gif" width="100%" alt="I'm a third-year Computer Science &amp; Engineering student at BMS Institute of Technology &amp; Management, building at the intersection of Data Science, AI Engineering and Full-Stack Development. I enjoy turning complex problems into practical software — from preparing data and training machine learning models to designing intelligent applications backed by reliable APIs. What I work on Data Science &amp; ML — data analysis, feature engineering, predictive modeling and model evaluation. Generative &amp; Agentic AI — LLM applications, RAG pipelines, multi-agent workflows and MCP integrations. Software Engineering — backend APIs, full-stack applications and problem solving with Python, Java and C++. My goal is to build AI systems that go beyond prototypes: grounded in data, thoughtfully designed and maintainable. Open To Data Science · AI/ML · GenAI &amp; AI Engineering · Full-Stack AI Internships; animated coding assistant"/>
+</p>
 ---
 
 ## 🛠️ **Tech Stack**
