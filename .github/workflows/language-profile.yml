@@ -1,0 +1,40 @@
+name: Refresh coding language statistics
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '38 20 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/language-profile.yml'
+      - '.github/scripts/build_language_profile.py'
+      - 'assets/language-logos.json'
+      - 'assets/gold-coding-profile.svg'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: language-profile-main
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate language statistics from GitHub API
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/build_language_profile.py
+      - name: Publish the generated panel
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/gold-coding-language-profile.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh original public repository language usage"
+          git pull --rebase origin main
+          git push origin HEAD:main
