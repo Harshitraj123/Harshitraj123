@@ -1,37 +1,33 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:6D28D9,100:2563EB&height=190&section=header&text=Harshit%20Raj&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Data%20Science%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20GenAI%20%E2%80%A2%20Full-Stack%20Engineering&descAlignY=61&descSize=18&descColor=DDD6FE" width="100%" alt="Harshit Raj header"/>
+  <img src="./assets/gold-profile.svg" width="100%" alt="Harshit Raj — animated gold terminal profile, Data Science, AI/ML, GenAI and Full-Stack Engineering"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=850&height=55&lines=Building+AI-powered+software+systems;Engineering+with+ML%2C+LLMs%2C+RAG+%26+Agents;Turning+ideas+into+production-ready+products;Learning%2C+building%2C+shipping." alt="Typing animation"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/BMSIT-B.E.%20Computer%20Science%20%26%20Engineering-6D28D9?style=for-the-badge&logo=graduation-cap&logoColor=white" alt="BMSIT CSE"/>
-  <img src="https://img.shields.io/badge/2024--2028-Batch-4C1D95?style=for-the-badge&logo=bookstack&logoColor=white" alt="2024-2028"/>
-  <img src="https://img.shields.io/badge/CGPA-9.06-7C3AED?style=for-the-badge&logo=academia&logoColor=white" alt="CGPA 9.06"/>
-  <img src="https://img.shields.io/badge/Bangalore-India-2563EB?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bangalore India"/>
+  <img src="https://img.shields.io/badge/BMSIT-B.E.%20Computer%20Science%20%26%20Engineering-926510?style=for-the-badge&logo=graduation-cap&logoColor=white" alt="BMSIT CSE"/>
+  <img src="https://img.shields.io/badge/2024--2028-Batch-78531B?style=for-the-badge&logo=bookstack&logoColor=white" alt="2024-2028"/>
+  <img src="https://img.shields.io/badge/CGPA-9.06-A66F12?style=for-the-badge&logo=academia&logoColor=white" alt="CGPA 9.06"/>
+  <img src="https://img.shields.io/badge/Bangalore-India-8A6217?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bangalore India"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/Harshitraj123/Portfolio-">
-    <img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-926510?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://www.linkedin.com/in/harshitraj010204">
-    <img src="https://img.shields.io/badge/LinkedIn-4C1D95?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-78531B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:harshitraj13579@gmail.com">
-    <img src="https://img.shields.io/badge/Email-5B21B6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-805A18?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://github.com/Harshitraj123">
-    <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-252219?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Harshitraj123&style=for-the-badge&color=6D28D9&label=PROFILE+VIEWS" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/Harshitraj123?style=for-the-badge&color=4C1D95&label=FOLLOWERS&logo=github" alt="GitHub followers"/>
-  <img src="https://img.shields.io/github/stars/Harshitraj123?style=for-the-badge&color=7C3AED&label=STARS&logo=github" alt="GitHub stars"/>
+  <img src="https://komarev.com/ghpvc/?username=Harshitraj123&style=for-the-badge&color=926510&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/Harshitraj123?style=for-the-badge&color=78531B&label=FOLLOWERS&logo=github" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/stars/Harshitraj123?style=for-the-badge&color=A66F12&label=STARS&logo=github" alt="GitHub stars"/>
 </p>
 
 ---
