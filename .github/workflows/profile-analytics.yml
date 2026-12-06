@@ -29,7 +29,7 @@ jobs:
           PROFILE_USER: ${{ github.repository_owner }}
         run: |
           python3 - <<'PY'
-          import json, os, datetime as dt, urllib.request, html, calendar
+          import json, os, datetime as dt, urllib.request, urllib.error, time, html, calendar
           from collections import Counter
           from pathlib import Path
 
@@ -41,8 +41,14 @@ jobs:
               req = urllib.request.Request(url, data=json.dumps(data).encode() if data else None,
                   headers={'Authorization': 'Bearer ' + token, 'Accept': 'application/vnd.github+json',
                            'Content-Type': 'application/json', 'User-Agent': 'profile-analytics'})
-              with urllib.request.urlopen(req, timeout=30) as response:
-                  return json.load(response)
+              for attempt in range(5):
+                  try:
+                      with urllib.request.urlopen(req, timeout=30) as response:
+                          return json.load(response)
+                  except (urllib.error.URLError, TimeoutError) as exc:
+                      if isinstance(exc, urllib.error.HTTPError) and exc.code not in (429, 500, 502, 503, 504): raise
+                      if attempt == 4: raise
+                      time.sleep(2 ** attempt)
           def graphql(query, variables):
               result = request('https://api.github.com/graphql', {'query': query, 'variables': variables})
               if result.get('errors'):
@@ -72,7 +78,7 @@ jobs:
           langs = Counter()
           for repo in repos:
               if not repo['fork']:
-                  langs.update(request(repo['languages_url']))
+                  langs.update(request(f'https://api.github.com/repos/{user}/{repo["name"]}/languages'))
           days = {dt.date.fromisoformat(d['date']): d['contributionCount']
                   for w in cal['weeks'] for d in w['contributionDays']
                   if start <= dt.date.fromisoformat(d['date']) <= today}
