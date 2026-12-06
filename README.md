@@ -1,27 +1,27 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0F766E,100:0891B2&height=190&section=header&text=Harshit%20Raj&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Data%20Science%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20GenAI%20%E2%80%A2%20Full-Stack%20Engineering&descAlignY=61&descSize=18&descColor=CCFBF1" width="100%" alt="Harshit Raj header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:6D28D9,100:2563EB&height=190&section=header&text=Harshit%20Raj&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Data%20Science%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20GenAI%20%E2%80%A2%20Full-Stack%20Engineering&descAlignY=61&descSize=18&descColor=DDD6FE" width="100%" alt="Harshit Raj header"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=2DD4BF&center=true&vCenter=true&width=850&height=55&lines=Building+AI-powered+software+systems;Engineering+with+ML%2C+LLMs%2C+RAG+%26+Agents;Building+maintainable+AI+applications;Learning%2C+building%2C+shipping." alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=850&height=55&lines=Building+AI-powered+software+systems;Engineering+with+ML%2C+LLMs%2C+RAG+%26+Agents;Turning+ideas+into+production-ready+products;Learning%2C+building%2C+shipping." alt="Typing animation"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BMSIT-B.E.%20Computer%20Science%20%26%20Engineering-0F766E?style=for-the-badge&logo=graduation-cap&logoColor=white" alt="BMSIT CSE"/>
-  <img src="https://img.shields.io/badge/2024--2028-Batch-115E59?style=for-the-badge&logo=bookstack&logoColor=white" alt="2024-2028"/>
-  <img src="https://img.shields.io/badge/CGPA-9.06-0E7490?style=for-the-badge&logo=academia&logoColor=white" alt="CGPA 9.06"/>
-  <img src="https://img.shields.io/badge/Bangalore-India-0891B2?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bangalore India"/>
+  <img src="https://img.shields.io/badge/BMSIT-B.E.%20Computer%20Science%20%26%20Engineering-6D28D9?style=for-the-badge&logo=graduation-cap&logoColor=white" alt="BMSIT CSE"/>
+  <img src="https://img.shields.io/badge/2024--2028-Batch-4C1D95?style=for-the-badge&logo=bookstack&logoColor=white" alt="2024-2028"/>
+  <img src="https://img.shields.io/badge/CGPA-9.06-7C3AED?style=for-the-badge&logo=academia&logoColor=white" alt="CGPA 9.06"/>
+  <img src="https://img.shields.io/badge/Bangalore-India-2563EB?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bangalore India"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/Harshitraj123/Portfolio-">
-    <img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://www.linkedin.com/in/harshitraj010204">
-    <img src="https://img.shields.io/badge/LinkedIn-115E59?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-4C1D95?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:harshitraj13579@gmail.com">
-    <img src="https://img.shields.io/badge/Email-155E75?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-5B21B6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://github.com/Harshitraj123">
     <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
@@ -29,46 +29,38 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Harshitraj123&style=for-the-badge&color=0F766E&label=PROFILE+VIEWS" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/Harshitraj123?style=for-the-badge&color=115E59&label=FOLLOWERS&logo=github" alt="GitHub followers"/>
-  <img src="https://img.shields.io/github/stars/Harshitraj123?style=for-the-badge&color=0E7490&label=STARS&logo=github" alt="GitHub stars"/>
+  <img src="https://komarev.com/ghpvc/?username=Harshitraj123&style=for-the-badge&color=6D28D9&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/Harshitraj123?style=for-the-badge&color=4C1D95&label=FOLLOWERS&logo=github" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/stars/Harshitraj123?style=for-the-badge&color=7C3AED&label=STARS&logo=github" alt="GitHub stars"/>
 </p>
 
 ---
 
-## About
+## 👨‍💻 About
 
 <table width="100%">
 <tr>
-<td width="62%" valign="top">
+<td width="54%" valign="top">
 
-I am a **third-year Computer Science & Engineering student at BMS Institute of Technology & Management (2024–2028)** with a **9.06 CGPA**. I build projects across machine learning, retrieval-augmented generation, agentic AI and full-stack development.
+I am a **3rd-year B.E. Computer Science & Engineering student at BMS Institute of Technology & Management**, focused on building practical software at the intersection of **Data Science, Machine Learning, Generative AI and full-stack engineering**.
 
-My focus is on connecting models and data pipelines to practical software: APIs, retrieval systems, multi-agent workflows and maintainable backends.
+My engineering approach combines strong programming fundamentals with modern AI systems. I work with **Python, Java and C++**, build data workflows with the Python ecosystem, and develop AI applications using **LLMs, RAG, Agentic AI, LangChain, LangGraph, Google ADK and MCP**.
 
-**Open to internships:** AI/ML · Data Science · AI Engineering · Full-Stack AI
+I am particularly interested in the complete product lifecycle: understanding the problem, designing the architecture, implementing the system, integrating AI capabilities, exposing reliable APIs, and turning prototypes into maintainable software.
+
+### 🎯 Open To
+
+**Data Science · AI/ML · GenAI / AI Engineering · Full-Stack AI Internships**
 
 </td>
-<td width="38%" align="center" valign="middle">
+
+<td width="46%" align="center" valign="middle">
+
 <img src="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/main/GITHUB%20VIDEO.gif" width="100%" alt="Animated coding assistant"/>
+
 </td>
 </tr>
 </table>
-
----
-
-## Featured Projects
-
-| Project | Engineering focus | Technologies |
-|---|---|---|
-| [Elderly Care Assistant](https://github.com/Harshitraj123/elderly-care-assistant) | Multi-agent care workflows, safety checkpoints and caregiver approval | Python, Google ADK, MCP, FastAPI |
-| [Multimodal RAG Knowledge Assistant](https://github.com/Harshitraj123/multimodal-rag-knowledge-assistant) | Document retrieval across text and visual content, hybrid search, citations and evaluation | Python, FastAPI, Streamlit |
-| [AI Research Deep Agent](https://github.com/Harshitraj123/AI-Research-Deep-Agent) | Research planning, specialized subagents, memory and structured outputs | LangChain, LangGraph, Groq, Tavily |
-| [Network Security MLOps Pipeline](https://github.com/Harshitraj123/End-to-End-Network-Security-MLOps-Pipeline) | Data ingestion, validation, drift detection, model training and experiment tracking | Python, MongoDB, Scikit-learn |
-| [Student Performance Predictor](https://github.com/Harshitraj123/Student-Performance-Predictor) | Regression, preprocessing and hyperparameter tuning; reported best R² ≈ 0.88 | Python, Pandas, CatBoost, Scikit-learn |
-
-[Explore all repositories →](https://github.com/Harshitraj123?tab=repositories)
-
 ---
 
 ## ⚡ Tech Stack
@@ -88,11 +80,11 @@ My focus is on connecting models and data pipelines to practical software: APIs,
   <img src="https://cdn.simpleicons.org/ollama/FFFFFF" width="48" height="48" alt="Ollama"/>
   <img src="https://cdn.simpleicons.org/langchain/1C3C3C" width="48" height="48" alt="LangChain"/>
   <img src="https://cdn.simpleicons.org/langgraph/FFFFFF" width="48" height="48" alt="LangGraph"/>
-  <img src="https://img.shields.io/badge/Google%20ADK-0E7490?style=flat-square&logo=google&logoColor=white" alt="Google ADK"/>
-  <img src="https://img.shields.io/badge/MCP-155E75?style=flat-square&logoColor=white" alt="MCP"/>
-  <img src="https://img.shields.io/badge/RAG-0F766E?style=flat-square&logoColor=white" alt="RAG"/>
-  <img src="https://img.shields.io/badge/FAISS-0F172A?style=flat-square&logoColor=white" alt="FAISS"/>
-  <img src="https://img.shields.io/badge/Chroma-115E59?style=flat-square&logoColor=white" alt="Chroma"/>
+  <img src="https://img.shields.io/badge/Google%20ADK-4338CA?style=flat-square&logo=google&logoColor=white" alt="Google ADK"/>
+  <img src="https://img.shields.io/badge/MCP-5B21B6?style=flat-square&logoColor=white" alt="MCP"/>
+  <img src="https://img.shields.io/badge/RAG-6D28D9?style=flat-square&logoColor=white" alt="RAG"/>
+  <img src="https://img.shields.io/badge/FAISS-312E81?style=flat-square&logoColor=white" alt="FAISS"/>
+  <img src="https://img.shields.io/badge/Chroma-4C1D95?style=flat-square&logoColor=white" alt="Chroma"/>
 </p>
 
 ### 🧠 Data Science & ML
@@ -107,7 +99,7 @@ My focus is on connecting models and data pipelines to practical software: APIs,
   <img src="https://cdn.simpleicons.org/jupyter/F37626" width="48" height="48" alt="Jupyter"/>
 </p>
 
-### Frontend
+### 🎨 Frontend — MERN
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,javascript,react,tailwindcss,vite&perline=6" alt="MERN frontend"/>
@@ -119,7 +111,7 @@ My focus is on connecting models and data pipelines to practical software: APIs,
   <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,postgres,mysql,redis&perline=7" alt="MERN backend and databases"/>
 </p>
 
-### DevOps & Tooling
+### ☁️ Cloud, DevOps & Tooling
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,npm&perline=7" alt="Cloud DevOps tooling"/>
@@ -128,7 +120,7 @@ My focus is on connecting models and data pipelines to practical software: APIs,
 
 ---
 
-## AI / ML Skills
+## 🤖 AI / ML Expertise
 
 | Domain | Proficiency | Details |
 |---|---|---|
@@ -141,6 +133,109 @@ My focus is on connecting models and data pipelines to practical software: APIs,
 | **Agentic AI** | Hands-on | Multi-agent orchestration, planning, tools, subagents and workflow-based execution |
 | **LLM Engineering** | Working | LangChain, LangGraph, model integrations, structured outputs and context engineering |
 | **AI Infrastructure** | Working | FastAPI services, MCP integration, Google ADK, vector databases and application integration |
+
+---
+
+## 💼 Featured Projects
+
+<details>
+<summary><strong>🧓 Elderly Care Assistant — Secure Multi-Agent AI System</strong></summary>
+
+<br/>
+
+A security-focused **multi-agent concierge system** built with Google Agent Development Kit to support elderly-care workflows such as medication information, appointment scheduling and caregiver alerts.
+
+| Attribute | Details |
+|---|---|
+| **Stack** | Python · Google ADK 2.0 · FastAPI · MCP · Gemini |
+| **Scale** | Multi-agent architecture with orchestrator, medication specialist and appointment scheduler |
+| **Performance** | Interactive ADK playground with FastAPI backend for service execution |
+| **Security** | Security checkpoint, prompt-injection detection, PII scrubbing and controlled dosage-related actions |
+| **Impact** | Automates routine care workflows while introducing caregiver review for sensitive actions |
+| **Repository** | [HarshitRaj123/elderly-care-assistant](https://github.com/Harshitraj123/elderly-care-assistant) |
+
+### Engineering Scope
+
+- Multi-agent orchestration with specialized domain agents
+- MCP tools for medication information, compatibility checks, calendar access, appointments and caregiver alerts
+- Human-in-the-loop caregiver approval workflow
+- Security checkpoint before agent execution
+- FastAPI backend and local developer playground
+
+</details>
+
+<details>
+<summary><strong>🧠 AI Research & Deep Agent Assistant</strong></summary>
+
+<br/>
+
+An AI research application designed to go beyond a basic chatbot by combining **planning, web research, specialized subagents, reusable skills, memory, file handling and structured outputs**.
+
+| Attribute | Details |
+|---|---|
+| **Stack** | Python · LangChain · LangGraph · Deep Agents · Groq · Tavily · Streamlit · Pydantic |
+| **Scale** | Deep-agent orchestration with planning, research subagents, skills and configurable backends |
+| **Performance** | Groq-powered inference and tool-driven research workflows |
+| **Security** | Environment-based API key management and structured validation |
+| **Impact** | Automates multi-step technical research and converts findings into structured outputs |
+| **Repository** | [HarshitRaj123/AI-Research-Deep-Agent](https://github.com/Harshitraj123/AI-Research-Deep-Agent) |
+
+### Engineering Scope
+
+- Agentic planning through task decomposition
+- Tavily-powered web research
+- Specialized research subagents
+- Skills-based context engineering
+- LangGraph checkpointing and thread memory
+- Virtual file management
+- Structured output with Pydantic
+- Streamlit application interface
+
+</details>
+
+<details>
+<summary><strong>🎓 Student Performance Predictor</strong></summary>
+
+<br/>
+
+A machine-learning project that processes student data, applies preprocessing pipelines, trains multiple regression models and selects the strongest model through evaluation and hyperparameter optimization.
+
+| Attribute | Details |
+|---|---|
+| **Stack** | Python · Pandas · NumPy · Scikit-learn · Matplotlib · Seaborn · Jupyter |
+| **Scale** | End-to-end supervised learning workflow with multiple model families |
+| **Performance** | Best reported model: CatBoost Regressor with approximately **0.88 R²** |
+| **Security** | Local ML workflow with no external credential or authentication layer |
+| **Impact** | Demonstrates preprocessing, model comparison and tuning for predictive analytics |
+| **Repository** | [HarshitRaj123/Student-Performance-Predictor](https://github.com/Harshitraj123/Student-Performance-Predictor) |
+
+### Engineering Scope
+
+- Data ingestion and preprocessing
+- Missing-value handling, encoding and scaling
+- Linear Regression, Decision Tree, Random Forest and CatBoost experimentation
+- GridSearchCV / RandomizedSearchCV optimization
+- R²-based model evaluation
+
+</details>
+
+<details>
+<summary><strong>🔎 Search Engine LLM</strong></summary>
+
+<br/>
+
+An early-stage LLM-focused project exploring the integration of language models into search-oriented applications.
+
+| Attribute | Details |
+|---|---|
+| **Stack** | Python · LLM tooling |
+| **Scale** | Experimental AI application |
+| **Performance** | Iterative prototype stage |
+| **Security** | API credentials should remain environment-managed |
+| **Impact** | Exploring practical LLM integration for search experiences |
+| **Repository** | [HarshitRaj123/Search-Engine-LLM](https://github.com/Harshitraj123/Search-Engine-LLM) |
+
+</details>
 
 ---
 
@@ -195,68 +290,108 @@ Worked in a practical data science environment focused on applying analytical an
 
 ## 📜 Certifications
 
-### Google / Coursera
+### 🟣 Google / Coursera
 
 <p>
-  <img src="https://img.shields.io/badge/Google%20AI%20Essentials-Coursera-0F766E?style=for-the-badge&logo=google&logoColor=white" alt="Google AI Essentials"/>
-  <img src="https://img.shields.io/badge/Google%20Prompting%20Essentials-Coursera-115E59?style=for-the-badge&logo=google&logoColor=white" alt="Google Prompting Essentials"/>
+  <img src="https://img.shields.io/badge/Google%20AI%20Essentials-Coursera-6D28D9?style=for-the-badge&logo=google&logoColor=white" alt="Google AI Essentials"/>
+  <img src="https://img.shields.io/badge/Google%20Prompting%20Essentials-Coursera-4C1D95?style=for-the-badge&logo=google&logoColor=white" alt="Google Prompting Essentials"/>
 </p>
 
-### Additional Learning
+### 🟪 Additional Learning
 
 <p>
-  <img src="https://img.shields.io/badge/Coursera-AI%20%26%20Generative%20AI-155E75?style=for-the-badge&logo=coursera&logoColor=white" alt="Coursera"/>
-  <img src="https://img.shields.io/badge/Udemy-Data%20Science%20%26%20AI-0F172A?style=for-the-badge&logo=udemy&logoColor=white" alt="Udemy"/>
+  <img src="https://img.shields.io/badge/Coursera-AI%20%26%20Generative%20AI-5B21B6?style=for-the-badge&logo=coursera&logoColor=white" alt="Coursera"/>
+  <img src="https://img.shields.io/badge/Udemy-Data%20Science%20%26%20AI-312E81?style=for-the-badge&logo=udemy&logoColor=white" alt="Udemy"/>
 </p>
 
 ---
 
-## GitHub Activity
-
-[![Refresh profile analytics](https://github.com/Harshitraj123/Harshitraj123/actions/workflows/profile-analytics.yml/badge.svg)](https://github.com/Harshitraj123/Harshitraj123/actions/workflows/profile-analytics.yml)
-
-The dashboard is generated from GitHub's REST and GraphQL APIs and stored in this repository. It refreshes daily and displays repository stars, forks, followers, contributions, language usage, monthly activity and the contribution calendar.
+## 🧩 Coding Profiles
 
 <p align="center">
-  <img src="./assets/github-analytics.svg" width="100%" alt="GitHub analytics dashboard: repository statistics, language usage, monthly contributions and contribution calendar"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3200&pause=900&color=FFA116&center=true&vCenter=true&width=720&height=110&lines=Solving+DSA+Problems;Building+Better+Algorithms;Optimizing+Time+%26+Space;Learning+Every+Day;One+Problem+At+A+Time" alt="DSA solving animation"/>
 </p>
 
-[View contribution history on GitHub](https://github.com/Harshitraj123#year-list-container)
+---
 
-<details>
-<summary>Contribution animations</summary>
+## 📈 GitHub Analytics
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/github-contribution-grid-snake.svg" width="98%" alt="Contribution snake"/>
-  </picture>
+  <img src="https://github-readme-stats.vercel.app/api?username=Harshitraj123&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=7C3AED&text_color=DDD6FE" width="49%" alt="GitHub statistics"/>
+  <img src="https://streak-stats.demolab.com?user=Harshitraj123&hide_border=true&background=0D1117&ring=7C3AED&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=C4B5FD&currStreakNum=F5F3FF&sideNums=EDE9FE&dates=94A3B8" width="49%" alt="GitHub streak"/>
 </p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshitraj123&layout=compact&langs_count=10&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=DDD6FE&icon_color=7C3AED" width="55%" alt="Top languages"/>
+</p>
+
+---
+
+---
+
+## 🌌 Contribution Activity
+
+<p align="center">
+  <img src="https://readme-stats-theta-sepia.vercel.app/api/activity-graph?username=Harshitraj123&theme=dark&days=365&hide_border=true" width="98%" alt="GitHub contribution activity"/>
+</p>
+
+---
+
+## 🕹️ Pac-Man Contribution Graph
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/pacman-contribution-graph-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/pacman-contribution-graph.svg">
-    <img src="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/pacman-contribution-graph.svg" width="98%" alt="Pac-Man contribution animation"/>
+    <img src="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/pacman-contribution-graph.svg" width="98%" alt="Pac-Man contribution graph animation"/>
   </picture>
 </p>
 
-</details>
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/github-contribution-grid-snake.svg" width="98%" alt="GitHub contribution snake animation"/>
+  </picture>
+</p>
 
 ---
 
-## Coding Practice
+## 🧭 Current Focus
 
-[Java DSA](https://github.com/Harshitraj123/DSA) · [Striver DSA](https://github.com/Harshitraj123/DSA-STRIVER)
+```yaml
+Learning:
+  - Generative AI
+  - LLM Engineering
+  - RAG
+  - Agentic AI
+  - MCP
+  - LangGraph
+  - FastAPI
 
----
+Building:
+  - AI-powered applications
+  - Full-stack AI products
+  - ML projects
+  - Multi-agent workflows
 
-## Current Focus
+Exploring:
+  - AI Engineering
+  - Retrieval Systems
+  - Agent Architecture
+  - AI + Full-Stack Product Development
+  - Scalable Backend Systems
 
-- Building retrieval and agentic AI applications with practical evaluation.
-- Developing reliable backend APIs and full-stack AI products.
-- Improving Java DSA fundamentals and applied machine learning.
+Open To:
+  - Data Science Internships
+  - AI/ML Internships
+  - GenAI / AI Engineering Internships
+  - Full-Stack Internships
+```
 
 ---
 
@@ -264,21 +399,25 @@ The dashboard is generated from GitHub's REST and GraphQL APIs and stored in thi
 
 <p align="center">
   <a href="mailto:harshitraj13579@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-155E75?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+    <img src="https://img.shields.io/badge/Gmail-5B21B6?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
   <a href="https://www.linkedin.com/in/harshitraj010204">
-    <img src="https://img.shields.io/badge/LinkedIn-115E59?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-4C1D95?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/Harshitraj123">
     <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="https://github.com/Harshitraj123/Portfolio-">
-    <img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:0F766E,100:0F172A&height=120&section=footer" width="100%" alt="Footer banner"/>
+  <strong>“Build with purpose. Engineer with depth. Ship what matters.”</strong>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:6D28D9,100:312E81&height=120&section=footer" width="100%" alt="Footer banner"/>
 </p>
