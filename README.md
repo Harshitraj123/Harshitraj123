@@ -45,7 +45,14 @@
 
 ---
 
-## 🤖 AI / ML Expertise
+## 🧠 **AI / ML Expertise**
+
+<p align="center">
+  <img src="./assets/gold-ai-expertise.svg" width="100%" alt="AI and ML expertise: nine domains including data science, machine learning, deep learning, NLP, generative AI, RAG, agentic AI, LLM engineering and AI infrastructure"/>
+</p>
+
+<details>
+<summary><strong>View expertise details</strong></summary>
 
 | Domain | Proficiency | Details |
 |---|---|---|
@@ -58,6 +65,8 @@
 | **Agentic AI** | Hands-on | Multi-agent orchestration, planning, tools, subagents and workflow-based execution |
 | **LLM Engineering** | Working | LangChain, LangGraph, model integrations, structured outputs and context engineering |
 | **AI Infrastructure** | Working | FastAPI services, MCP integration, Google ADK, vector databases and application integration |
+
+</details>
 
 ---
 
