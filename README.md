@@ -35,7 +35,7 @@
 ---
 
 <p align="center">
-  <img src="./assets/gold-tech-stack.svg" width="100%" alt="Animated gold technology stack: Programming Languages, Generative AI and Agentic Systems, Data Science and Machine Learning, Frontend Development, Backend and API Engineering, Databases and Vector Search, DevOps and MLOps"/>
+  <img src="./assets/gold-tech-stack-motion.svg" width="100%" alt="Animated gold technology stack: Programming Languages, Generative AI and Agentic Systems, Data Science and Machine Learning, Frontend Development, Backend and API Engineering, Databases and Vector Search, DevOps and MLOps"/>
 </p>
 
 <details>
@@ -60,7 +60,7 @@
 ---
 
 <p align="center">
-  <img src="./assets/gold-ai-expertise.svg" width="100%" alt="AI and ML expertise: nine domains including data science, machine learning, deep learning, NLP, generative AI, RAG, agentic AI, LLM engineering and AI infrastructure"/>
+  <img src="./assets/gold-ai-expertise-motion.svg" width="100%" alt="AI and ML expertise: nine domains including data science, machine learning, deep learning, NLP, generative AI, RAG, agentic AI, LLM engineering and AI infrastructure"/>
 </p>
 
 <details>
@@ -204,12 +204,9 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 ---
 
 <p align="center">
-  <img src="./assets/gold-connect.svg" width="100%" alt="Let's Connect — Build with purpose. Engineer with depth. Ship what matters."/>
+  <img src="./assets/gold-connect-unified.svg" width="100%" alt="Let's Connect — Build with purpose. Engineer with depth. Ship what matters. Email, LinkedIn, GitHub and Portfolio."/>
 </p>
 
 <p align="center">
-  <a href="mailto:harshitraj13579@gmail.com"><img src="./assets/gold-link-email.svg" width="24%" alt="Gmail"/></a>
-  <a href="https://www.linkedin.com/in/harshitraj010204"><img src="./assets/gold-link-linkedin.svg" width="24%" alt="LinkedIn"/></a>
-  <a href="https://github.com/Harshitraj123"><img src="./assets/gold-link-github.svg" width="24%" alt="GitHub"/></a>
-  <a href="https://github.com/Harshitraj123/Portfolio-"><img src="./assets/gold-link-portfolio.svg" width="24%" alt="Portfolio"/></a>
+  <a href="mailto:harshitraj13579@gmail.com"><strong>Gmail</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/harshitraj010204"><strong>LinkedIn</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Harshitraj123"><strong>GitHub</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Harshitraj123/Portfolio-"><strong>Portfolio</strong></a>
 </p>
