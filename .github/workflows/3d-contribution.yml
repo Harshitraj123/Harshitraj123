@@ -1,0 +1,64 @@
+name: Refresh 3D contribution graph
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 20 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/3d-contribution.yml'
+      - '.github/3d-contribution-settings.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-3d-main
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate animated night graph from GitHub contributions
+        uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: Harshitraj123
+          SETTING_JSON: .github/3d-contribution-settings.json
+      - name: Validate SVG and switch only the contribution section
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          path = Path('profile-3d-contrib/profile-night-animated.svg')
+          assert path.stat().st_size > 1000
+          svg = path.read_text(encoding='utf-8')
+          root = ET.fromstring(svg)
+          assert root.tag.endswith('}svg')
+          assert 'contributions' in svg
+          assert '<animate' in svg or '@keyframes' in svg, 'Missing animation'
+          readme = Path('README.md')
+          content = readme.read_text(encoding='utf-8')
+          start = content.index('## 🧊 3D Contribution Graph')
+          end = content.index('## 🕹️', start)
+          section = content[start:end]
+          old = '<img src="https://readme-stats-theta-sepia.vercel.app/api/activity-graph?username=Harshitraj123&theme=dark&days=365&hide_border=true" width="98%" alt="GitHub contribution activity"/>'
+          new = '<img src="./profile-3d-contrib/profile-night-animated.svg" width="100%" alt="Animated 3D GitHub contribution calendar, language breakdown, activity radar, contributions, stars and forks"/>'
+          if old in section:
+              readme.write_text(content[:start]+section.replace(old,new,1)+content[end:],encoding='utf-8')
+          else:
+              assert new in section, 'Contribution section changed; refusing to overwrite'
+          PY
+      - name: Publish updated graph
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-3d-contrib/profile-night-animated.svg README.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh animated 3D contribution graph"
+          git pull --rebase origin main
+          git push origin HEAD:main
