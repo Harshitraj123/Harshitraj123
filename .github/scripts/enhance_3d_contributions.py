@@ -78,67 +78,40 @@ svg = re.sub(r'<animate(?:Transform)?\b[^>]*>', loop_animation, svg)
 # Pure black canvas, including the separators between the language slices.
 svg = svg.replace("#00000f", "#000000")
 
-# Keep the language donut and color swatches static; animate only the labels.
+# User-selected language focus, not measured repository usage.
+# The actual source-byte language statistics remain in Coding Profiles.
 pie_start = svg.index('<g transform="translate(40, 520)">')
 pie_end = svg.index('<g><text style="font-size: 32px; font-weight: bold;"', pie_start)
-pie = svg[pie_start:pie_end]
-ring_start = '<g transform="translate(130, 130)">'
-assert ring_start in pie
-
-# Animate each legend label with a staggered highlight and gentle movement.
-# Remove its old fade so the text never vanishes.
-label_count = 0
-def animate_label(match):
-    global label_count
-    tag, label = match.group(1), match.group(2)
-    phase = label_count * 0.65
-    label_count += 1
-    tag = tag.replace('class="fill-fg"', 'fill="#f4f4f4" font-weight="700"')
-    return (tag + label
-        + f'<animate attributeName="fill" values="#f4f4f4;#ffd35a;#f4f4f4;#f4f4f4" '
-          f'keyTimes="0;.18;.38;1" dur="5s" begin="{phase}s" repeatCount="indefinite"/>'
-        + f'<animateTransform attributeName="transform" type="translate" '
-          f'values="0 0;4 0;0 0;0 0" keyTimes="0;.18;.38;1" dur="5s" '
-          f'begin="{phase}s" repeatCount="indefinite"/></text>')
-pie = re.sub(
-    r'(<text dominant-baseline="middle" x="26"[^>]*>)([^<]+)<animate[^>]*></animate></text>',
-    animate_label, pie,
-)
-assert label_count > 0, "Language legend not found"
-# Remove the original opacity animations from the slices and color swatches.
-pie = re.sub(r'<animate\b[^>]*attributeName="fill-opacity"[^>]*></animate>', "", pie)
-assert "<animate" not in pie[pie.index(ring_start):], "Donut must remain static"
-# Draw a solid full ring first, then overlay the other exact data segments.
-# This eliminates gaps even when a large arc is rendered inconsistently.
-start = pie.index(ring_start)
-end = pie.index("</g>", start)
-segments = re.findall(
-    r'<path\b[^>]*style="fill: (#[0-9a-fA-F]+);"[^>]*><title>([^<]+) (\d+)</title></path>',
-    pie[start:end],
-)
-assert segments, "No language distribution segments found"
-total = sum(int(count) for _, _, count in segments)
-assert total > 0
-def ring_color(color, label):
-    return "#737373" if label.lower() == "other" else color
+segments = [
+    ("Jupyter Notebook", 50, "#DA5B0B"),
+    ("Python", 25, "#3572A5"),
+    ("JavaScript", 10, "#f1e05a"),
+    ("TypeScript", 5, "#3178c6"),
+    ("HTML", 2, "#e34c26"),
+    ("Other", 8, "#737373"),
+]
+assert sum(pct for _, pct, _ in segments) == 100
+label_count = len(segments)
+pie = ['<g transform="translate(40, 520)" aria-label="Custom language focus, not measured GitHub usage">']
+pie.append('<g transform="translate(273, 0)">')
+for index, (label, pct, color) in enumerate(segments):
+    y = 48.75 + index * 32.5
+    phase = index * 0.65
+    pie.append(f'<rect x="0" y="{y-10.5:.2f}" width="21" height="21" fill="{color}"/>'
+               f'<text dominant-baseline="middle" x="26" y="{y:.2f}" fill="#f4f4f4" font-weight="700" font-size="19">{label} · {pct}%'
+               f'<animate attributeName="fill" values="#f4f4f4;#ffd35a;#f4f4f4;#f4f4f4" keyTimes="0;.18;.38;1" dur="5s" begin="{phase:.2f}s" repeatCount="indefinite"/>'
+               f'<animateTransform attributeName="transform" type="translate" values="0 0;4 0;0 0;0 0" keyTimes="0;.18;.38;1" dur="5s" begin="{phase:.2f}s" repeatCount="indefinite"/></text>')
+pie.append('</g><g transform="translate(130, 130)" aria-label="Complete static custom language focus donut">')
+pie.append('<circle cx="0" cy="0" r="91" fill="none" stroke="#737373" stroke-width="52"><title>Other 8%</title></circle>')
 circumference = 2 * math.pi * 91
-color, label, count = segments[-1]
-ring = [f'<g transform="translate(130, 130)" aria-label="Complete static language distribution donut">'
-        f'<circle cx="0" cy="0" r="91" fill="none" stroke="{ring_color(color, label)}" stroke-width="52">'
-        f'<title>{label} {count}</title></circle>']
 offset = 0.0
-for color, label, count in segments[:-1]:
-    length = circumference * int(count) / total
-    if length:
-        ring.append(
-            f'<circle cx="0" cy="0" r="91" fill="none" stroke="{ring_color(color, label)}" '
-            f'stroke-width="52" stroke-linecap="butt" transform="rotate(-90)" '
-            f'stroke-dasharray="{length:.6f} {circumference-length:.6f}" stroke-dashoffset="{-offset:.6f}">'
-            f'<title>{label} {count}</title></circle>'
-        )
+for label, pct, color in segments[:-1]:
+    length = circumference * pct / 100
+    pie.append(f'<circle cx="0" cy="0" r="91" fill="none" stroke="{color}" stroke-width="52" stroke-linecap="butt" transform="rotate(-90)" '
+               f'stroke-dasharray="{length:.6f} {circumference-length:.6f}" stroke-dashoffset="{-offset:.6f}"><title>{label} {pct}%</title></circle>')
     offset += length
-pie = pie[:start].replace('fill="#444444" class="stroke-bg"', 'fill="#737373" class="stroke-bg"') + "".join(ring) + pie[end:]
-svg = svg[:pie_start] + pie + svg[pie_end:]
+pie.append('</g><text x="13" y="273" fill="#bcbcbc" font-size="13" font-weight="600">CUSTOM LANGUAGE FOCUS · NOT MEASURED USAGE</text></g>')
+svg = svg[:pie_start] + "".join(pie) + svg[pie_end:]
 
 svg = svg.replace('height="850" viewBox="0 0 1280 850"', 'height="1010" viewBox="0 0 1280 1010"', 1)
 svg = svg.replace('width="1280" height="850" class="fill-bg"', 'width="1280" height="1010" class="fill-bg"', 1)
