@@ -181,29 +181,11 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 
 ---
 
-## 🧩 **Coding Profiles**
+## 🧩 Coding Profiles
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3200&pause=900&color=FFA116&center=true&vCenter=true&width=720&height=110&lines=Solving+DSA+Problems;Building+Better+Algorithms;Optimizing+Time+%26+Space;Learning+Every+Day;One+Problem+At+A+Time" alt="DSA solving animation"/>
 </p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/Harsheys_26/">
-    <img src="https://img.shields.io/badge/LeetCode-Harsheys__26-D4AF37?style=for-the-badge&logo=leetcode&logoColor=FFC107&labelColor=241A0A" alt="LeetCode — Harsheys_26"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/Harsheys_26/">
-    <img src="https://leetcard.jacoblin.cool/Harsheys_26?theme=dark&amp;colors=241a0a,49330e,fff0c4,d8b76c,ffc107,7dd3a8,f5c85e,f87171&amp;font=Fira_Code&amp;ext=heatmap&amp;animation=true&amp;cache=60&amp;radius=12" width="90%" alt="Automatically refreshed LeetCode solved problems, difficulty breakdown, ranking and submission heatmap"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/Harsheys_26/"><img src="https://img.shields.io/badge/VIEW%20LEETCODE%20PROFILE-FFC107?style=for-the-badge&logo=leetcode&logoColor=241A0A" alt="View LeetCode profile"/></a>
-</p>
-
-<p align="center"><sub>Statistics are fetched from LeetCode by LeetCode Stats Card. Updates may be delayed by caching.</sub></p>
 
 ---
 
