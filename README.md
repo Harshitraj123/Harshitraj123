@@ -23,15 +23,21 @@
 <tr>
 <td width="54%" valign="top">
 
-I am a **3rd-year B.E. Computer Science & Engineering student at BMS Institute of Technology & Management**, focused on building practical software at the intersection of **Data Science, Machine Learning, Generative AI and full-stack engineering**.
+I'm a **third-year Computer Science & Engineering student at BMS Institute of Technology & Management**, building at the intersection of **Data Science, AI Engineering and Full-Stack Development**.
 
-My engineering approach combines strong programming fundamentals with modern AI systems. I work with **Python, Java and C++**, build data workflows with the Python ecosystem, and develop AI applications using **LLMs, RAG, Agentic AI, LangChain, LangGraph, Google ADK and MCP**.
+I enjoy turning complex problems into practical software — from preparing data and training machine learning models to designing intelligent applications backed by reliable APIs.
 
-I am particularly interested in the complete product lifecycle: understanding the problem, designing the architecture, implementing the system, integrating AI capabilities, exposing reliable APIs, and turning prototypes into maintainable software.
+**What I work on**
+
+- **Data Science & ML** — data analysis, feature engineering, predictive modeling and model evaluation.
+- **Generative & Agentic AI** — LLM applications, RAG pipelines, multi-agent workflows and MCP integrations.
+- **Software Engineering** — backend APIs, full-stack applications and problem solving with Python, Java and C++.
+
+My goal is to build AI systems that go beyond prototypes: grounded in data, thoughtfully designed and maintainable.
 
 ### 🎯 Open To
 
-**Data Science · AI/ML · GenAI / AI Engineering · Full-Stack AI Internships**
+**Data Science · AI/ML · GenAI & AI Engineering · Full-Stack AI Internships**
 
 </td>
 
