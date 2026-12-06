@@ -1,0 +1,38 @@
+name: Refresh unified profile counters
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '49 20 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/unified-profile.yml'
+      - '.github/scripts/build_unified_profile.py'
+      - 'assets/gold-profile-unified.template.svg'
+permissions:
+  contents: write
+concurrency:
+  group: unified-profile-main
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+      - name: Generate unified profile image
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/build_unified_profile.py
+      - name: Publish verified image
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/gold-profile-unified.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh unified profile counter snapshot"
+          git pull --rebase origin main
+          git push origin HEAD:main
