@@ -70,7 +70,78 @@
 
 ---
 
-## 💼 Featured Projects
+## 💼 **Featured Projects**
+
+<p align="center">
+  <img src="./assets/gold-projects-heading.svg" width="100%" alt="Featured Projects — selected AI, ML and software engineering work"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Harshitraj123/End-to-End-Network-Security-MLOps-Pipeline"><img src="./assets/gold-project-01.svg" width="100%" alt="End-to-End Network Security MLOps Pipeline — view repository"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Harshitraj123/multimodal-rag-knowledge-assistant"><img src="./assets/gold-project-02.svg" width="100%" alt="Multimodal RAG Knowledge Assistant — view repository"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Harshitraj123/ai-interview-preparation-platform"><img src="./assets/gold-project-03.svg" width="100%" alt="PrepPilot — AI Interview Preparation Platform — view repository"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Harshitraj123/elderly-care-assistant"><img src="./assets/gold-project-04.svg" width="100%" alt="Elderly Care Assistant — view repository"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Harshitraj123/AI-Research-Deep-Agent"><img src="./assets/gold-project-05.svg" width="100%" alt="AI Research &amp; Deep Agent Assistant — view repository"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Harshitraj123/Student-Performance-Predictor"><img src="./assets/gold-project-06.svg" width="100%" alt="Student Performance Predictor — view repository"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Harshitraj123/Search-Engine-LLM"><img src="./assets/gold-project-07.svg" width="100%" alt="Search Engine LLM — view repository"/></a>
+</p>
+
+<details>
+<summary><strong>Read project details in text</strong></summary>
+
+### End-to-End Network Security MLOps Pipeline
+
+**Completed** · Python, Pandas, NumPy, Scikit-learn, SciPy, MongoDB, MLflow, FastAPI, Docker, AWS S3
+
+A phishing-data classification pipeline covering ingestion, schema validation, KS-test drift detection, KNN imputation, model comparison and experiment tracking.
+
+- GridSearchCV and precision, recall and F1 evaluation.
+- Saved model and preprocessor; FastAPI training and CSV prediction endpoints.
+- S3 artifact synchronization code, Dockerfile and GitHub Actions workflow scaffold.
+
+[View repository](https://github.com/Harshitraj123/End-to-End-Network-Security-MLOps-Pipeline)
+
+### Multimodal RAG Knowledge Assistant
+
+**Completed** · Python, FastAPI, Streamlit, Ollama, ChromaDB, Sentence Transformers, BM25, pytest, Docker
+
+A document-intelligence application that retrieves text, tables and visual content for source-grounded answers.
+
+- Multiformat ingestion and dense/BM25 hybrid retrieval using reciprocal rank fusion.
+- Optional MMR and cross-encoder reranking; query rewriting, expansion, decomposition, multi-query and HyDE.
+- Citation validation, retrieval evaluation (Hit@k, Recall@k, MRR, nDCG@k), unit tests, FastAPI and Streamlit.
+
+[View repository](https://github.com/Harshitraj123/multimodal-rag-knowledge-assistant)
+
+### PrepPilot — AI Interview Preparation Platform
+
+**Completed** · React 19, Vite, Sass, Node.js, Express, MongoDB, Google GenAI, JWT, Puppeteer
+
+A full-stack application that uses a candidate's PDF resume and job description to generate a tailored interview preparation report.
+
+- Technical and behavioral questions, answer guidance, indicative match scores, skill gaps and daily study roadmaps.
+- MongoDB report persistence and tailored resume PDF export.
+- Authentication with HTTP-only cookies, password hashing, 5 MB PDF upload validation, rate limiting, security headers and CORS.
+
+[View repository](https://github.com/Harshitraj123/ai-interview-preparation-platform)
 
 <details>
 <summary><strong>🧓 Elderly Care Assistant — Secure Multi-Agent AI System</strong></summary>
@@ -168,6 +239,8 @@ An early-stage LLM-focused project exploring the integration of language models 
 | **Security** | API credentials should remain environment-managed |
 | **Impact** | Exploring practical LLM integration for search experiences |
 | **Repository** | [HarshitRaj123/Search-Engine-LLM](https://github.com/Harshitraj123/Search-Engine-LLM) |
+
+</details>
 
 </details>
 
