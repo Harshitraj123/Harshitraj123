@@ -70,7 +70,7 @@
 ---
 
 <p align="center">
-  <img src="./assets/gold-featured-projects-unified.svg" width="100%" alt="Four featured projects in one continuous gold panel"/>
+  <img src="./assets/gold-featured-projects-spotlight.svg" width="100%" alt="Four featured projects in one continuous gold panel"/>
 </p>
 <p align="center">
   <a href="https://github.com/Harshitraj123/End-to-End-Network-Security-MLOps-Pipeline"><img src="./assets/gold-repo-network-security.svg" width="24%" alt="View Network Security MLOps repository"/></a>
