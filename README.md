@@ -155,16 +155,28 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 ---
 
 <p align="center">
+  <img src="./assets/title-3d-activity-matrix.svg" width="100%" alt="3D Activity Matrix — GitHub Analytics"/>
+</p>
+
+<p align="center">
   <img src="./assets/3d-contribution-graph.svg" width="100%" alt="Animated 3D contribution dashboard for Harshitraj123"/>
 </p>
 
 ---
 
 <p align="center">
+  <img src="./assets/title-robot-mission.svg" width="100%" alt="Robot Hunt Protocol — Autonomous Arcade"/>
+</p>
+
+<p align="center">
   <img src="./assets/contribution-hunter.svg" width="100%" alt="AI Contribution Hunter — animated robot collecting actual GitHub contributions"/>
 </p>
 
 ---
+
+<p align="center">
+  <img src="./assets/title-serpent-protocol.svg" width="100%" alt="Serpent Protocol — Cybernetic Arcade"/>
+</p>
 
 <p align="center">
   <img src="./assets/cyber-serpent.svg" width="100%" alt="Cyber Serpent — animated robotic snake collecting actual GitHub contributions"/>
