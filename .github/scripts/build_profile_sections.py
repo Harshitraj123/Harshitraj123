@@ -49,57 +49,57 @@ def icon(i, c):
     return f'<path d="{shapes[i]}" {s}/>'
 
 def focus(cols):
-    W, cw, ch = (1000, 450, 250) if cols == 2 else (500, 450, 250)
-    H = 190 + (4 // cols) * (ch + 30)
-    o = [f'<rect width="{W}" height="{H}" fill="#01040d"/>']
-    for k, y in enumerate(range(40, H, 110)):
-        d = f"M0 {y}H{W*.3:.0f}l40 40H{W*.65:.0f}l30-30H{W}"
+    # Compact layout: exact original desktop aspect ratio, not squashed artwork.
+    W, cw, ch = (1080, 510, 157) if cols == 2 else (540, 492, 157)
+    H = 88 + (4 // cols) * 169 + 3
+    o = [f'<rect width="{W}" height="{H}" rx="16" fill="#01040d"/>']
+    for k, y in enumerate(range(28, H, 86)):
+        d = f"M0 {y}H{W*.3:.0f}l25 25H{W*.65:.0f}l20-20H{W}"
         o.append(f'<path d="{d}" fill="none" stroke="#0d2552"/><path class="run" pathLength="1000" d="{d}" fill="none" stroke="#3b82f6" opacity=".5" {delay(-k*.9)}/>')
-    cx, size = W/2, 56 if cols == 2 else 40
-    o.append(f'<g transform="translate({cx} 54)" fill="none" stroke="#7dd3fc" stroke-width="3"><circle r="30" class="spin" stroke-dasharray="35 12"/><circle r="18" class="rev" stroke-dasharray="20 8"/><circle r="5" class="pulse" fill="#bae6fd"/><path d="M-40 0H-24M24 0H40M0-40V-24M0 24V40"/></g>')
-    o.append(heading(cx, 155, "CURRENT FOCUS", size))
+    o.append('<g transform="translate(54 43) scale(.72)" fill="none" stroke="#7dd3fc" stroke-width="3"><circle r="30" class="spin" stroke-dasharray="35 12"/><circle r="18" class="rev" stroke-dasharray="20 8"/><circle r="5" class="pulse" fill="#bae6fd"/><path d="M-40 0H-24M24 0H40M0-40V-24M0 24V40"/></g>')
+    o.append(heading(W/2, 54, "CURRENT FOCUS", 36 if cols == 2 else 30))
     for i, (name, lines, c) in enumerate(CONTENT):
-        x, y = 35 + (i % cols)*(cw+30) - (10 if cols == 1 else 0), 190 + (i//cols)*(ch+30)
-        frame = f'x="{x}" y="{y}" width="{cw}" height="{ch}" rx="{[6, 28, 60, 16][i]}"'
-        o.append(f'<g class="in" {delay(i*.35)}><rect {frame} fill="#06132e" fill-opacity=".92" stroke="#1e407c"/><rect class="lit" {frame} fill="{c}" {delay(i*2)}/>'
-                 f'<rect class="run" pathLength="1000" {frame} fill="none" stroke="{c}" stroke-width="4" {delay(-i*1.2)}/>'
-                 f'<g transform="translate({x+62} {y+66})"><g class="bob" {delay(-i)}>{icon(i, c)}</g></g>'
-                 + T(x+cw-60, y+78, f"0{i+1}", 48, c, 'class="h pulse"')
-                 + T(x+cw/2, y+138, name, 36, "#fff", 'font-weight="800"')
-                 + "".join(T(x+cw/2, y+174+j*27, l, 21, "#dbeafe") for j, l in enumerate(lines))
-                 + f'<circle class="pulse" cx="{x+120}" cy="{y+66}" r="7" fill="{c}" {delay(i*.4)}/></g>')
-    gaps = [f"M{W/2} 190V{H-30}", f"M35 {190+ch+15}H{W-35}"] if cols == 2 else [f"M{W/2} {190+ch+i*(ch+30)}v30" for i in range(3)]
+        x, y = 24 + (i % cols)*(cw+12), 88 + (i//cols)*169
+        frame = f'x="{x}" y="{y}" width="{cw}" height="{ch}" rx="14"'
+        o.append(f'<g class="in" {delay(i*.25)}><rect {frame} fill="#06132e" fill-opacity=".92" stroke="#1e407c"/><rect class="lit" {frame} fill="{c}" {delay(i*2)}/>'
+                 f'<rect class="run" pathLength="1000" {frame} fill="none" stroke="{c}" stroke-width="2.5" {delay(-i*1.2)}/>'
+                 f'<g transform="translate({x+38} {y+37}) scale(.58)"><g class="bob" {delay(-i)}>{icon(i, c)}</g></g>'
+                 + T(x+cw-35, y+40, f"0{i+1}", 27, c, 'class="h pulse"')
+                 + T(x+cw/2, y+40, name.upper(), 24, "#fff", 'font-weight="800"')
+                 + "".join(T(x+cw/2, y+77+j*26, l, 19, "#dbeafe") for j, l in enumerate(lines))
+                 + f'<circle class="pulse" cx="{x+66}" cy="{y+37}" r="4" fill="{c}" {delay(i*.4)}/></g>')
+    gaps = [f"M{W/2} 88V{H-15}", f"M24 251H{W-24}"] if cols == 2 else [f"M{W/2} {88+ch+i*169}v12" for i in range(3)]
     for i, p in enumerate(gaps):
         o += [particle(p, "#bae6fd", 4 if cols == 2 else 1.5, k*1.3+i*.4) for k in range(3)]
-    o.append(f'<rect class="sweep" width="220" height="{H}" fill="url(#s)"/>')
+    o.append(f'<rect class="sweep" width="120" height="{H}" fill="url(#s)" opacity=".55"/>')
     label = "Current focus. " + " ".join(f"{n}: {' '.join(l)}." for n, l, _ in CONTENT)
     return wrap("".join(o), f"0 0 {W} {H}", W, H, label, "#3b82f6", "#1d4ed8")
 
 def connect_scene():
-    o = ['<rect width="1200" height="620" fill="#05020d"/>']
-    for k, (x, y, rx) in enumerate([(150, 90, 380), (750, 250, 460), (350, 520, 420)]):
-        o.append(f'<ellipse class="aur" cx="{x}" cy="{y}" rx="{rx}" ry="170" fill="url(#a)" {delay(-k*5)}/>')
-    o.append(heading(600, 135, "LET\u2019S CONNECT", 84))
-    o.append(T(600, 205, MESSAGE, 34, "#e2e8f0", 'font-weight="600"'))
-    net = "M150 260Q300 215 450 260T750 260T1050 260"
-    o.append(f'<path d="{net}M150 260V340M450 260V340M750 260V340M1050 260V340" fill="none" stroke="#6d28d9" stroke-width="2"/>')
+    # Original Connect size: 1080 x 264, with a compact clickable card row.
+    o = ['<rect width="1080" height="264" fill="#05020d"/>']
+    for k, (x, y, rx) in enumerate([(135, 48, 342), (675, 124, 414), (315, 235, 378)]):
+        o.append(f'<ellipse class="aur" cx="{x}" cy="{y}" rx="{rx}" ry="85" fill="url(#a)" {delay(-k*5)}/>')
+    o.append(heading(540, 48, "LET’S CONNECT", 39))
+    o.append(T(540, 81, MESSAGE, 21, "#e2e8f0", 'font-weight="600"'))
+    net = "M135 109Q270 91 405 109T675 109T945 109"
+    o.append(f'<path d="{net}M135 109V134M405 109V134M675 109V134M945 109V134" fill="none" stroke="#6d28d9" stroke-width="2"/>')
     o += [particle(net, "#f0abfc", 6, k*2) for k in range(3)]
     for i, (name, _) in enumerate(LINKS):
-        x = i*300
-        frame = f'x="{x+18}" y="340" width="264" height="240" rx="24"'
-        s = 'fill="none" stroke="#f5f3ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"'
-        # generic symbols, not brand logos
+        x = i*270
+        frame = f'x="{x+12}" y="134" width="246" height="116" rx="14"'
+        stroke = 'fill="none" stroke="#f5f3ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"'
         d = ["M-40-26H40V26H-40ZM-40-26L0 6L40-26", "M0-30a13 13 0 1 0 .1 0M-30 30Q-30 4 0 4T30 30",
              "M-22-18V18M-22 6Q22 6 22-12M-22-30a6 6 0 1 0 .1 0M-22 20a6 6 0 1 0 .1 0M22-24a6 6 0 1 0 .1 0",
              "M0-34a34 34 0 1 0 .1 0M-34 0H34M0-34Q-34 0 0 34Q34 0 0-34"][i]
         o.append(f'<g class="in" {delay(.3+i*.3)}><rect {frame} fill="#10062a" fill-opacity=".88" stroke="#4c1d95"/><rect class="lit" {frame} fill="#c084fc" {delay(i*2)}/>'
-                 f'<rect class="run" pathLength="1000" {frame} fill="none" stroke="{"#f472b6" if i % 2 else "#c084fc"}" stroke-width="4" {delay(-i*1.2)}/>'
-                 f'<g transform="translate({x+150} 430)"><circle class="pulse" r="58" fill="url(#a)"/><g class="bob" {delay(-i)}><path d="{d}" {s}/></g></g>'
-                 + T(x+150, 545, name, 40, "#fff", 'font-weight="800"') + '</g>'
-                 + f'<circle class="pulse" cx="{x+150}" cy="260" r="9" fill="#f0abfc" {delay(i*.5)}/>')
+                 f'<rect class="run" pathLength="1000" {frame} fill="none" stroke="{"#f472b6" if i % 2 else "#c084fc"}" stroke-width="2.5" {delay(-i*1.2)}/>'
+                 f'<g transform="translate({x+135} 173) scale(.57)"><circle class="pulse" r="58" fill="url(#a)"/><g class="bob" {delay(-i)}><path d="{d}" {stroke}/></g></g>'
+                 + T(x+135, 231, name, 23, "#fff", 'font-weight="800"') + '</g>'
+                 + f'<circle class="pulse" cx="{x+135}" cy="109" r="4" fill="#f0abfc" {delay(i*.5)}/>')
     for k in range(14):
-        o.append(particle(f"M{40+k*85} {600-(k%3)*60}q30-120 0-260", "#cbd5e1", 9+k%4, k))
-    o.append('<rect class="sweep" width="260" height="620" fill="url(#s)"/>')
+        o.append(particle(f"M{30+k*76} {257-(k%3)*28}q15-55 0-110", "#cbd5e1", 9+k%4, k))
+    o.append('<rect class="sweep" width="120" height="264" fill="url(#s)" opacity=".55"/>')
     return "".join(o)
 
 def save(name, data):
@@ -110,12 +110,12 @@ save("current-focus-animated.svg", focus(2))
 save("current-focus-mobile.svg", focus(1))
 scene = connect_scene()
 def crop(x, y, w, h, label): return wrap(scene, f"{x} {y} {w} {h}", w, h, label, "#c084fc", "#7c3aed")
-save("lets-connect-animated.svg", crop(0, 0, 1200, 620, "Let's connect. " + MESSAGE))
-save("connect-header.svg", crop(0, 0, 1200, 320, "Let's connect. " + MESSAGE))
+save("lets-connect-animated.svg", crop(0, 0, 1080, 264, "Let's connect. " + MESSAGE))
+save("connect-header.svg", crop(0, 0, 1080, 122, "Let's connect. " + MESSAGE))
 row = ""
 for i, (name, url) in enumerate(LINKS):
     f = f"connect-{name.lower()}.svg"
-    save(f, crop(i*300, 320, 300, 300, name))
+    save(f, crop(i*270, 122, 270, 142, name))
     row += f'<a href="{url}"><img src="./assets/{f}" width="25%" align="top" alt="{name}"></a>'
 open("README-snippet.md", "w").write(
     '<picture><source media="(max-width: 600px)" srcset="./assets/current-focus-mobile.svg">'
