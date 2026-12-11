@@ -173,7 +173,7 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 ---
 
 <p align="center">
-  <img src="./assets/dark-red-current-focus-motion.svg" width="100%" alt="Current Focus — Learning: GenAI, LLM engineering, RAG, agentic AI, MCP, LangGraph and FastAPI. Building: AI applications, full-stack AI products, ML projects and multi-agent workflows. Exploring: retrieval systems, agent architecture and scalable backends. Open to AI/ML, data science, GenAI and full-stack internships."/>
+  <img src="./assets/parrot-green-current-focus-motion.svg" width="100%" alt="Current Focus — Learning: GenAI, LLM engineering, RAG, agentic AI, MCP, LangGraph and FastAPI. Building: AI applications, full-stack AI products, ML projects and multi-agent workflows. Exploring: retrieval systems, agent architecture and scalable backends. Open to AI/ML, data science, GenAI and full-stack internships."/>
 </p>
 
 ---
