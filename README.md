@@ -155,11 +155,7 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 ---
 
 <p align="center">
-  <img src="./assets/3d-contribution-title-gold.svg" width="100%" alt="3D Contribution Graph — GitHub Activity"/>
-</p>
-
-<p align="center">
-  <img src="./profile-3d-contrib/profile-language-focus-v3.svg" width="100%" alt="Animated 3D GitHub contribution calendar, language breakdown, activity radar, contributions, stars and forks"/>
+  <img src="./assets/3d-contribution-graph.svg" width="100%" alt="Animated 3D contribution dashboard for Harshitraj123"/>
 </p>
 
 ---
