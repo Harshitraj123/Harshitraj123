@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://github.com/Harshitraj123/Portfolio-"><img src="./assets/gold-profile-seamless-portfolio.svg" width="25%" alt="Open Portfolio — Harshit Raj profile"/></a><a href="https://www.linkedin.com/in/harshitraj010204"><img src="./assets/gold-profile-seamless-linkedin.svg" width="25%" alt="Open LinkedIn — Harshit Raj profile"/></a><a href="mailto:harshitraj13579@gmail.com"><img src="./assets/gold-profile-seamless-email.svg" width="25%" alt="Open Email — Harshit Raj profile"/></a><a href="https://github.com/Harshitraj123"><img src="./assets/gold-profile-seamless-github.svg" width="25%" alt="Open GitHub — Harshit Raj profile"/></a>
+<a href="https://github.com/Harshitraj123/Portfolio-"><img src="./assets/profile-header-portfolio.svg" width="25%" alt="Open Portfolio — Harshit Raj profile"/></a><a href="https://www.linkedin.com/in/harshitraj010204"><img src="./assets/profile-header-linkedin.svg" width="25%" alt="Open LinkedIn — Harshit Raj profile"/></a><a href="mailto:harshitraj13579@gmail.com"><img src="./assets/profile-header-email.svg" width="25%" alt="Open Email — Harshit Raj profile"/></a><a href="https://github.com/Harshitraj123"><img src="./assets/profile-header-github.svg" width="25%" alt="Open GitHub — Harshit Raj profile"/></a>
 </p>
 
 ---
@@ -185,11 +185,11 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 ---
 
 <p align="center">
-  <img src="./assets/gold-current-focus.svg" width="100%" alt="Current Focus — Learning: GenAI, LLM engineering, RAG, agentic AI, MCP, LangGraph and FastAPI. Building: AI applications, full-stack AI products, ML projects and multi-agent workflows. Exploring: retrieval systems, agent architecture and scalable backends. Open to AI/ML, data science, GenAI and full-stack internships."/>
+  <img src="./assets/rose-current-focus.svg" width="100%" alt="Current Focus — Learning: GenAI, LLM engineering, RAG, agentic AI, MCP, LangGraph and FastAPI. Building: AI applications, full-stack AI products, ML projects and multi-agent workflows. Exploring: retrieval systems, agent architecture and scalable backends. Open to AI/ML, data science, GenAI and full-stack internships."/>
 </p>
 
 ---
 
 <p align="center">
-  <img src="./assets/gold-connect-unified.svg" width="100%" alt="Let's Connect — Build with purpose. Engineer with depth. Ship what matters. Email, LinkedIn, GitHub and Portfolio."/>
+  <img src="./assets/rose-connect-unified.svg" width="100%" alt="Let's Connect — Build with purpose. Engineer with depth. Ship what matters. Email, LinkedIn, GitHub and Portfolio."/>
 </p>
