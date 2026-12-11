@@ -165,7 +165,7 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 ---
 
 <p align="center">
-  <img src="./assets/github-city-gold.svg" width="100%" alt="GitHub City — animated golden isometric skyline representing actual weekly contributions"/>
+  <img src="./assets/contribution-hunter.svg" width="100%" alt="AI Contribution Hunter — animated robot collecting actual GitHub contributions"/>
 </p>
 
 ---
