@@ -185,11 +185,11 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 ---
 
 <p align="center">
-  <img src="./assets/gold-current-focus.svg" width="100%" alt="Current Focus — Learning: GenAI, LLM engineering, RAG, agentic AI, MCP, LangGraph and FastAPI. Building: AI applications, full-stack AI products, ML projects and multi-agent workflows. Exploring: retrieval systems, agent architecture and scalable backends. Open to AI/ML, data science, GenAI and full-stack internships."/>
+  <picture><source media="(max-width: 600px)" srcset="./assets/current-focus-mobile.svg"/><img src="./assets/current-focus-animated.svg" width="100%" alt="Current Focus — Learning: GenAI, LLM engineering, RAG, agentic AI, MCP, LangGraph and FastAPI. Building: AI applications, full-stack AI products, ML projects and multi-agent workflows. Exploring: retrieval systems, agent architecture and scalable backends. Open to AI/ML, data science, GenAI and full-stack internships."/></picture>
 </p>
 
 ---
 
 <p align="center">
-  <img src="./assets/gold-connect-unified.svg" width="100%" alt="Let's Connect — Build with purpose. Engineer with depth. Ship what matters. Email, LinkedIn, GitHub and Portfolio."/>
+<img src="./assets/connect-header.svg" width="100%" align="top" alt="Let's Connect — Build with purpose. Engineer with depth. Ship what matters."/><br/><a href="mailto:harshitraj13579@gmail.com"><img src="./assets/connect-email.svg" width="25%" align="top" alt="Email"/></a><a href="https://www.linkedin.com/in/harshitraj010204"><img src="./assets/connect-linkedin.svg" width="25%" align="top" alt="LinkedIn"/></a><a href="https://github.com/Harshitraj123"><img src="./assets/connect-github.svg" width="25%" align="top" alt="GitHub"/></a><a href="https://github.com/Harshitraj123/Portfolio-"><img src="./assets/connect-portfolio.svg" width="25%" align="top" alt="Portfolio"/></a>
 </p>
