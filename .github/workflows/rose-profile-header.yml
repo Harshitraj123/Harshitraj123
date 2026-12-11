@@ -1,0 +1,56 @@
+name: Build rose profile header
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/scripts/build_profile_header_rose.py'
+      - '.github/workflows/rose-profile-header.yml'
+permissions:
+  contents: write
+concurrency:
+  group: rose-profile-header
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Generate and validate all five SVGs
+        run: |
+          python3 .github/scripts/build_profile_header_rose.py --out dist
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          from xml.etree import ElementTree as ET
+          names = [('animated', 0, 1080), ('portfolio', 0, 270), ('linkedin', 270, 270), ('email', 540, 270), ('github', 810, 270)]
+          master = None
+          for name, x, width in names:
+              path = Path('dist/profile-header-' + name + '.svg')
+              raw = path.read_text()
+              svg = ET.fromstring(raw)
+              assert svg.get('width') == str(width) and svg.get('height') == '674'
+              assert svg.get('viewBox') == f'{x} 0 {width} 674'
+              scene = raw[raw.index('>')+1:]
+              if master is None:
+                  master = scene
+              assert scene == master, 'Slice scene mismatch'
+              assert not re.search(r'\b(?:\+91[\s-]?)?[6-9]\d{9}\b|tel:\+?\d{7,}', raw)
+              assert len(raw.encode()) < 300000
+          print('All five SVGs validated; identical scene, exact dimensions, no phone-like strings.')
+          PY
+      - name: Publish validated header assets
+        run: |
+          mkdir -p assets
+          cp dist/profile-header-*.svg assets/
+          git add assets/profile-header-*.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --cached --quiet && exit 0
+          git commit -m "Render rose cinematic profile header"
+          git pull --rebase origin main
+          git push origin HEAD:main
