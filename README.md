@@ -171,11 +171,7 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 ---
 
 <p align="center">
-  <img src="./assets/snake-title-gold.svg" width="100%" alt="Contribution Snake — animated golden title"/>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Harshitraj123/Harshitraj123/output/github-contribution-grid-snake-black.svg" width="100%" alt="Animated purple snake consuming green GitHub contribution blocks"/>
+  <img src="./assets/cyber-serpent.svg" width="100%" alt="Cyber Serpent — animated robotic snake collecting actual GitHub contributions"/>
 </p>
 
 ---
