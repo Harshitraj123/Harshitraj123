@@ -173,11 +173,11 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 ---
 
 <p align="center">
-  <img src="./assets/pink-current-focus-aurora.svg" width="100%" alt="Current Focus — Learning: GenAI, LLM engineering, RAG, agentic AI, MCP, LangGraph and FastAPI. Building: AI applications, full-stack AI products, ML projects and multi-agent workflows. Exploring: retrieval systems, agent architecture and scalable backends. Open to AI/ML, data science, GenAI and full-stack internships."/>
+  <img src="./assets/true-pink-current-focus-aurora.svg" width="100%" alt="Current Focus — Learning: GenAI, LLM engineering, RAG, agentic AI, MCP, LangGraph and FastAPI. Building: AI applications, full-stack AI products, ML projects and multi-agent workflows. Exploring: retrieval systems, agent architecture and scalable backends. Open to AI/ML, data science, GenAI and full-stack internships."/>
 </p>
 
 ---
 
 <p align="center">
-  <img src="./assets/pink-connect-aurora.svg" width="100%" alt="Let's Connect — Build with purpose. Engineer with depth. Ship what matters. Email, LinkedIn, GitHub and Portfolio."/>
+  <img src="./assets/true-pink-connect-aurora.svg" width="100%" alt="Let's Connect — Build with purpose. Engineer with depth. Ship what matters. Email, LinkedIn, GitHub and Portfolio."/>
 </p>
