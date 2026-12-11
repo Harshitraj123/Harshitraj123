@@ -70,7 +70,7 @@
 ---
 
 <p align="center">
-  <img src="./assets/gold-featured-projects-spotlight.svg" width="100%" alt="Four featured projects in one continuous gold panel"/>
+  <img src="./assets/gold-featured-projects-popout.svg" width="100%" alt="Four featured projects in one continuous gold panel"/>
 </p>
 <p align="center">
   <a href="https://github.com/Harshitraj123/End-to-End-Network-Security-MLOps-Pipeline"><img src="./assets/gold-repo-network-security.svg" width="24%" alt="View Network Security MLOps repository"/></a>
@@ -149,7 +149,7 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 ---
 
 <p align="center">
-  <img src="./assets/gold-experience.svg" width="100%" alt="Data Science Intern at Thiranex, 30 August to 29 September 2026: data preprocessing, EDA, feature engineering and model evaluation. AI &amp; ML Intern at EWB Courses: one-month internship and assigned real-world project completed; certificate issued 31 October 2026."/>
+  <img src="./assets/gold-experience-timeline-motion.svg" width="100%" alt="Data Science Intern at Thiranex, 30 August to 29 September 2026: data preprocessing, EDA, feature engineering and model evaluation. AI &amp; ML Intern at EWB Courses: one-month internship and assigned real-world project completed; certificate issued 31 October 2026."/>
 </p>
 
 ---
