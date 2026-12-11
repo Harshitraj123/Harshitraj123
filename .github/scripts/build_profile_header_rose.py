@@ -96,7 +96,7 @@ DEFS = []
 
 
 def comet(dur, phase=0.0, closed=True, href=None, shape=None, levels=None,
-          color="#f475b0", gap=0.0):
+          color="#dc3656", gap=0.0):
     """Head-aligned dash comet. Levels share one head so they form a tapering trail."""
     levels = levels or ((260, 1.1, .16), (130, 1.7, .38), (55, 2.5, .95))
     Lmax = max(l for l, _, _ in levels)
@@ -140,10 +140,10 @@ def typing(cid, x, y, h, n, cw, t0, t1, erase=None, dur=LOOP):
 # --------------------------------------------------------------------------- defs
 CSS = (
     ".mono{font-family:ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace}"
-    ".small{font-size:11px;letter-spacing:2px;fill:#e7b9cf}"
-    ".label{font-size:12px;letter-spacing:1.2px;fill:#e7b9cf}"
-    ".value{font-size:16px;fill:#fce9f2}"
-    ".accent{fill:#f6a2c7}"
+    ".small{font-size:11px;letter-spacing:2px;fill:#d5b2ba}"
+    ".label{font-size:12px;letter-spacing:1.2px;fill:#d5b2ba}"
+    ".value{font-size:16px;fill:#f5e8e5}"
+    ".accent{fill:#ed8796}"
     ".still{display:none}"
     "@media(prefers-reduced-motion:reduce){.motion{display:none}.still{display:inline}}"
 )
@@ -151,41 +151,41 @@ CSS = (
 
 def base_defs():
     d = []
-    d.append('<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#652044"/>'
-             '<stop offset=".5" stop-color="#291526"/><stop offset="1" stop-color="#481a35"/></linearGradient>')
-    d.append('<linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#431a33"/>'
-             '<stop offset="1" stop-color="#211323"/></linearGradient>')
-    d.append('<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd4e6"/>'
-             '<stop offset=".4" stop-color="#f475b0"/><stop offset="1" stop-color="#a43568"/></linearGradient>')
-    d.append('<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff4f9"/>'
-             '<stop offset=".22" stop-color="#ffc2db"/><stop offset=".47" stop-color="#d86098"/>'
-             '<stop offset=".52" stop-color="#8c2b59"/><stop offset=".64" stop-color="#ffaed1"/>'
-             '<stop offset="1" stop-color="#aa376c"/></linearGradient>')
-    d.append('<linearGradient id="edge"><stop stop-color="#b94e83"/><stop offset=".5" stop-color="#763550"/>'
-             '<stop offset="1" stop-color="#d66e9f"/></linearGradient>')
-    d.append('<radialGradient id="halo"><stop stop-color="#f475b0" stop-opacity=".22"/>'
-             '<stop offset="1" stop-color="#f475b0" stop-opacity="0"/></radialGradient>')
-    d.append('<radialGradient id="spark"><stop stop-color="#ffe0ed"/><stop offset=".24" stop-color="#f475b0"/>'
-             '<stop offset="1" stop-color="#f475b0" stop-opacity="0"/></radialGradient>')
-    d.append('<linearGradient id="beam"><stop stop-color="#ffe1ed" stop-opacity="0"/>'
-             '<stop offset=".5" stop-color="#ffe1ed" stop-opacity=".95"/>'
-             '<stop offset="1" stop-color="#ffe1ed" stop-opacity="0"/></linearGradient>')
-    d.append('<linearGradient id="sweep"><stop stop-color="#f5a4c8" stop-opacity="0"/>'
-             '<stop offset=".5" stop-color="#ffc5de" stop-opacity=".16"/>'
-             '<stop offset="1" stop-color="#f5a4c8" stop-opacity="0"/></linearGradient>')
-    d.append('<linearGradient id="hband"><stop stop-color="#f475b0" stop-opacity="0"/>'
-             '<stop offset=".5" stop-color="#f475b0" stop-opacity=".2"/>'
-             '<stop offset="1" stop-color="#f475b0" stop-opacity="0"/></linearGradient>')
-    d.append('<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f475b0" stop-opacity="0"/>'
-             '<stop offset=".85" stop-color="#f475b0" stop-opacity=".1"/>'
-             '<stop offset="1" stop-color="#ffc5de" stop-opacity=".32"/></linearGradient>')
+    d.append('<linearGradient id="bg" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#302536"/>'
+             '<stop offset=".5" stop-color="#201c2b"/><stop offset="1" stop-color="#711c36"/></linearGradient>')
+    d.append('<linearGradient id="panel" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#211c29"/>'
+             '<stop offset=".55" stop-color="#3e2636"/><stop offset="1" stop-color="#791e38"/></linearGradient>')
+    d.append('<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5d7d5"/>'
+             '<stop offset=".4" stop-color="#dc3656"/><stop offset="1" stop-color="#8d2339"/></linearGradient>')
+    d.append('<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff2eb"/>'
+             '<stop offset=".22" stop-color="#f3b5b6"/><stop offset=".47" stop-color="#c6435b"/>'
+             '<stop offset=".52" stop-color="#742438"/><stop offset=".64" stop-color="#e995a1"/>'
+             '<stop offset="1" stop-color="#9b2c43"/></linearGradient>')
+    d.append('<linearGradient id="edge"><stop stop-color="#965065"/><stop offset=".5" stop-color="#713b4e"/>'
+             '<stop offset="1" stop-color="#b85d70"/></linearGradient>')
+    d.append('<radialGradient id="halo"><stop stop-color="#dc3656" stop-opacity=".22"/>'
+             '<stop offset="1" stop-color="#dc3656" stop-opacity="0"/></radialGradient>')
+    d.append('<radialGradient id="spark"><stop stop-color="#ffe5df"/><stop offset=".24" stop-color="#dc3656"/>'
+             '<stop offset="1" stop-color="#dc3656" stop-opacity="0"/></radialGradient>')
+    d.append('<linearGradient id="beam"><stop stop-color="#ffe7df" stop-opacity="0"/>'
+             '<stop offset=".5" stop-color="#ffe7df" stop-opacity=".95"/>'
+             '<stop offset="1" stop-color="#ffe7df" stop-opacity="0"/></linearGradient>')
+    d.append('<linearGradient id="sweep"><stop stop-color="#e6a2ab" stop-opacity="0"/>'
+             '<stop offset=".5" stop-color="#f1c1c0" stop-opacity=".16"/>'
+             '<stop offset="1" stop-color="#e6a2ab" stop-opacity="0"/></linearGradient>')
+    d.append('<linearGradient id="hband"><stop stop-color="#dc3656" stop-opacity="0"/>'
+             '<stop offset=".5" stop-color="#dc3656" stop-opacity=".2"/>'
+             '<stop offset="1" stop-color="#dc3656" stop-opacity="0"/></linearGradient>')
+    d.append('<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#dc3656" stop-opacity="0"/>'
+             '<stop offset=".85" stop-color="#dc3656" stop-opacity=".1"/>'
+             '<stop offset="1" stop-color="#f1c1c0" stop-opacity=".32"/></linearGradient>')
     d.append('<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">'
-             '<path d="M32 0H0V32" fill="none" stroke="#b94e83" stroke-opacity=".07"/></pattern>')
+             '<path d="M32 0H0V32" fill="none" stroke="#965065" stroke-opacity=".07"/></pattern>')
     d.append('<pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse">'
-             '<rect width="4" height="1" fill="#f475b0" opacity=".045"/></pattern>')
+             '<rect width="4" height="1" fill="#dc3656" opacity=".045"/></pattern>')
     # twinkling grid intersections: two co-prime tiles so the pattern never looks periodic
     def tile(pid, w, h, pts):
-        c = "".join('<circle cx="%d" cy="%d" r="1.7" fill="#f475b0" opacity="0">%s</circle>'
+        c = "".join('<circle cx="%d" cy="%d" r="1.7" fill="#dc3656" opacity="0">%s</circle>'
                     % (x, y, A("opacity", [0, 0, .9, 0, 0], [0, b, b + .6, min(b + 1.8, p - .1), p], dur=p))
                     for (x, y, b, p) in pts)
         return '<pattern id="%s" width="%d" height="%d" patternUnits="userSpaceOnUse">%s</pattern>' % (pid, w, h, c)
@@ -240,11 +240,11 @@ def circuit_layers():
         DEFS.append('<path id="%s" d="%s" pathLength="1000"/>' % (name, d))
         inner = name in INNER
         op = ".11" if inner else ".2"
-        base = '<use href="#%s" fill="none" stroke="#b94e83" stroke-opacity="%s"/>' % (name, op)
+        base = '<use href="#%s" fill="none" stroke="#965065" stroke-opacity="%s"/>' % (name, op)
         pads = ""
         for i, (x, y) in enumerate(pts):
             if i in (0, len(pts) - 1) or i % 2 == 0:
-                pads += '<circle cx="%d" cy="%d" r="2.2" fill="#291526" stroke="#b94e83" stroke-opacity="%s"/>' % (x, y, ".42" if not inner else ".3")
+                pads += '<circle cx="%d" cy="%d" r="2.2" fill="#201c2b" stroke="#965065" stroke-opacity="%s"/>' % (x, y, ".42" if not inner else ".3")
         ln = path_len(pts)
         Lpx = 70.0
         dur = (ln + Lpx) / 95.0
@@ -264,7 +264,7 @@ def dust(seed, count, rmin, rmax, dmin, dmax, travel, opmax):
         dur = rnd.uniform(dmin, dmax)
         ph = rnd.uniform(0, dur)
         r = rnd.uniform(rmin, rmax)
-        out.append('<circle r="%s" fill="#f9a6cd" opacity="0">'
+        out.append('<circle r="%s" fill="#eaa0aa" opacity="0">'
                    '<animateMotion path="M%d %dl%d %d" dur="%ss" begin="%ss" repeatCount="indefinite"/>%s</circle>'
                    % (f(r), x, y, dx, dy, f(dur), f(-ph),
                       A("opacity", [0, opmax, opmax * .55, opmax, 0], [0, dur * .2, dur * .5, dur * .8, dur], dur=dur, begin=-ph)))
@@ -309,24 +309,24 @@ def mesh():
     for i, j in CHAIN:
         chain_d.append((NODES[i][0], NODES[i][1], NODES[j][0], NODES[j][1]))
     d = "".join("M%d %dL%d %d" % l for l in links + chain_d)
-    out = ['<path d="%s" fill="none" stroke="#b94e83" stroke-opacity=".3" stroke-width=".9"/>' % d]
+    out = ['<path d="%s" fill="none" stroke="#965065" stroke-opacity=".3" stroke-width=".9"/>' % d]
     for k, (x, y) in enumerate(NODES):
-        out.append('<circle cx="%d" cy="%d" r="2.6" fill="#291526" stroke="#f475b0" stroke-opacity=".85">%s</circle>'
+        out.append('<circle cx="%d" cy="%d" r="2.6" fill="#201c2b" stroke="#dc3656" stroke-opacity=".85">%s</circle>'
                    % (x, y, A("opacity", [.5, 1, .5], dur=2.2 + (k % 4) * .5, begin=-k * .37)))
     allp = links + chain_d
     for k, (x1, y1, x2, y2) in enumerate(allp):
         if k % 2:
             x1, y1, x2, y2 = x2, y2, x1, y1
         dur = 2.1 + (k % 4) * .55
-        out.append('<circle r="1.9" fill="#ffe1ed" opacity="0"><animateMotion path="M%d %dL%d %d" dur="%ss" begin="%ss" repeatCount="indefinite"/>%s</circle>'
+        out.append('<circle r="1.9" fill="#ffe7df" opacity="0"><animateMotion path="M%d %dL%d %d" dur="%ss" begin="%ss" repeatCount="indefinite"/>%s</circle>'
                    % (x1, y1, x2, y2, f(dur), f(-k * .53), A("opacity", [0, 1, 1, 0], [0, dur * .15, dur * .85, dur], dur=dur, begin=-k * .53)))
     return "".join(out)
 
 
 def geometry():
-    st = 'fill="none" stroke="#d66e9f" stroke-width="1.1" stroke-linejoin="round" stroke-opacity=".7"'
+    st = 'fill="none" stroke="#b85d70" stroke-width="1.1" stroke-linejoin="round" stroke-opacity=".7"'
     g = []
-    g.append('<g transform="translate(-212 -12)" %s><g>%s<path d="M0-11L9.5-5.5V5.5L0 11-9.5 5.5V-5.5Z"/><circle r="2" fill="#d66e9f" stroke="none"/></g></g>'
+    g.append('<g transform="translate(-212 -12)" %s><g>%s<path d="M0-11L9.5-5.5V5.5L0 11-9.5 5.5V-5.5Z"/><circle r="2" fill="#b85d70" stroke="none"/></g></g>'
              % (st, simple("transform", 0, 360, 24, tag="animateTransform", typ="rotate")))
     g.append('<g transform="translate(212 -62)" %s><g>%s<path d="M0-11L9.5 5.5H-9.5Z"/><path d="M0-4L3.4 2H-3.4Z"/></g></g>'
              % (st, simple("transform", 360, 0, 18, tag="animateTransform", typ="rotate")))
@@ -339,17 +339,17 @@ def geometry():
 
 def energy_layer():
     g = []
-    g.append('<circle r="96" fill="none" stroke="#f475b0" stroke-opacity=".34" stroke-dasharray="1.5 7" stroke-linecap="round">'
+    g.append('<circle r="96" fill="none" stroke="#dc3656" stroke-opacity=".34" stroke-dasharray="1.5 7" stroke-linecap="round">'
              + simple("stroke-dashoffset", 0, -170, 14) + '</circle>')
-    g.append('<circle r="108" fill="none" stroke="#f5a4c8" stroke-opacity=".22" stroke-dasharray="16 9 3 9">'
+    g.append('<circle r="108" fill="none" stroke="#e6a2ab" stroke-opacity=".22" stroke-dasharray="16 9 3 9">'
              + simple("stroke-dashoffset", 0, 37, 9) + '</circle>')
     for ph in (0, -1.7, -3.4):
-        g.append('<circle r="60" fill="none" stroke="#f475b0" stroke-width="1.2" opacity="0">'
+        g.append('<circle r="60" fill="none" stroke="#dc3656" stroke-width="1.2" opacity="0">'
                  + A("r", [30, 118], [0, 5.1], dur=5.1, begin=ph)
                  + A("opacity", [0, .55, 0], [0, .4, 5.1], dur=5.1, begin=ph) + '</circle>')
-    g.append('<g><ellipse rx="124" ry="20" fill="none" stroke="#d66e9f" stroke-opacity=".34" stroke-dasharray="2 6">'
+    g.append('<g><ellipse rx="124" ry="20" fill="none" stroke="#b85d70" stroke-opacity=".34" stroke-dasharray="2 6">'
              + A("ry", [14, 66, 14], dur=11) + '</ellipse>' + simple("transform", 0, 360, 38, tag="animateTransform", typ="rotate") + '</g>')
-    g.append('<g><ellipse rx="116" ry="20" fill="none" stroke="#f5a4c8" stroke-opacity=".22">'
+    g.append('<g><ellipse rx="116" ry="20" fill="none" stroke="#e6a2ab" stroke-opacity=".22">'
              + A("ry", [60, 12, 60], dur=15) + '</ellipse>' + simple("transform", 360, 0, 52, tag="animateTransform", typ="rotate") + '</g>')
     g.append(mesh())
     g.append('<g transform="rotate(-26)">' + comet(9, 0, href="oA") + comet(9, 4.5, href="oA")
@@ -364,18 +364,18 @@ def energy_layer():
 def identity(animated):
     g = ['<g transform="translate(264 222)">']
     g.append('<circle r="102" fill="url(#halo)"/>')
-    g.append('<circle r="89" fill="none" stroke="#a34a76" stroke-opacity=".2"/>')
-    g.append('<ellipse rx="121" ry="57" transform="rotate(-26)" fill="none" stroke="#b94e83" stroke-opacity=".44"/>')
-    g.append('<ellipse rx="112" ry="72" transform="rotate(36)" fill="none" stroke="#b94e83" stroke-opacity=".27"/>')
+    g.append('<circle r="89" fill="none" stroke="#95465b" stroke-opacity=".2"/>')
+    g.append('<ellipse rx="121" ry="57" transform="rotate(-26)" fill="none" stroke="#965065" stroke-opacity=".44"/>')
+    g.append('<ellipse rx="112" ry="72" transform="rotate(36)" fill="none" stroke="#965065" stroke-opacity=".27"/>')
     if animated:
         g.append('<g>' + energy() + energy_layer() + '</g>')
-        g.append('<ellipse rx="112" ry="15" fill="none" stroke="#ffc5de" stroke-width="1.2" stroke-opacity=".5">'
+        g.append('<ellipse rx="112" ry="15" fill="none" stroke="#f1c1c0" stroke-width="1.2" stroke-opacity=".5">'
                  + A("cy", [-104, 104, -104], dur=6.4) + '</ellipse>')
         g.append('<circle r="34" fill="url(#spark)" opacity=".5">' + A("r", [30, 48, 30], dur=3.4)
                  + A("opacity", [.35, .7, .35], dur=3.4) + '</circle>')
     else:
-        g.append('<circle cx="89" cy="0" r="13" fill="url(#spark)"/><circle cx="89" cy="0" r="3" fill="#ffc9df"/>')
-        g.append('<circle cx="-99" cy="-40" r="3" fill="#b94e83" opacity=".8"/><circle cx="70" cy="75" r="3" fill="#b94e83" opacity=".75"/>')
+        g.append('<circle cx="89" cy="0" r="13" fill="url(#spark)"/><circle cx="89" cy="0" r="3" fill="#f3c7c4"/>')
+        g.append('<circle cx="-99" cy="-40" r="3" fill="#965065" opacity=".8"/><circle cx="70" cy="75" r="3" fill="#965065" opacity=".75"/>')
     g.append(logo(animated))
     g.append('</g>')
     return "".join(g)
@@ -383,20 +383,20 @@ def identity(animated):
 
 def head(href, dur, phase, near_first):
     vals = "1;1.3;1;.7;1" if near_first else "1;.7;1;1.3;1"
-    return ('<g><g><circle r="9" fill="url(#spark)"/><circle r="2.1" fill="#ffe1ed"/>'
+    return ('<g><g><circle r="9" fill="url(#spark)"/><circle r="2.1" fill="#ffe7df"/>'
             '<animateTransform attributeName="transform" type="scale" values="%s" keyTimes="0;.25;.5;.75;1" dur="%ss" begin="%ss" repeatCount="indefinite"/></g>'
             '<animateMotion dur="%ss" begin="%ss" repeatCount="indefinite"><mpath href="#%s"/></animateMotion></g>'
             % (vals, f(dur), f(-phase), f(dur), f(-phase), href))
 
 
 def logo_stack(animated):
-    cols = ["#d45d94", "#c05284", "#a04472", "#86385f", "#712c50", "#5b2443", "#481b36"]
+    cols = ["#c04459", "#ae394e", "#933246", "#7c293d", "#642438", "#512334", "#402232"]
     ext = "".join('<use href="#hr" x="%s" y="%s" fill="%s"/>' % (f(k * .85), f(k * 1.05), cols[k - 1]) for k in range(7, 0, -1))
     if animated:
         ext = '<g>' + A("transform", ["0 0", "-2.2 1.2", "0 0", "2.2 -1.2", "0 0"], dur=9, tag="animateTransform", typ="translate") + ext + '</g>'
-    face = ('<use href="#hr" fill="none" stroke="#37172c" stroke-width="2.4" stroke-linejoin="round"/>'
+    face = ('<use href="#hr" fill="none" stroke="#321d2b" stroke-width="2.4" stroke-linejoin="round"/>'
             '<use href="#hr" fill="url(#metal)"/>'
-            '<use href="#hr" fill="none" stroke="#ffe8f2" stroke-width=".9" stroke-opacity=".7" transform="translate(-.7 -.7)"/>')
+            '<use href="#hr" fill="none" stroke="#ffe7df" stroke-width=".9" stroke-opacity=".7" transform="translate(-.7 -.7)"/>')
     return '<ellipse cx="14" cy="50" rx="92" ry="9" fill="#000" opacity=".28"/>' + ext + face
 
 
@@ -420,7 +420,7 @@ def logo(animated):
             '<rect x="-210" y="-70" width="26" height="140" fill="url(#beam)" opacity=".6" transform="skewX(-18)">'
             + A("x", [-210, -210, 160, 160], [0, 4.2, 5.3, 6.3], dur=6.3) + '</rect></g>')
     glints = "".join(
-        '<g transform="translate(%d %d)"><path d="M0-10L1.6-1.6 10 0 1.6 1.6 0 10-1.6 1.6-10 0-1.6-1.6Z" fill="#fff0f6" opacity="0">%s%s</path></g>'
+        '<g transform="translate(%d %d)"><path d="M0-10L1.6-1.6 10 0 1.6 1.6 0 10-1.6 1.6-10 0-1.6-1.6Z" fill="#fff0e8" opacity="0">%s%s</path></g>'
         % (x, y, A("opacity", [0, 0, 1, 0, 0], [0, t, t + .35, t + .9, 6.3], dur=6.3),
            A("transform", ["0", "0", "1", "0", "0"], [0, t, t + .35, t + .9, 6.3], dur=6.3, tag="animateTransform", typ="scale"))
         for (x, y, t) in ((-84, -47, 1.9), (52, -48, 2.4), (74, 32, 2.9), (-82, 33, 4.5)))
@@ -435,22 +435,22 @@ def logo(animated):
 
 def name_block(animated):
     if not animated:
-        return ('<text x="264" y="350" font-size="22" font-weight="700" letter-spacing="5" fill="#fff2f7" text-anchor="middle">HARSHIT RAJ</text>'
+        return ('<text x="264" y="350" font-size="22" font-weight="700" letter-spacing="5" fill="#fff2eb" text-anchor="middle">HARSHIT RAJ</text>'
                 '<text x="264" y="373" class="small" text-anchor="middle">CSE STUDENT / AI &amp; SOFTWARE</text>')
-    s = ['<text x="264" y="350" font-size="22" font-weight="700" letter-spacing="5" fill="#fff2f7" text-anchor="middle" opacity=".84">HARSHIT RAJ</text>',
+    s = ['<text x="264" y="350" font-size="22" font-weight="700" letter-spacing="5" fill="#fff2eb" text-anchor="middle" opacity=".84">HARSHIT RAJ</text>',
          '<text x="264" y="373" class="small" text-anchor="middle" opacity=".78">CSE STUDENT / AI &amp; SOFTWARE</text>']
     for cid, x, w, y, h, t0, t1 in (("cN", 150, 228, 328, 28, 2.8, 4.4), ("cS", 138, 252, 362, 16, 3.4, 4.8)):
         DEFS.append('<clipPath id="%s"><rect y="%d" height="%d" x="264" width="0">%s%s</rect></clipPath>'
                     % (cid, y, h, A("x", [264, 264, x, x, 264], [0, t0, t1, RESET, LOOP], calc="spline"),
                        A("width", [0, 0, w, w, 0], [0, t0, t1, RESET, LOOP], calc="spline")))
-    s.append('<text x="264" y="350" font-size="22" font-weight="700" fill="#fff2f7" text-anchor="middle" letter-spacing="5" clip-path="url(#cN)">HARSHIT RAJ'
+    s.append('<text x="264" y="350" font-size="22" font-weight="700" fill="#fff2eb" text-anchor="middle" letter-spacing="5" clip-path="url(#cN)">HARSHIT RAJ'
              + A("letter-spacing", [16, 16, 5, 5, 16], [0, 2.8, 4.4, RESET, LOOP], calc="spline") + '</text>')
-    s.append('<text x="264" y="373" class="small" text-anchor="middle" clip-path="url(#cS)" style="fill:#fbe0ec">CSE STUDENT / AI &amp; SOFTWARE</text>')
+    s.append('<text x="264" y="373" class="small" text-anchor="middle" clip-path="url(#cS)" style="fill:#f4d9d5">CSE STUDENT / AI &amp; SOFTWARE</text>')
     for off, (x, w, t0, t1) in ((0, (150, 228, 2.8, 4.4)),):
-        s.append('<rect y="326" width="1.6" height="32" fill="#ffc5de" opacity="0">'
+        s.append('<rect y="326" width="1.6" height="32" fill="#f1c1c0" opacity="0">'
                  + A("x", [264, 264, 150, 150, 264], [0, t0, t1, RESET, LOOP], calc="spline")
                  + A("opacity", [0, 0, 1, 0, 0], [0, t0, t0 + .1, t1, LOOP]) + '</rect>')
-        s.append('<rect y="326" width="1.6" height="32" fill="#ffc5de" opacity="0">'
+        s.append('<rect y="326" width="1.6" height="32" fill="#f1c1c0" opacity="0">'
                  + A("x", [264, 264, 378, 378, 264], [0, t0, t1, RESET, LOOP], calc="spline")
                  + A("opacity", [0, 0, 1, 0, 0], [0, t0, t0 + .1, t1, LOOP]) + '</rect>')
     return "".join(s)
@@ -481,7 +481,7 @@ def slot(i):
 
 def out_line(txt, y):
     tag, rest = txt.split("] ", 1)
-    return ('<text x="541" y="%d" font-size="11.5" fill="#e7b9cf"><tspan fill="#f475b0">%s]</tspan> %s</text>' % (y, tag, rest))
+    return ('<text x="541" y="%d" font-size="11.5" fill="#d5b2ba"><tspan fill="#dc3656">%s]</tspan> %s</text>' % (y, tag, rest))
 
 
 def terminal_dots():
@@ -496,11 +496,11 @@ def terminal_dots():
             t += [a, b]
             v += [on, base]
         return A("fill", v, t, calc="discrete")
-    s.append('<circle cx="541" cy="74" r="4" fill="#f475b0">' + A("r", [4, 5.2, 4], dur=2.4) + A("opacity", [1, .6, 1], dur=2.4) + '</circle>')
-    s.append('<circle cx="541" cy="74" r="4" fill="none" stroke="#f475b0" opacity="0">' + A("r", [4, 10], [0, 2.4], dur=2.4)
+    s.append('<circle cx="541" cy="74" r="4" fill="#dc3656">' + A("r", [4, 5.2, 4], dur=2.4) + A("opacity", [1, .6, 1], dur=2.4) + '</circle>')
+    s.append('<circle cx="541" cy="74" r="4" fill="none" stroke="#dc3656" opacity="0">' + A("r", [4, 10], [0, 2.4], dur=2.4)
              + A("opacity", [.6, 0], [0, 2.4], dur=2.4) + '</circle>')
-    s.append('<circle cx="555" cy="74" r="4" fill="#67334f">' + toggle(run_on, "#67334f", "#f475b0") + '</circle>')
-    s.append('<circle cx="569" cy="74" r="4" fill="#402439">' + toggle(done_on, "#402439", "#ffc5de") + '</circle>')
+    s.append('<circle cx="555" cy="74" r="4" fill="#613340">' + toggle(run_on, "#613340", "#dc3656") + '</circle>')
+    s.append('<circle cx="569" cy="74" r="4" fill="#382834">' + toggle(done_on, "#382834", "#f1c1c0") + '</circle>')
     return "".join(s)
 
 
@@ -517,28 +517,28 @@ def widgets(animated):
     an = (lambda x: x) if animated else (lambda x: "")
     s = []
     # --- holographic radar -------------------------------------------------------
-    s.append('<text x="1000" y="101" font-size="8" fill="#ce91af" text-anchor="middle" letter-spacing="1.5">SCAN</text>')
-    s.append('<g transform="translate(1000 130)"><circle r="24" fill="#1e1020" stroke="#f475b0" stroke-opacity=".4"/>'
-             '<circle r="16" fill="none" stroke="#f475b0" stroke-opacity=".25"/><circle r="8" fill="none" stroke="#f475b0" stroke-opacity=".2"/>'
-             '<path d="M-24 0H24M0-24V24" stroke="#f475b0" stroke-opacity=".2"/>')
+    s.append('<text x="1000" y="101" font-size="8" fill="#c58b96" text-anchor="middle" letter-spacing="1.5">SCAN</text>')
+    s.append('<g transform="translate(1000 130)"><circle r="24" fill="#211b27" stroke="#dc3656" stroke-opacity=".4"/>'
+             '<circle r="16" fill="none" stroke="#dc3656" stroke-opacity=".25"/><circle r="8" fill="none" stroke="#dc3656" stroke-opacity=".2"/>'
+             '<path d="M-24 0H24M0-24V24" stroke="#dc3656" stroke-opacity=".2"/>')
     if animated:
         s.append('<g>' + simple("transform", 0, 360, 3.6, tag="animateTransform", typ="rotate")
-                 + '<path d="M0 0L24 0A24 24 0 0 0 20.8-12Z" fill="#f475b0" fill-opacity=".28"/><path d="M0 0H24" stroke="#ffc5de" stroke-width="1.2"/></g>')
+                 + '<path d="M0 0L24 0A24 24 0 0 0 20.8-12Z" fill="#dc3656" fill-opacity=".28"/><path d="M0 0H24" stroke="#f1c1c0" stroke-width="1.2"/></g>')
         for (bx, by) in ((8, -10), (-12, 6), (15, 12)):
             t0 = (math.degrees(math.atan2(by, bx)) % 360) / 360 * 3.6
-            s.append('<circle cx="%d" cy="%d" r="1.8" fill="#ffe1ed" opacity=".15">%s</circle>'
+            s.append('<circle cx="%d" cy="%d" r="1.8" fill="#ffe7df" opacity=".15">%s</circle>'
                      % (bx, by, A("opacity", [1, .15, .15], [0, 2.2, 3.6], dur=3.6, begin=t0)))
     else:
-        s.append('<circle cx="8" cy="-10" r="1.8" fill="#ffe1ed"/><circle cx="-12" cy="6" r="1.8" fill="#ffe1ed" opacity=".6"/>')
+        s.append('<circle cx="8" cy="-10" r="1.8" fill="#ffe7df"/><circle cx="-12" cy="6" r="1.8" fill="#ffe7df" opacity=".6"/>')
     s.append('</g>')
     # --- signal waveform ---------------------------------------------------------
-    s.append('<text x="790" y="102" font-size="8" fill="#ce91af" letter-spacing="1.5">SIGNAL</text>')
-    s.append('<path d="M790 117H960" stroke="#f475b0" stroke-opacity=".15"/>')
+    s.append('<text x="790" y="102" font-size="8" fill="#c58b96" letter-spacing="1.5">SIGNAL</text>')
+    s.append('<path d="M790 117H960" stroke="#dc3656" stroke-opacity=".15"/>')
     frames = [wave_d(k * 0.8, 8 + (k % 3) * 1.5) for k in range(8)]
-    s.append('<path d="%s" fill="none" stroke="#f475b0" stroke-width="1.3" stroke-linejoin="round" stroke-opacity=".9">%s</path>'
+    s.append('<path d="%s" fill="none" stroke="#dc3656" stroke-width="1.3" stroke-linejoin="round" stroke-opacity=".9">%s</path>'
              % (frames[0], an(A("d", frames + [frames[0]], dur=3.2))))
     # --- processor cores -------------------------------------------------------------
-    s.append('<text x="790" y="134" font-size="8" fill="#ce91af" letter-spacing="1.5">CORES</text>')
+    s.append('<text x="790" y="134" font-size="8" fill="#c58b96" letter-spacing="1.5">CORES</text>')
     for i in range(8):
         x = 790 + i * 21
         if animated:
@@ -556,7 +556,7 @@ def widgets(animated):
             chars = [rnd.choice("01ABCDEF3579") for _ in range(12)] * 2
             tsp = "".join('<tspan x="%d" dy="8">%s</tspan>' % (x, c) for c in chars)
             cols.append('<g>' + A("transform", ["0 0", "0 -96"], [0, 1], dur=5.5 + ci * 1.7, tag="animateTransform", typ="translate")
-                        + '<text x="%d" y="160" font-size="8" fill="#f475b0" fill-opacity=".34" text-anchor="middle">%s</text></g>' % (x, tsp))
+                        + '<text x="%d" y="160" font-size="8" fill="#dc3656" fill-opacity=".34" text-anchor="middle">%s</text></g>' % (x, tsp))
         s.append('<g clip-path="url(#cStream)">' + "".join(cols) + '</g>')
     # --- mini neural network ---------------------------------------------------------
     L = [(912, [338, 349, 360]), (962, [335, 345, 355, 365]), (1012, [341, 354])]
@@ -567,16 +567,16 @@ def widgets(animated):
             for y2 in yb:
                 lines += "M%d %dL%d %d" % (xa, y1, xb, y2)
                 segs.append((xa, y1, xb, y2))
-    s.append('<path d="%s" stroke="#b94e83" stroke-opacity=".28" stroke-width=".7" fill="none"/>' % lines)
+    s.append('<path d="%s" stroke="#965065" stroke-opacity=".28" stroke-width=".7" fill="none"/>' % lines)
     for k in range(7 if animated else 0):
         x1, y1, x2, y2 = segs[(k * 3) % len(segs)]
         dur = 1.6 + (k % 3) * .4
-        s.append('<circle r="1.5" fill="#ffe1ed" opacity="0"><animateMotion path="M%d %dL%d %d" dur="%ss" begin="%ss" repeatCount="indefinite"/>%s</circle>'
+        s.append('<circle r="1.5" fill="#ffe7df" opacity="0"><animateMotion path="M%d %dL%d %d" dur="%ss" begin="%ss" repeatCount="indefinite"/>%s</circle>'
                  % (x1, y1, x2, y2, f(dur), f(-k * .45), A("opacity", [0, 1, 1, 0], [0, dur * .2, dur * .8, dur], dur=dur, begin=-k * .45)))
     for (x, ys) in L:
         for j, y in enumerate(ys):
-            s.append('<circle cx="%d" cy="%d" r="2" fill="#291526" stroke="#f475b0" stroke-opacity=".9">%s</circle>'
-                     % (x, y, an(A("fill", ["#291526", "#f475b0", "#291526"], dur=2 + (j % 3) * .6, begin=-j * .5 - x * .003))))
+            s.append('<circle cx="%d" cy="%d" r="2" fill="#201c2b" stroke="#dc3656" stroke-opacity=".9">%s</circle>'
+                     % (x, y, an(A("fill", ["#201c2b", "#dc3656", "#201c2b"], dur=2 + (j % 3) * .6, begin=-j * .5 - x * .003))))
     return "".join(s)
 
 
@@ -584,35 +584,35 @@ def terminal(animated):
     s = []
     s.append('<text x="589" y="78" class="small">HARSHIT / SYSTEM</text>')
     s.append('<text x="1025" y="78" class="small" text-anchor="end">LEARNING / BUILDING</text>')
-    s.append('<path d="M539 91H1025" stroke="#503045"/><path d="M541 269H1025" stroke="#64314e"/>')
-    s.append('<text x="541" y="374" font-size="12" fill="#e7b9cf" letter-spacing="1.4">CONTINUOUS LEARNING</text>')
-    s.append('<text x="1025" y="374" font-size="10" fill="#ce91af" letter-spacing="1.6" text-anchor="end">SIMULATED DEMO OUTPUT</text>')
-    s.append('<rect x="582" y="324" width="433" height="4" rx="2" fill="#4b2942"/>')
+    s.append('<path d="M539 91H1025" stroke="#4a303c"/><path d="M541 269H1025" stroke="#5b3442"/>')
+    s.append('<text x="541" y="374" font-size="12" fill="#d5b2ba" letter-spacing="1.4">CONTINUOUS LEARNING</text>')
+    s.append('<text x="1025" y="374" font-size="10" fill="#c58b96" letter-spacing="1.6" text-anchor="end">SIMULATED DEMO OUTPUT</text>')
+    s.append('<rect x="582" y="324" width="433" height="4" rx="2" fill="#452b38"/>')
     s.append(widgets(animated))
     if not animated:
         s.append('<text x="541" y="116" font-size="14" class="accent">$ whoami</text>')
-        s.append('<text x="541" y="147" font-size="32" font-weight="700" fill="#fff4f8">Harshit Raj</text>')
+        s.append('<text x="541" y="147" font-size="32" font-weight="700" fill="#fff3ec">Harshit Raj</text>')
         for lab, val, cls, y in ROWS:
             s.append('<text x="541" y="%d" class="label">%s</text><text x="628" y="%d" class="%s">%s</text>' % (y, lab, y, cls, val))
         s.append('<text x="541" y="300" font-size="16" class="accent">$</text>')
-        s.append('<text x="582" y="300" font-size="15" fill="#ffe4f0">building the next system...</text>')
+        s.append('<text x="582" y="300" font-size="15" fill="#fce0db">building the next system...</text>')
         s.append('<g clip-path="url(#track)"><rect x="582" y="324" width="190" height="4" rx="2" fill="url(#gold)"/></g>')
         return "".join(s)
 
     # ---------------- identity block: dim base (always readable) + bright typed overlay
     ER = (RESET + .2, LOOP - .3)
     s.append('<text x="541" y="116" font-size="14" class="accent" opacity=".8">$ whoami</text>')
-    s.append('<text x="541" y="147" font-size="32" font-weight="700" fill="#fff4f8" opacity=".88">Harshit Raj</text>')
+    s.append('<text x="541" y="147" font-size="32" font-weight="700" fill="#fff3ec" opacity=".88">Harshit Raj</text>')
     typing("cWho", 541, 104, 18, 8, 8.4, 1.0, 1.8, erase=ER)
     typing("cName", 541, 121, 36, 11, 19.2, 2.0, 3.3, erase=ER)
     s.append('<text x="541" y="116" font-size="14" class="accent" clip-path="url(#cWho)">$ whoami</text>')
-    s.append('<text x="541" y="147" font-size="32" font-weight="700" fill="#fff4f8" clip-path="url(#cName)">Harshit Raj</text>')
+    s.append('<text x="541" y="147" font-size="32" font-weight="700" fill="#fff3ec" clip-path="url(#cName)">Harshit Raj</text>')
     cx_t, cx_x, cx_y = [0], [541], [103]
     for i in range(1, 9):
         cx_t.append(1.0 + (i - 1) * (.8 / 8)); cx_x.append(541 + i * 8.4); cx_y.append(103)
     for i in range(1, 12):
         cx_t.append(2.0 + (i - 1) * (1.3 / 11)); cx_x.append(541 + i * 19.2); cx_y.append(125)
-    s.append('<rect x="541" y="103" width="8" height="15" rx="1" fill="#f475b0" visibility="hidden">'
+    s.append('<rect x="541" y="103" width="8" height="15" rx="1" fill="#dc3656" visibility="hidden">'
              + A("x", cx_x, cx_t, calc="discrete") + A("y", cx_y, cx_t, calc="discrete")
              + A("visibility", ["hidden", "visible", "hidden"], [0, .9, 3.7], calc="discrete") + blink() + '</rect>')
     for (lab, val, cls, y), t in zip(ROWS, ROW_T):
@@ -629,7 +629,7 @@ def terminal(animated):
     for k, (lab, res) in enumerate(BOOT):
         y = 288 + 14 * k
         dots = "." * max(3, 36 - len(lab) - len(res))
-        txt = '<tspan fill="#f6a2c7">[boot]</tspan> <tspan fill="#e7b9cf">%s</tspan> <tspan fill="#8a506e">%s</tspan> <tspan fill="#f475b0" font-weight="700">%s</tspan>' % (lab, dots, res)
+        txt = '<tspan fill="#ed8796">[boot]</tspan> <tspan fill="#d5b2ba">%s</tspan> <tspan fill="#86515f">%s</tspan> <tspan fill="#dc3656" font-weight="700">%s</tspan>' % (lab, dots, res)
         n = len("[boot] %s %s %s" % (lab, dots, res))
         t0 = .35 + k * .95
         typing("cB%d" % k, 541, y - 10, 13, n, 6.6, t0, t0 + .8)
@@ -649,7 +649,7 @@ def terminal(animated):
         for i in range(n + 1):
             cur_t.append(t0 + i * st); cur_x.append(582 + i * CW_CMD)
         return ('<g opacity="0">' + A("opacity", [0, 1, 1, 0], [fin, fin + .1, fout, fout + .22])
-                + '<text x="582" y="300" font-size="15" fill="#ffe4f0" clip-path="url(#%s)">%s</text></g>' % (cid, text))
+                + '<text x="582" y="300" font-size="15" fill="#fce0db" clip-path="url(#%s)">%s</text></g>' % (cid, text))
 
     for i, (cmd, outs) in enumerate(CMDS):
         q = slot(i)
@@ -672,19 +672,19 @@ def terminal(animated):
     tsp, t = "", PH4 + 1.7
     for k, w in enumerate(["LEARN.", "BUILD.", "ENGINEER.", "INNOVATE."]):
         tk = t + k * .55
-        tsp += '<tspan fill="#8a506e">%s%s</tspan> ' % (w, A("fill", ["#8a506e", "#ffe1ed", "#f475b0"], [0, tk, tk + .35], calc="discrete"))
+        tsp += '<tspan fill="#86515f">%s%s</tspan> ' % (w, A("fill", ["#86515f", "#ffe7df", "#dc3656"], [0, tk, tk + .35], calc="discrete"))
     s.append('<g opacity="0">' + A("opacity", [0, 1, 1, 0], [PH4 + 1.6, PH4 + 1.75, RESET - .1, RESET + .3])
              + '<text x="541" y="352" font-size="13" font-weight="700" letter-spacing="2.6">%s</text></g>' % tsp)
-    s.append('<rect x="582" y="286" width="8" height="17" rx="1" fill="#f475b0" visibility="hidden">'
+    s.append('<rect x="582" y="286" width="8" height="17" rx="1" fill="#dc3656" visibility="hidden">'
              + A("x", cur_x, cur_t, calc="discrete") + A("visibility", vis_v, vis_t, calc="discrete") + blink() + '</rect>')
     s.append('<g clip-path="url(#track)"><rect x="582" y="324" width="0" height="4" rx="2" fill="url(#gold)">' + A("width", prog_v, prog_t) + '</rect></g>')
-    s.append('<path d="%s" stroke="#271323" stroke-width="2" opacity=".85"/>' % "".join("M%d 324V328" % (582 + 27 * k) for k in range(1, 16)))
+    s.append('<path d="%s" stroke="#271e2b" stroke-width="2" opacity=".85"/>' % "".join("M%d 324V328" % (582 + 27 * k) for k in range(1, 16)))
     hv = [582 + v for v in prog_v]
     s.append('<circle cy="326" r="6" fill="url(#spark)" cx="582" opacity="0">' + A("cx", hv, prog_t)
              + A("opacity", [1 if 0 < v < 433 else 0 for v in prog_v], prog_t, calc="discrete") + '</circle>')
-    s.append('<text x="1025" y="300" font-size="11" letter-spacing="2" fill="#f475b0" text-anchor="end" opacity="0">RUNNING'
+    s.append('<text x="1025" y="300" font-size="11" letter-spacing="2" fill="#dc3656" text-anchor="end" opacity="0">RUNNING'
              + A("opacity", run_v, run_t, calc="discrete") + '</text>')
-    s.append('<text x="1025" y="300" font-size="11" letter-spacing="2" fill="#ffe4f0" text-anchor="end" opacity="0">DONE'
+    s.append('<text x="1025" y="300" font-size="11" letter-spacing="2" fill="#fce0db" text-anchor="end" opacity="0">DONE'
              + A("opacity", done_v, done_t, calc="discrete") + '</text>')
     s.append('<g clip-path="url(#cpR)"><rect x="519" y="30" width="527" height="46" fill="url(#scan)">'
              + A("y", [30, 30, 400, 400], [0, 1.5, 6.5, 8], dur=8) + '</rect></g>')
@@ -694,29 +694,29 @@ def terminal(animated):
 def left_panel_static():
     return ('<text x="54" y="79" class="small accent">// IDENTITY</text>'
             '<text x="475" y="79" class="small" text-anchor="end">HR / 01</text>'
-            '<path d="M54 91H475" stroke="#503045"/>')
+            '<path d="M54 91H475" stroke="#4a303c"/>')
 
 
 def bridges(animated):
-    s = ['<path d="M507 60V386" stroke="#a64b76" stroke-opacity=".5"/>',
-         '<circle cx="507" cy="166" r="11" fill="url(#spark)" opacity=".8"/><circle cx="507" cy="166" r="2.5" fill="#ffb1d2"/>']
+    s = ['<path d="M507 60V386" stroke="#995062" stroke-opacity=".5"/>',
+         '<circle cx="507" cy="166" r="11" fill="url(#spark)" opacity=".8"/><circle cx="507" cy="166" r="2.5" fill="#f1a4aa"/>']
     for k, y in enumerate((130, 190, 250, 310, 366)):
-        s.append('<path d="M495 %d H519" stroke="#b94e83" stroke-opacity=".45"/>'
-                 '<circle cx="495" cy="%d" r="1.8" fill="#291526" stroke="#b94e83" stroke-opacity=".6"/>'
-                 '<circle cx="519" cy="%d" r="1.8" fill="#291526" stroke="#b94e83" stroke-opacity=".6"/>' % (y, y, y))
+        s.append('<path d="M495 %d H519" stroke="#965065" stroke-opacity=".45"/>'
+                 '<circle cx="495" cy="%d" r="1.8" fill="#201c2b" stroke="#965065" stroke-opacity=".6"/>'
+                 '<circle cx="519" cy="%d" r="1.8" fill="#201c2b" stroke="#965065" stroke-opacity=".6"/>' % (y, y, y))
         if animated:
             dur = 1.5 + (k % 3) * .35
-            s.append('<circle r="2" fill="#ffe1ed" opacity="0"><animateMotion path="M492 %d H522" dur="%ss" begin="%ss" repeatCount="indefinite"/>%s</circle>'
+            s.append('<circle r="2" fill="#ffe7df" opacity="0"><animateMotion path="M492 %d H522" dur="%ss" begin="%ss" repeatCount="indefinite"/>%s</circle>'
                      % (y, f(dur), f(-k * .6), A("opacity", [0, 1, 1, 0], [0, dur * .2, dur * .8, dur], dur=dur, begin=-k * .6)))
     if animated:
-        s.append('<circle r="3" fill="#ffe1ed" cx="507" opacity="0">' + A("cy", [66, 380, 380], [0, 4.2, 6.5], dur=6.5)
+        s.append('<circle r="3" fill="#ffe7df" cx="507" opacity="0">' + A("cy", [66, 380, 380], [0, 4.2, 6.5], dur=6.5)
                  + A("opacity", [0, 1, 1, 0], [0, .3, 3.9, 4.2], dur=6.5) + '</circle>')
-        s.append('<circle cx="507" cy="166" r="11" fill="none" stroke="#f475b0" opacity="0">' + A("r", [4, 18], dur=3) + A("opacity", [.7, 0], dur=3) + '</circle>')
+        s.append('<circle cx="507" cy="166" r="11" fill="none" stroke="#dc3656" opacity="0">' + A("r", [4, 18], dur=3) + A("opacity", [.7, 0], dur=3) + '</circle>')
     return "".join(s)
 
 
 def edu_icons(animated):
-    st = 'fill="none" stroke="#f6a7ca" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"'
+    st = 'fill="none" stroke="#e9a2a8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"'
     def an(x):
         return x if animated else ""
     cap = ('<g transform="translate(430 438)" %s>' % st
@@ -726,16 +726,16 @@ def edu_icons(animated):
            + '<path d="M0 0V6"/></g></g></g></g>')
     cal = ('<g transform="translate(622 438)" %s>' % st
            + '<rect x="-8" y="-7" width="16" height="15" rx="2"/><path d="M-8 -2H8M-4 -9V-5M4 -9V-5"/>'
-           + '<rect x="-4" y="1.5" width="3" height="3" fill="#f6a7ca" stroke="none">' + an(A("opacity", [1, .15, 1], dur=2.8)) + '</rect>'
-           + '<rect x="1.5" y="1.5" width="3" height="3" fill="#f6a7ca" stroke="none">' + an(A("opacity", [.15, 1, .15], dur=2.8)) + '</rect></g>')
+           + '<rect x="-4" y="1.5" width="3" height="3" fill="#e9a2a8" stroke="none">' + an(A("opacity", [1, .15, 1], dur=2.8)) + '</rect>'
+           + '<rect x="1.5" y="1.5" width="3" height="3" fill="#e9a2a8" stroke="none">' + an(A("opacity", [.15, 1, .15], dur=2.8)) + '</rect></g>')
     bars = []
     for j, (bx, h0, h1) in enumerate(((-7, 5, 11), (-1, 9, 5), (5, 6, 12))):
         if animated:
-            bars.append('<rect x="%d" y="%s" width="4" height="%s" fill="#f6a7ca" stroke="none">%s%s</rect>'
+            bars.append('<rect x="%d" y="%s" width="4" height="%s" fill="#e9a2a8" stroke="none">%s%s</rect>'
                         % (bx, f(7 - h0), h0, A("height", [h0, h1, h0], dur=3 + j * .5, begin=-j),
                            A("y", [7 - h0, 7 - h1, 7 - h0], dur=3 + j * .5, begin=-j)))
         else:
-            bars.append('<rect x="%d" y="%s" width="4" height="%s" fill="#f6a7ca" stroke="none"/>' % (bx, f(7 - h0), h0))
+            bars.append('<rect x="%d" y="%s" width="4" height="%s" fill="#e9a2a8" stroke="none"/>' % (bx, f(7 - h0), h0))
     cg = '<g transform="translate(797 438)">' + "".join(bars) + '</g>'
     pin = ('<g transform="translate(1022 438)" %s>' % st
            + ('<ellipse cy="9" rx="3" ry="1" opacity="0">' + A("rx", [2, 9], dur=1.8) + A("opacity", [.8, 0], dur=1.8) + '</ellipse>' if animated else '')
@@ -746,22 +746,22 @@ def edu_icons(animated):
 
 def education(animated):
     s = []
-    s.append('<path d="M452 423V484 M641 423V484 M817 423V484" stroke="#a44b76" stroke-opacity=".65"/>')
+    s.append('<path d="M452 423V484 M641 423V484 M817 423V484" stroke="#9a4c60" stroke-opacity=".65"/>')
     if animated:
         s.append('<g clip-path="url(#cpE)">')
         for (x0, w, ct) in ((34, 418, 1.18), (452, 189, 2.53), (641, 176, 3.34), (817, 229, 4.24)):
-            s.append('<rect x="%d" y="411" width="%d" height="85" fill="#f475b0" opacity="0">' % (x0, w)
+            s.append('<rect x="%d" y="411" width="%d" height="85" fill="#dc3656" opacity="0">' % (x0, w)
                      + A("opacity", [0, .13, 0], [ct - .7, ct, ct + .8], dur=8) + '</rect>')
         s.append('<rect x="-80" y="411" width="110" height="85" fill="url(#hband)">' + A("x", [-80, 1070, 1070], [0, 5, 8], dur=8) + '</rect>')
         s.append('</g>')
     s.append('<text x="54" y="436" class="small accent">EDUCATION / BMSIT&amp;M</text>')
-    s.append('<text x="54" y="466" font-size="16" font-weight="700" fill="#ffedf4">B.E. Computer Science &amp; Engineering</text>')
+    s.append('<text x="54" y="466" font-size="16" font-weight="700" fill="#fcedea">B.E. Computer Science &amp; Engineering</text>')
     s.append('<text x="472" y="436" class="small accent">BATCH</text>')
-    s.append('<text x="472" y="466" font-size="23" font-weight="700" fill="#ffedf4">2024 – 2028</text>')
+    s.append('<text x="472" y="466" font-size="23" font-weight="700" fill="#fcedea">2024 – 2028</text>')
     s.append('<text x="661" y="436" class="small accent">CGPA</text>')
-    s.append('<text x="661" y="466" font-size="23" font-weight="700" fill="#ffedf4">9.06</text>')
+    s.append('<text x="661" y="466" font-size="23" font-weight="700" fill="#fcedea">9.06</text>')
     s.append('<text x="837" y="436" class="small accent">LOCATION</text>')
-    s.append('<text x="837" y="466" font-size="17" font-weight="700" fill="#ffedf4">Bengaluru, India</text>')
+    s.append('<text x="837" y="466" font-size="17" font-weight="700" fill="#fcedea">Bengaluru, India</text>')
     s.append(edu_icons(animated))
     return "".join(s)
 
@@ -775,28 +775,28 @@ BTN = [  # x, w, label, title, arrow-x, icon-x
 
 
 def btn_icon(i, cx, animated):
-    st = 'fill="none" stroke="#f6a7ca" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"'
+    st = 'fill="none" stroke="#e9a2a8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"'
     an = (lambda x: x) if animated else (lambda x: "")
     g = '<g transform="translate(%d 615)" %s>' % (cx, st)
     if i == 0:      # rotating globe
         g += ('<circle r="8.5"/><path d="M-8.5 0H8.5"/><ellipse rx="4" ry="8.5">' + an(A("rx", [8, 1.5, 8], dur=4)) + '</ellipse>'
-              + '<circle cx="0" cy="-8.5" r="1.4" fill="#f6a7ca" stroke="none">' + an(A("opacity", [1, .2, 1], dur=2)) + '</circle>')
+              + '<circle cx="0" cy="-8.5" r="1.4" fill="#e9a2a8" stroke="none">' + an(A("opacity", [1, .2, 1], dur=2)) + '</circle>')
     elif i == 1:    # linkedin "in" in a rounded square, travelling light on the frame
         g += ('<rect x="-8.5" y="-8.5" width="17" height="17" rx="3.2"/>'
-              + an('<rect x="-8.5" y="-8.5" width="17" height="17" rx="3.2" pathLength="1000" stroke="#ffe1ed" stroke-width="2" stroke-dasharray="120 880">'
+              + an('<rect x="-8.5" y="-8.5" width="17" height="17" rx="3.2" pathLength="1000" stroke="#ffe7df" stroke-width="2" stroke-dasharray="120 880">'
                    + simple("stroke-dashoffset", 0, -1000, 3.2) + '</rect>')
-              + '<circle cx="-4" cy="-3.6" r="1.1" fill="#f6a7ca" stroke="none"/><path d="M-4 -0.8V5.2M-0.8 5.2V-0.8M-0.8 2Q-0.8 -0.8 2.2 -0.8Q4.8 -0.8 4.8 2V5.2"/>')
+              + '<circle cx="-4" cy="-3.6" r="1.1" fill="#e9a2a8" stroke="none"/><path d="M-4 -0.8V5.2M-0.8 5.2V-0.8M-0.8 2Q-0.8 -0.8 2.2 -0.8Q4.8 -0.8 4.8 2V5.2"/>')
     elif i == 2:    # envelope with breathing flap + notification pulse
         flap = "M-8.5 -5L0 1.5 8.5 -5"
         g += ('<rect x="-8.5" y="-6.5" width="17" height="13" rx="2.2"/>'
               + ('<path d="%s">%s</path>' % (flap, A("d", [flap, "M-8.5 -5L0 -1 8.5 -5", flap], dur=2.6)) if animated else '<path d="%s"/>' % flap)
-              + an('<circle cx="8" cy="-6" r="2.2" fill="#f475b0" stroke="none">' + A("r", [1.6, 3.2, 1.6], dur=1.8) + '</circle>'))
+              + an('<circle cx="8" cy="-6" r="2.2" fill="#dc3656" stroke="none">' + A("r", [1.6, 3.2, 1.6], dur=1.8) + '</circle>'))
     else:           # commit graph with a flowing branch
         g += ('<circle cx="-5" cy="-6.5" r="2.2"/><circle cx="-5" cy="6.5" r="2.2"/><circle cx="5.5" cy="-3.5" r="2.2"/>'
               '<path d="M-5 -4.3V4.3"/>'
-              + ('<path d="M-5 1C-5 -3.2 5.5 -0.8 5.5 -1.3" stroke="#ffe1ed" stroke-dasharray="3 3">' + simple("stroke-dashoffset", 0, -12, 1.2) + '</path>'
+              + ('<path d="M-5 1C-5 -3.2 5.5 -0.8 5.5 -1.3" stroke="#ffe7df" stroke-dasharray="3 3">' + simple("stroke-dashoffset", 0, -12, 1.2) + '</path>'
                  if animated else '<path d="M-5 1C-5 -3.2 5.5 -0.8 5.5 -1.3"/>')
-              + an('<circle cx="5.5" cy="-3.5" r="2.2" fill="#f6a7ca" stroke="none">' + A("opacity", [1, .2, 1], dur=1.6) + '</circle>'))
+              + an('<circle cx="5.5" cy="-3.5" r="2.2" fill="#e9a2a8" stroke="none">' + A("opacity", [1, .2, 1], dur=1.6) + '</circle>'))
     return g + '</g>'
 
 
@@ -807,28 +807,28 @@ def buttons(animated):
         ev_f = [(t + i * .45, .07) for t in idle] + [(PH4 + .4 + i * .9, .2)]
         ev_e = [(t + i * .45, .4) for t in idle] + [(PH4 + .4 + i * .9, .9)]
         starts = [e for e, _ in ev_e]
-        s.append('<rect x="%d" y="576" width="%d" height="76" rx="9" fill="#401c34" stroke="#af517d"/>' % (x, w))
+        s.append('<rect x="%d" y="576" width="%d" height="76" rx="9" fill="#392431" stroke="#a64e63"/>' % (x, w))
         if animated:
             tf, vf = bumps(ev_f, .25, .9)
             te, ve = bumps(ev_e, .25, .9, .1)
-            s.append('<rect x="%d" y="576" width="%d" height="76" rx="9" fill="#f475b0" opacity="0">%s</rect>' % (x, w, A("opacity", vf, tf)))
-            s.append('<rect x="%d" y="576" width="%d" height="76" rx="9" fill="none" stroke="#f475b0" stroke-width="1.2" opacity=".1">%s</rect>' % (x, w, A("opacity", ve, te)))
+            s.append('<rect x="%d" y="576" width="%d" height="76" rx="9" fill="#dc3656" opacity="0">%s</rect>' % (x, w, A("opacity", vf, tf)))
+            s.append('<rect x="%d" y="576" width="%d" height="76" rx="9" fill="none" stroke="#dc3656" stroke-width="1.2" opacity=".1">%s</rect>' % (x, w, A("opacity", ve, te)))
             DEFS.append('<clipPath id="cb%d"><rect x="%d" y="576" width="%d" height="76" rx="9"/></clipPath>' % (i, x, w))
             tt, tv = passes(starts, x - 70, x + w + 20, .9)
             s.append('<g clip-path="url(#cb%d)"><g opacity=".55">%s<path d="M0 576h30l-14 76h-30z" fill="url(#beam)"/></g></g>'
                      % (i, A("transform", ["%d 0" % v for v in tv], tt, tag="animateTransform", typ="translate")))
             s.append(comet(5, i * 1.25, True, shape=("rect", 'x="%d" y="576" width="%d" height="76" rx="9"' % (x, w)),
                            levels=((150, 1.1, .16), (80, 1.7, .4), (34, 2.4, .95))))
-        s.append('<text x="%d" y="599" font-size="12" fill="#e7b9cf" letter-spacing="1">%s</text>' % (x + 14, lab))
-        s.append('<text x="%d" y="630" font-size="23" font-weight="700" fill="#ffedf4">%s</text>' % (x + 14, title))
+        s.append('<text x="%d" y="599" font-size="12" fill="#d5b2ba" letter-spacing="1">%s</text>' % (x + 14, lab))
+        s.append('<text x="%d" y="630" font-size="23" font-weight="700" fill="#fcedea">%s</text>' % (x + 14, title))
         s.append(btn_icon(i, ix, animated))
-        arrow = '<path d="M-8 -7H7V8M7 -7L-8 8" stroke="#f6a7ca" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+        arrow = '<path d="M-8 -7H7V8M7 -7L-8 8" stroke="#e9a2a8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
         if animated:
             at, av = [0.0], ["0 0"]
             for e in starts:
                 at += [e, e + .35, e + .9]
                 av += ["0 0", "3.5 -3.5", "0 0"]
-            gl = '<path d="M-8 -7H7V8M7 -7L-8 8" stroke="#f475b0" stroke-width="6" stroke-opacity="0" fill="none" stroke-linecap="round" stroke-linejoin="round">%s</path>' % \
+            gl = '<path d="M-8 -7H7V8M7 -7L-8 8" stroke="#dc3656" stroke-width="6" stroke-opacity="0" fill="none" stroke-linecap="round" stroke-linejoin="round">%s</path>' % \
                  A("stroke-opacity", ve_arrow(starts)[1], ve_arrow(starts)[0])
             arrow = '<g>' + A("transform", av, at, tag="animateTransform", typ="translate") + gl + arrow + '</g>'
         s.append('<g transform="translate(%d 615)">%s</g>' % (ax, arrow))
@@ -844,7 +844,7 @@ def ve_arrow(starts):
 
 
 def footer(animated):
-    s = ['<path d="M34 514H1046" stroke="#763550"/>',
+    s = ['<path d="M34 514H1046" stroke="#713b4e"/>',
          '<text x="34" y="532" class="small">LEARN / BUILD / SHIP / IMPROVE</text>',
          '<text x="1046" y="532" class="small" text-anchor="end">BMSIT&amp;M / BENGALURU, INDIA</text>']
     if animated:
@@ -854,8 +854,8 @@ def footer(animated):
 
 
 def global_overlays():
-    DEFS.append('<radialGradient id="wave"><stop offset=".74" stop-color="#f475b0" stop-opacity="0"/>'
-                '<stop offset=".92" stop-color="#ffc5de" stop-opacity=".5"/><stop offset="1" stop-color="#f475b0" stop-opacity="0"/></radialGradient>')
+    DEFS.append('<radialGradient id="wave"><stop offset=".74" stop-color="#dc3656" stop-opacity="0"/>'
+                '<stop offset=".92" stop-color="#f1c1c0" stop-opacity=".5"/><stop offset="1" stop-color="#dc3656" stop-opacity="0"/></radialGradient>')
     s = ['<g class="motion" clip-path="url(#cpO)">']
     s.append('<rect width="1080" height="674" fill="url(#halo)" opacity="0">' + A("opacity", [.15, .8, .15], dur=8) + '</rect>')
     for starts in ([.3, PH4 + .3], [PH4 + 1.5], [PH4 + 2.7]):
@@ -870,7 +870,7 @@ def global_overlays():
     s.append('<rect x="-340" y="-60" width="90" height="800" fill="url(#sweep)" opacity=".7" transform="skewX(-20)">'
              + A("x", passes([9.1, 21.3, PH4 + .4], -340, 1420, 3.4)[1], passes([9.1, 21.3, PH4 + .4], -340, 1420, 3.4)[0]) + '</rect>')
     s.append(comet(11, 0, True, shape=("rect", 'x="1" y="1" width="1078" height="672" rx="22"'), levels=((190, 1.4, .16), (95, 2.0, .42), (38, 2.8, 1))))
-    s.append(comet(17, 8, True, shape=("rect", 'x="1" y="1" width="1078" height="672" rx="22"'), levels=((120, 1.2, .12), (50, 1.8, .5)), color="#ffc5de"))
+    s.append(comet(17, 8, True, shape=("rect", 'x="1" y="1" width="1078" height="672" rx="22"'), levels=((120, 1.2, .12), (50, 1.8, .5)), color="#f1c1c0"))
     s.append(dust(9, 14, 1.2, 2.0, 16, 26, 55, .65))
     s.append('</g>')
     return "".join(s)
@@ -879,7 +879,7 @@ def global_overlays():
 def border_glow(x, y, w, h, rx, delay):
     t = [0, .5 + delay, 1.8 + delay, 3.8, 9, 16, 23, PH4, PH4 + 1.5, RESET, LOOP]
     v = [.1, .1, .85, .2, .34, .12, .32, .2, .75, .25, .1]
-    return '<rect x="%d" y="%d" width="%d" height="%d" rx="%d" fill="none" stroke="#f475b0" opacity=".1">%s</rect>' % (x, y, w, h, rx, A("opacity", v, t))
+    return '<rect x="%d" y="%d" width="%d" height="%d" rx="%d" fill="none" stroke="#dc3656" opacity=".1">%s</rect>' % (x, y, w, h, rx, A("opacity", v, t))
 
 
 TITLE = "Harshit Raj — AI command center profile"
@@ -897,7 +897,7 @@ def body():
            '<g clip-path="url(#cpO)">',
            '<rect width="1080" height="674" fill="url(#grid)"/>',
            '<circle cx="270" cy="200" r="230" fill="url(#halo)"/>',
-           '<path d="M0 166H1080" stroke="#b94e83" stroke-opacity=".12"/>',
+           '<path d="M0 166H1080" stroke="#965065" stroke-opacity=".12"/>',
            cu_base,
            '<g class="motion">',
            '<circle r="300" fill="url(#halo)" opacity=".55"><animateMotion dur="42s" repeatCount="indefinite" path="M180 140C420 360 700 40 920 300S420 520 180 140Z"/></circle>',
@@ -905,11 +905,11 @@ def body():
            '<rect width="1080" height="674" fill="url(#nodesA)"/><rect width="1080" height="674" fill="url(#nodesB)"/>',
            pu,
            dust(5, 18, .6, 1.1, 38, 70, 70, .38),
-           '<rect x="0" y="0" width="1080" height="1" fill="#f475b0" opacity=".16">' + simple("y", 0, 674, 12) + '</rect>',
+           '<rect x="0" y="0" width="1080" height="1" fill="#dc3656" opacity=".16">' + simple("y", 0, 674, 12) + '</rect>',
            '</g></g>']
-    pan = ['<rect x="34" y="49" width="461" height="350" rx="15" fill="url(#panel)" stroke="#8c4265"/>',
-           '<rect x="519" y="49" width="527" height="350" rx="15" fill="url(#panel)" stroke="#8c4265"/>',
-           '<rect x="34" y="411" width="1012" height="85" rx="12" fill="#451c36" stroke="#9b456e"/>',
+    pan = ['<rect x="34" y="49" width="461" height="350" rx="15" fill="url(#panel)" stroke="#854357"/>',
+           '<rect x="519" y="49" width="527" height="350" rx="15" fill="url(#panel)" stroke="#854357"/>',
+           '<rect x="34" y="411" width="1012" height="85" rx="12" fill="#402532" stroke="#974255"/>',
            cu_inner,
            '<g class="motion">', pi,
            '<g clip-path="url(#cpP)">',
@@ -923,8 +923,8 @@ def body():
            comet(10, 7, True, shape=("rect", 'x="34" y="411" width="1012" height="85" rx="12"'), levels=((260, 1.1, .14), (130, 1.7, .35), (55, 2.3, .9))),
            border_glow(34, 49, 461, 350, 15, 0), border_glow(519, 49, 527, 350, 15, .3), border_glow(34, 411, 1012, 85, 12, .6),
            '</g>',
-           '<rect class="still" x="34" y="49" width="461" height="350" rx="15" fill="none" stroke="#f475b0" opacity=".15"/>',
-           '<rect class="still" x="519" y="49" width="527" height="350" rx="15" fill="none" stroke="#f475b0" opacity=".15"/>']
+           '<rect class="still" x="34" y="49" width="461" height="350" rx="15" fill="none" stroke="#dc3656" opacity=".15"/>',
+           '<rect class="still" x="519" y="49" width="527" height="350" rx="15" fill="none" stroke="#dc3656" opacity=".15"/>']
     content = ['<g class="mono">',
                '<text x="34" y="32" class="small">01 / PERSONAL PROFILE</text>',
                '<text x="1046" y="32" class="small" text-anchor="end">HARSHITRAJ123 / GITHUB</text>',
@@ -933,7 +933,7 @@ def body():
                both(name_block),
                both(bridges),
                '<g class="motion">' + terminal_dots() + '</g>',
-               '<circle class="still" cx="541" cy="74" r="4" fill="#f475b0"/><circle class="still" cx="555" cy="74" r="4" fill="#67334f"/><circle class="still" cx="569" cy="74" r="4" fill="#402439"/>',
+               '<circle class="still" cx="541" cy="74" r="4" fill="#dc3656"/><circle class="still" cx="555" cy="74" r="4" fill="#613340"/><circle class="still" cx="569" cy="74" r="4" fill="#382834"/>',
                both(terminal), both(education), both(footer), both(buttons),
                '</g>']
     return "".join(bgs + pan + content) + global_overlays()
