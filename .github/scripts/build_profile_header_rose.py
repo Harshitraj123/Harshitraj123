@@ -151,10 +151,10 @@ CSS = (
 
 def base_defs():
     d = []
-    d.append('<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#382707"/>'
-             '<stop offset=".5" stop-color="#191305"/><stop offset="1" stop-color="#4a3209"/></linearGradient>')
-    d.append('<linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2d230f"/>'
-             '<stop offset="1" stop-color="#151109"/></linearGradient>')
+    d.append('<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#543709"/>'
+             '<stop offset=".5" stop-color="#2c2009"/><stop offset="1" stop-color="#62450c"/></linearGradient>')
+    d.append('<linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3a2a0c"/>'
+             '<stop offset="1" stop-color="#241a0a"/></linearGradient>')
     d.append('<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1b4"/>'
              '<stop offset=".4" stop-color="#ffc107"/><stop offset="1" stop-color="#ae7716"/></linearGradient>')
     d.append('<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff8d6"/>'
@@ -244,7 +244,7 @@ def circuit_layers():
         pads = ""
         for i, (x, y) in enumerate(pts):
             if i in (0, len(pts) - 1) or i % 2 == 0:
-                pads += '<circle cx="%d" cy="%d" r="2.2" fill="#191305" stroke="#d4af37" stroke-opacity="%s"/>' % (x, y, ".42" if not inner else ".3")
+                pads += '<circle cx="%d" cy="%d" r="2.2" fill="#2c2009" stroke="#d4af37" stroke-opacity="%s"/>' % (x, y, ".42" if not inner else ".3")
         ln = path_len(pts)
         Lpx = 70.0
         dur = (ln + Lpx) / 95.0
@@ -311,7 +311,7 @@ def mesh():
     d = "".join("M%d %dL%d %d" % l for l in links + chain_d)
     out = ['<path d="%s" fill="none" stroke="#d4af37" stroke-opacity=".3" stroke-width=".9"/>' % d]
     for k, (x, y) in enumerate(NODES):
-        out.append('<circle cx="%d" cy="%d" r="2.6" fill="#191305" stroke="#ffc107" stroke-opacity=".85">%s</circle>'
+        out.append('<circle cx="%d" cy="%d" r="2.6" fill="#2c2009" stroke="#ffc107" stroke-opacity=".85">%s</circle>'
                    % (x, y, A("opacity", [.5, 1, .5], dur=2.2 + (k % 4) * .5, begin=-k * .37)))
     allp = links + chain_d
     for k, (x1, y1, x2, y2) in enumerate(allp):
@@ -575,8 +575,8 @@ def widgets(animated):
                  % (x1, y1, x2, y2, f(dur), f(-k * .45), A("opacity", [0, 1, 1, 0], [0, dur * .2, dur * .8, dur], dur=dur, begin=-k * .45)))
     for (x, ys) in L:
         for j, y in enumerate(ys):
-            s.append('<circle cx="%d" cy="%d" r="2" fill="#191305" stroke="#ffc107" stroke-opacity=".9">%s</circle>'
-                     % (x, y, an(A("fill", ["#191305", "#ffc107", "#191305"], dur=2 + (j % 3) * .6, begin=-j * .5 - x * .003))))
+            s.append('<circle cx="%d" cy="%d" r="2" fill="#2c2009" stroke="#ffc107" stroke-opacity=".9">%s</circle>'
+                     % (x, y, an(A("fill", ["#2c2009", "#ffc107", "#2c2009"], dur=2 + (j % 3) * .6, begin=-j * .5 - x * .003))))
     return "".join(s)
 
 
@@ -702,8 +702,8 @@ def bridges(animated):
          '<circle cx="507" cy="166" r="11" fill="url(#spark)" opacity=".8"/><circle cx="507" cy="166" r="2.5" fill="#ffcf50"/>']
     for k, y in enumerate((130, 190, 250, 310, 366)):
         s.append('<path d="M495 %d H519" stroke="#d4af37" stroke-opacity=".45"/>'
-                 '<circle cx="495" cy="%d" r="1.8" fill="#191305" stroke="#d4af37" stroke-opacity=".6"/>'
-                 '<circle cx="519" cy="%d" r="1.8" fill="#191305" stroke="#d4af37" stroke-opacity=".6"/>' % (y, y, y))
+                 '<circle cx="495" cy="%d" r="1.8" fill="#2c2009" stroke="#d4af37" stroke-opacity=".6"/>'
+                 '<circle cx="519" cy="%d" r="1.8" fill="#2c2009" stroke="#d4af37" stroke-opacity=".6"/>' % (y, y, y))
         if animated:
             dur = 1.5 + (k % 3) * .35
             s.append('<circle r="2" fill="#fff3c4" opacity="0"><animateMotion path="M492 %d H522" dur="%ss" begin="%ss" repeatCount="indefinite"/>%s</circle>'
@@ -907,9 +907,9 @@ def body():
            dust(5, 18, .6, 1.1, 38, 70, 70, .38),
            '<rect x="0" y="0" width="1080" height="1" fill="#ffc107" opacity=".16">' + simple("y", 0, 674, 12) + '</rect>',
            '</g></g>']
-    pan = ['<rect x="34" y="49" width="461" height="350" rx="15" fill="url(#panel)" stroke="#806026"/>',
-           '<rect x="519" y="49" width="527" height="350" rx="15" fill="url(#panel)" stroke="#806026"/>',
-           '<rect x="34" y="411" width="1012" height="85" rx="12" fill="#3a290e" stroke="#936d27"/>',
+    pan = ['<rect x="34" y="49" width="461" height="350" rx="15" fill="url(#panel)" stroke="#b18a38"/>',
+           '<rect x="519" y="49" width="527" height="350" rx="15" fill="url(#panel)" stroke="#b18a38"/>',
+           '<rect x="34" y="411" width="1012" height="85" rx="12" fill="#4b350c" stroke="#c69a3a"/>',
            cu_inner,
            '<g class="motion">', pi,
            '<g clip-path="url(#cpP)">',
