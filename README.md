@@ -70,13 +70,13 @@
 ---
 
 <p align="center">
-  <img src="./assets/gold-featured-projects-spotlight.svg" width="100%" alt="Four featured projects in one continuous gold panel"/>
+  <img src="./assets/wine-featured-projects.svg" width="100%" alt="Four featured projects in one continuous gold panel"/>
 </p>
 <p align="center">
-  <a href="https://github.com/Harshitraj123/End-to-End-Network-Security-MLOps-Pipeline"><img src="./assets/gold-repo-network-security.svg" width="24%" alt="View Network Security MLOps repository"/></a>
-  <a href="https://github.com/Harshitraj123/multimodal-rag-knowledge-assistant"><img src="./assets/gold-repo-multimodal-rag.svg" width="24%" alt="View Multimodal RAG repository"/></a>
-  <a href="https://github.com/Harshitraj123/ai-interview-preparation-platform"><img src="./assets/gold-repo-preppilot.svg" width="24%" alt="View PrepPilot repository"/></a>
-  <a href="https://github.com/Harshitraj123/elderly-care-assistant"><img src="./assets/gold-repo-elderly-care.svg" width="24%" alt="View Elderly Care repository"/></a>
+  <a href="https://github.com/Harshitraj123/End-to-End-Network-Security-MLOps-Pipeline"><img src="./assets/wine-repo-network-security.svg" width="24%" alt="View Network Security MLOps repository"/></a>
+  <a href="https://github.com/Harshitraj123/multimodal-rag-knowledge-assistant"><img src="./assets/wine-repo-multimodal-rag.svg" width="24%" alt="View Multimodal RAG repository"/></a>
+  <a href="https://github.com/Harshitraj123/ai-interview-preparation-platform"><img src="./assets/wine-repo-preppilot.svg" width="24%" alt="View PrepPilot repository"/></a>
+  <a href="https://github.com/Harshitraj123/elderly-care-assistant"><img src="./assets/wine-repo-elderly-care.svg" width="24%" alt="View Elderly Care repository"/></a>
 </p>
 
 <details>
@@ -185,11 +185,11 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 ---
 
 <p align="center">
-  <img src="./assets/rose-current-focus.svg" width="100%" alt="Current Focus — Learning: GenAI, LLM engineering, RAG, agentic AI, MCP, LangGraph and FastAPI. Building: AI applications, full-stack AI products, ML projects and multi-agent workflows. Exploring: retrieval systems, agent architecture and scalable backends. Open to AI/ML, data science, GenAI and full-stack internships."/>
+  <img src="./assets/wine-current-focus.svg" width="100%" alt="Current Focus — Learning: GenAI, LLM engineering, RAG, agentic AI, MCP, LangGraph and FastAPI. Building: AI applications, full-stack AI products, ML projects and multi-agent workflows. Exploring: retrieval systems, agent architecture and scalable backends. Open to AI/ML, data science, GenAI and full-stack internships."/>
 </p>
 
 ---
 
 <p align="center">
-  <img src="./assets/rose-connect-unified.svg" width="100%" alt="Let's Connect — Build with purpose. Engineer with depth. Ship what matters. Email, LinkedIn, GitHub and Portfolio."/>
+  <img src="./assets/wine-connect-unified.svg" width="100%" alt="Let's Connect — Build with purpose. Engineer with depth. Ship what matters. Email, LinkedIn, GitHub and Portfolio."/>
 </p>
