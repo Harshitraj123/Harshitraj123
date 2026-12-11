@@ -155,7 +155,7 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 ---
 
 <p align="center">
-  <img src="./assets/title-3d-activity-matrix.svg" width="100%" alt="3D Activity Matrix — GitHub Analytics"/>
+  <img src="./assets/title-3d-activity-matrix-dark-blue.svg" width="100%" alt="3D Activity Matrix — GitHub Analytics"/>
 </p>
 
 <p align="center">
@@ -165,7 +165,7 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 ---
 
 <p align="center">
-  <img src="./assets/title-robot-mission.svg" width="100%" alt="Robot Hunt Protocol — Autonomous Arcade"/>
+  <img src="./assets/title-robot-mission-dark-purple.svg" width="100%" alt="Robot Hunt Protocol — Autonomous Arcade"/>
 </p>
 
 <p align="center">
