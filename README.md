@@ -149,7 +149,7 @@ A security-focused **multi-agent concierge system** built with Google Agent Deve
 ---
 
 <p align="center">
-  <img src="./assets/experience-midnight-indigo.svg" width="100%" alt="Data Science Intern at Thiranex, 30 August to 29 September 2026: data preprocessing, EDA, feature engineering and model evaluation. AI &amp; ML Intern at EWB Courses: one-month internship and assigned real-world project completed; certificate issued 31 October 2026."/>
+  <img src="./assets/gold-experience.svg" width="100%" alt="Data Science Intern at Thiranex, 30 August to 29 September 2026: data preprocessing, EDA, feature engineering and model evaluation. AI &amp; ML Intern at EWB Courses: one-month internship and assigned real-world project completed; certificate issued 31 October 2026."/>
 </p>
 
 ---
