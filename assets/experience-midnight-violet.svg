@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="365" viewBox="0 0 1080 365" role="img" aria-labelledby="title desc">
+<title id="title">Internship Experience</title>
+<desc id="desc">Data Science Intern at Thiranex, August 30 to September 29, 2026. Python data preprocessing, exploratory data analysis, feature engineering and model evaluation. AI and ML Intern at EWB Courses, one month, completion certificate issued October 31, 2026. Completed the assigned real-world project.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#201b3e"/><stop offset=".5" stop-color="#0b0918"/><stop offset="1" stop-color="#222344"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#a99be8" stroke-opacity=".055"/></pattern><style>@media(prefers-reduced-motion:reduce){.motion{display:none}}</style></defs>
+<rect x="1" y="1" width="1078" height="363" rx="20" fill="url(#bg)" stroke="#56518c" stroke-width="1.5"/><rect x="2" y="2" width="1076" height="361" rx="19" fill="url(#grid)"/>
+<g font-family="Arial,sans-serif">
+<rect x="32" y="20" width="51" height="51" rx="11" fill="#302850" stroke="#56518c"/>
+<g stroke="#c5b9f6" stroke-width="2.2" fill="none" stroke-linejoin="round"><rect x="43" y="36" width="29" height="23" rx="4"/><path d="M51 36V31H64V36M43 45H72M55 45V50H60V45"/></g>
+<text x="99" y="45" font-size="31" font-weight="800" fill="#dfecf9">EXPERIENCE</text><text x="101" y="65" font-size="13" letter-spacing="2" font-weight="600" fill="#b2b5d8">INTERNSHIPS / APPLIED LEARNING</text><text x="1043" y="46" text-anchor="end" font-size="12" font-weight="700" fill="#c8c2ee">02 / INTERNSHIPS</text>
+<g><rect x="24" y="87" width="1032" height="123" rx="14" fill="#0b0918" stroke="#40385e"/>
+<rect class="motion" x="24" y="87" width="1032" height="123" rx="14" stroke="#a99be8" fill="none" opacity=".1"><animate attributeName="opacity" values=".1;.7;.1" dur="5s" repeatCount="indefinite"/></rect>
+<rect x="42" y="105" width="53" height="53" rx="10" fill="#201b3e" stroke="#56518c"/><text x="68.5" y="140" text-anchor="middle" font-size="24" font-weight="800" fill="#c5b9f6">T</text>
+<text x="112" y="115" font-size="12" letter-spacing="1.2" font-weight="700" fill="#c8c2ee">01 / THIRANEX</text>
+<text x="112" y="143" font-size="25" font-weight="800" fill="#dfecf9">Data Science Intern</text>
+<text x="1034" y="116" text-anchor="end" font-size="15" font-weight="600" fill="#b2b5d8">30 AUG – 29 SEP 2026</text>
+<text x="112" y="170" font-size="17" fill="#dfecf9">Applied Python-based data preprocessing, exploratory analysis, feature engineering and model evaluation.</text>
+<text x="112" y="194" font-size="13" font-weight="700" fill="#c5b9f6">PYTHON · PANDAS · NUMPY · EDA · MACHINE LEARNING</text></g>
+<g><rect x="24" y="222" width="1032" height="123" rx="14" fill="#0b0918" stroke="#40385e"/>
+<rect class="motion" x="24" y="222" width="1032" height="123" rx="14" stroke="#a99be8" fill="none" opacity=".1"><animate attributeName="opacity" values=".1;.7;.1" dur="5s" begin="1s" repeatCount="indefinite"/></rect>
+<rect x="42" y="240" width="53" height="53" rx="10" fill="#201b3e" stroke="#56518c"/><text x="68.5" y="274" text-anchor="middle" font-size="16" font-weight="800" fill="#c5b9f6">EWB</text>
+<text x="112" y="250" font-size="12" letter-spacing="1.2" font-weight="700" fill="#c8c2ee">02 / EWB COURSES</text>
+<text x="112" y="278" font-size="25" font-weight="800" fill="#dfecf9">AI &amp; ML Intern</text>
+<text x="1034" y="251" text-anchor="end" font-size="15" font-weight="600" fill="#b2b5d8">1 MONTH · CERTIFIED 31 OCT 2026</text>
+<text x="112" y="305" font-size="17" fill="#dfecf9">Completed a one-month AI &amp; ML internship and the assigned real-world project.</text>
+<text x="112" y="329" font-size="13" font-weight="700" fill="#c5b9f6">ARTIFICIAL INTELLIGENCE · MACHINE LEARNING · PROJECT WORK</text></g></g></svg>
