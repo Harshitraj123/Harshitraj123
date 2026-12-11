@@ -1,0 +1,50 @@
+name: Build animated profile sections
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/scripts/build_profile_sections.py'
+      - '.github/workflows/profile-sections.yml'
+permissions:
+  contents: write
+concurrency:
+  group: profile-sections
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Generate and validate SVGs
+        run: |
+          mkdir -p dist
+          cd dist
+          python3 ../.github/scripts/build_profile_sections.py
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          names = ['current-focus-animated', 'current-focus-mobile', 'lets-connect-animated', 'connect-header', 'connect-email', 'connect-linkedin', 'connect-github', 'connect-portfolio']
+          for name in names:
+              root = ET.parse(name + '.svg').getroot()
+              assert root.tag.endswith('}svg')
+              assert not any(e.tag.rsplit('}',1)[-1] in ('script','foreignObject','iframe') for e in root.iter())
+              assert len(Path(name + '.svg').read_bytes()) < 100000
+          text = Path('README-snippet.md').read_text()
+          assert 'YOUR_' not in text
+          print('Validated all eight SVGs and contact link configuration')
+          PY
+      - name: Publish assets
+        run: |
+          mkdir -p assets
+          cp dist/current-focus-*.svg dist/lets-connect-animated.svg dist/connect-*.svg assets/
+          git add assets/current-focus-animated.svg assets/current-focus-mobile.svg assets/lets-connect-animated.svg assets/connect-header.svg assets/connect-email.svg assets/connect-linkedin.svg assets/connect-github.svg assets/connect-portfolio.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --cached --quiet && exit 0
+          git commit -m "Build animated Current Focus and Let's Connect"
+          git pull --rebase origin main
+          git push origin HEAD:main
