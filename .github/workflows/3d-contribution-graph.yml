@@ -1,0 +1,52 @@
+name: Sync profile contribution visuals
+on:
+  schedule:
+    - cron: "17 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/3d-contribution-graph.yml'
+      - '.github/scripts/contribution_data.py'
+      - '.github/scripts/sync_contribution_visuals.py'
+      - '.github/scripts/build_3d_contribution_graph.py'
+      - '.github/scripts/build_contribution_hunter.py'
+      - '.github/scripts/build_cyber_serpent.py'
+permissions:
+  contents: write
+concurrency:
+  group: profile-visuals
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch one shared snapshot
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p dist
+          python .github/scripts/contribution_data.py --user Harshitraj123 --out dist/contribution-snapshot.json
+      - name: Generate and validate all three
+        run: |
+          python .github/scripts/sync_contribution_visuals.py --data dist/contribution-snapshot.json --out-dir dist
+          python .github/scripts/build_3d_contribution_graph.py --data dist/contribution-snapshot.json --check dist/3d-contribution-graph.svg dist/contribution-hunter.svg dist/cyber-serpent.svg
+      - name: Publish together
+        run: |
+          mkdir -p assets
+          cp dist/3d-contribution-graph.svg dist/contribution-hunter.svg dist/cyber-serpent.svg dist/contribution-snapshot.json assets/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/3d-contribution-graph.svg assets/contribution-hunter.svg assets/cyber-serpent.svg assets/contribution-snapshot.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "chore: refresh all contribution visuals from one snapshot"
+          git pull --rebase origin main
+          git push origin HEAD:main
