@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://github.com/Harshitraj123/Portfolio-"><img src="./assets/obsidian-rose-header-portfolio.svg" width="25%" alt="Open Portfolio — Harshit Raj profile"/></a><a href="https://www.linkedin.com/in/harshitraj010204"><img src="./assets/obsidian-rose-header-linkedin.svg" width="25%" alt="Open LinkedIn — Harshit Raj profile"/></a><a href="mailto:harshitraj13579@gmail.com"><img src="./assets/obsidian-rose-header-email.svg" width="25%" alt="Open Email — Harshit Raj profile"/></a><a href="https://github.com/Harshitraj123"><img src="./assets/obsidian-rose-header-github.svg" width="25%" alt="Open GitHub — Harshit Raj profile"/></a>
+<a href="https://github.com/Harshitraj123/Portfolio-"><img src="./assets/midnight-cyan-header-portfolio.svg" width="25%" alt="Open Portfolio — Harshit Raj profile"/></a><a href="https://www.linkedin.com/in/harshitraj010204"><img src="./assets/midnight-cyan-header-linkedin.svg" width="25%" alt="Open LinkedIn — Harshit Raj profile"/></a><a href="mailto:harshitraj13579@gmail.com"><img src="./assets/midnight-cyan-header-email.svg" width="25%" alt="Open Email — Harshit Raj profile"/></a><a href="https://github.com/Harshitraj123"><img src="./assets/midnight-cyan-header-github.svg" width="25%" alt="Open GitHub — Harshit Raj profile"/></a>
 </p>
 
 ---
