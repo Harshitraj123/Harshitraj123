@@ -5,7 +5,7 @@
 ---
 
 <p align="center">
-  <img src="./assets/about-me-neural.svg" width="100%" alt="About Me — Harshit Raj. Third-year Computer Science &amp; Engineering student at BMS Institute of Technology &amp; Management, building at the intersection of Data Science, AI Engineering and Full-Stack Development. What I work on: Data Science &amp; Machine Learning; Generative AI &amp; Agentic AI; LLM Engineering &amp; RAG Systems; Multi-Agent Workflows &amp; MCP; Full-Stack Development; MLOps &amp; AI Infrastructure; Data Structures &amp; Algorithms. Mission: Building intelligent, reliable and maintainable AI systems that go beyond prototypes. Open to Data Science, AI/ML, GenAI, AI Engineering and Full-Stack AI internships."/>
+  <img src="./assets/about-me-neural-orbit.svg" width="100%" alt="About Me — Harshit Raj. Third-year Computer Science &amp; Engineering student at BMS Institute of Technology &amp; Management, building at the intersection of Data Science, AI Engineering and Full-Stack Development. What I work on: Data Science &amp; Machine Learning; Generative AI &amp; Agentic AI; LLM Engineering &amp; RAG Systems; Multi-Agent Workflows &amp; MCP; Full-Stack Development; MLOps &amp; AI Infrastructure; Data Structures &amp; Algorithms. Mission: Building intelligent, reliable and maintainable AI systems that go beyond prototypes. Open to Data Science, AI/ML, GenAI, AI Engineering and Full-Stack AI internships."/>
 </p>
 
 ---
