@@ -2588,12 +2588,19 @@
    "week": 52,
    "count": 0,
    "level": 0
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": 5,
+   "week": 52,
+   "count": 0,
+   "level": 0
   }
  ],
  "stats": {
   "total": 1108,
   "active": 75,
-  "current": 20,
+  "current": 0,
   "longest": 20,
   "best": 178,
   "months": {
