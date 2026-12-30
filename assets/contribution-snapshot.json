@@ -2574,6 +2574,13 @@
    "week": 52,
    "count": 16,
    "level": 2
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": 3,
+   "week": 52,
+   "count": 0,
+   "level": 0
   }
  ],
  "stats": {
