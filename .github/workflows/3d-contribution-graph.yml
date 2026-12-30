@@ -29,6 +29,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      # Keep all visuals on one real API snapshot; repository-token visibility can differ from the signed-in account.
       - name: Fetch one shared snapshot
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
