@@ -2595,6 +2595,13 @@
    "week": 52,
    "count": 33,
    "level": 3
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": 6,
+   "week": 52,
+   "count": 0,
+   "level": 0
   }
  ],
  "stats": {
